@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Propuesta de diseño: no indexar hasta que el negocio la apruebe -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sasseri Consultores — Consultoría Empresarial Estratégica | SLP y Querétaro</title>
+  <meta name="description" content="Sasseri Consultores: asesoría fiscal, contable, legal, financiera y de nóminas para profesionistas, emprendedores y PyMEs. Oficinas en San Luis Potosí y Querétaro. Solicita tu asesoría gratuita: 444 870 4231.">
+  <meta name="theme-color" content="#F6F3ED">
+
+  <!-- Open Graph (og:url y og:image absolutos se completan al publicar) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sasseri Consultores">
+  <meta property="og:title" content="Sasseri Consultores — Consultoría Empresarial Estratégica">
+  <meta property="og:description" content="Asesoría fiscal, contable, legal y financiera con honestidad, eficiencia y compromiso. San Luis Potosí y Querétaro.">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" as="image" href="images/hero-reunion.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2338373C'/><circle cx='50' cy='50' r='38' fill='none' stroke='%23C2A067' stroke-width='4'/><path d='M34 72 L50 30 L66 72 M40 58 H60' stroke='%23C2A067' stroke-width='4' fill='none'/></svg>">
+
+  <!-- Datos estructurados para Google (despacho profesional, 3 oficinas) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Sasseri Consultores",
+    "legalName": "Sasseri Consultoría Empresarial Estratégica, S.C.",
+    "description": "Consultoría empresarial estratégica: asesoría fiscal, contable, legal, financiera, nóminas, precios de transferencia, gobierno corporativo y comercio exterior.",
+    "telephone": "+524448704231",
+    "email": "contacto@sasseri.com.mx",
+    "url": "https://sasseri.com.mx",
+    "sameAs": [
+      "https://www.facebook.com/SasseriConsultores/",
+      "https://mx.linkedin.com/company/sasseri-consultores",
+      "https://www.instagram.com/sassericonsultores/"
+    ],
+    "address": [
+      { "@type": "PostalAddress", "streetAddress": "Torre Tangente 52, Piso 5, Lomas del Tecnológico", "addressLocality": "San Luis Potosí", "addressRegion": "S.L.P.", "postalCode": "78211", "addressCountry": "MX" },
+      { "@type": "PostalAddress", "streetAddress": "Av. Paseo Monte Miranda 17, Piso 5, Orvit Corporate Center, Fracc. Monte Miranda", "addressLocality": "El Marqués", "addressRegion": "Querétaro", "postalCode": "76240", "addressCountry": "MX" },
+      { "@type": "PostalAddress", "streetAddress": "Blvd. de las Ciencias 3015, Piso 3, The Village Corporate Center, Col. Santa Fe", "addressLocality": "Santiago de Querétaro", "addressRegion": "Querétaro", "postalCode": "76220", "addressCountry": "MX" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div style="background:#111;color:#cfcfcf;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px;position:relative;z-index:9999"><b style="color:#fff">Propuesta de diseño</b> preparada por AXIOMA IA para Sasseri Consultores · no es el sitio oficial</div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="Sasseri Consultores — inicio">
+        <img src="images/logo-sasseri.png" alt="Sasseri Consultores" width="500" height="307">
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#metodo">Método</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#oficinas">Oficinas</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn--oro nav__cta" href="#contacto">Asesoría gratuita</a>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__filete" aria-hidden="true"></div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <!-- monograma SA como marca de agua -->
+      <svg class="hero__marca" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="46"/>
+        <path d="M28 80 L50 20 L72 80"/>
+        <path d="M37 62 H63"/>
+        <path d="M66 28 C52 16 32 24 36 38 C40 52 64 50 66 62 C68 78 42 84 32 70"/>
+      </svg>
+
+      <div class="hero__grid container">
+        <div class="hero__texto">
+          <p class="tag reveal">Consultoría Empresarial Estratégica · S.C.</p>
+          <h1 class="hero__title">
+            <span class="reveal">Claridad para</span>
+            <span class="reveal">decidir<span class="oro">.</span></span>
+            <em class="reveal">Estrategia para crecer.</em>
+          </h1>
+          <p class="hero__sub reveal">
+            Asesoría fiscal, contable, legal y financiera bajo un mismo techo,
+            para profesionistas, emprendedores y PyMEs que quieren tomar
+            decisiones con números claros y riesgos bajo control.
+          </p>
+          <div class="hero__ctas reveal">
+            <a class="btn btn--oro" href="#contacto">Solicita tu asesoría gratuita</a>
+            <a class="btn btn--linea" href="#servicios">Conoce los servicios <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero__lema reveal">Honestidad&ensp;·&ensp;Eficiencia&ensp;·&ensp;Compromiso</p>
+        </div>
+
+        <figure class="hero__foto reveal" aria-hidden="true">
+          <img src="images/hero-reunion.jpg" alt="" loading="eager" fetchpriority="high" width="1600" height="1067">
+        </figure>
+      </div>
+
+      <!-- cifras del despacho -->
+      <div class="container">
+        <dl class="cifras reveal">
+          <div class="cifra"><dt>09</dt><dd>Especialidades de negocio</dd></div>
+          <div class="cifra"><dt>03</dt><dd>Oficinas corporativas</dd></div>
+          <div class="cifra"><dt>02</dt><dd>Estados: SLP y Querétaro</dd></div>
+          <div class="cifra"><dt>$0</dt><dd>Cuesta tu primera asesoría</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ CINTA ============ -->
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta__track">
+        <span>Fiscal</span><i>✦</i><span>Contable</span><i>✦</i><span>Legal</span><i>✦</i><span>Financiero</span><i>✦</i><span>Nóminas</span><i>✦</i><span>Precios de transferencia</span><i>✦</i><span>Gobierno corporativo</span><i>✦</i><span>Comercio exterior</span><i>✦</i><span>Oficina de representación</span><i>✦</i>
+        <span>Fiscal</span><i>✦</i><span>Contable</span><i>✦</i><span>Legal</span><i>✦</i><span>Financiero</span><i>✦</i><span>Nóminas</span><i>✦</i><span>Precios de transferencia</span><i>✦</i><span>Gobierno corporativo</span><i>✦</i><span>Comercio exterior</span><i>✦</i><span>Oficina de representación</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">01 — Servicios</p>
+          <h2 class="section__title">Un despacho, <em>nueve especialidades</em>.</h2>
+          <p class="section__sub">Servicios personalizados, especializados e integrales. Despliega cada línea para ver el detalle.</p>
+        </header>
+
+        <!-- contenido tomado de sasseri.com.mx/servicios -->
+        <div class="indice" id="indiceServicios">
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="true" aria-controls="serv1" id="btnServ1"><span class="ficha__num">01</span><span class="ficha__nombre">Asesoría fiscal</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv1" role="region" aria-labelledby="btnServ1">
+              <div class="ficha__cuerpo">
+                <p>Consultoría para una mejor toma de decisiones del negocio: cumplimiento puntual y estrategia tributaria a tu medida.</p>
+                <ul>
+                  <li>Diagnóstico fiscal inicial</li>
+                  <li>Contabilidad electrónica ante el SAT</li>
+                  <li>Declaraciones mensuales, anuales e informativas</li>
+                  <li>Devoluciones y compensaciones</li>
+                  <li>Representación ante autoridades fiscales</li>
+                  <li>Capacitación tributaria</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv2" id="btnServ2"><span class="ficha__num">02</span><span class="ficha__nombre">Contabilidad</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv2" role="region" aria-labelledby="btnServ2" hidden>
+              <div class="ficha__cuerpo">
+                <p>Registro y análisis de la información financiera de tu empresa, con estados financieros que sí sirven para decidir.</p>
+                <ul>
+                  <li>Estados financieros bajo NIF</li>
+                  <li>Consolidación de estados financieros</li>
+                  <li>Evaluación de procesos contables</li>
+                  <li>Estructura de catálogo de cuentas</li>
+                  <li>Análisis de costos</li>
+                  <li>Control interno con marco COSO</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv3" id="btnServ3"><span class="ficha__num">03</span><span class="ficha__nombre">Legal</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv3" role="region" aria-labelledby="btnServ3" hidden>
+              <div class="ficha__cuerpo">
+                <p>Asesoría, solución y prevención en los asuntos legales de tu negocio, desde la constitución hasta el litigio.</p>
+                <ul>
+                  <li>Constitución de personas morales</li>
+                  <li>Cumplimiento corporativo</li>
+                  <li>Actualización de libros legales</li>
+                  <li>Revisión y elaboración de contratos</li>
+                  <li>Litigio fiscal</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv4" id="btnServ4"><span class="ficha__num">04</span><span class="ficha__nombre">Finanzas</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv4" role="region" aria-labelledby="btnServ4" hidden>
+              <div class="ficha__cuerpo">
+                <p>Análisis de la operación, valuación y financiamiento: la fotografía completa de la salud financiera de tu empresa.</p>
+                <ul>
+                  <li>Análisis financiero</li>
+                  <li>Evaluación de control interno</li>
+                  <li>Elaboración de presupuestos</li>
+                  <li>Valuación de negocios y proyectos</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv5" id="btnServ5"><span class="ficha__num">05</span><span class="ficha__nombre">Nóminas</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv5" role="region" aria-labelledby="btnServ5" hidden>
+              <div class="ficha__cuerpo">
+                <p>Cálculo y administración de nóminas sin errores y sin multas, con las cargas sociales siempre en regla.</p>
+                <ul>
+                  <li>Maquila de nómina</li>
+                  <li>Cumplimiento ante IMSS e INFONAVIT</li>
+                  <li>Administración electrónica de nómina</li>
+                  <li>Análisis de puestos</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv6" id="btnServ6"><span class="ficha__num">06</span><span class="ficha__nombre">Precios de transferencia</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv6" role="region" aria-labelledby="btnServ6" hidden>
+              <div class="ficha__cuerpo">
+                <p>Operaciones con partes relacionadas documentadas y defendibles ante la autoridad.</p>
+                <ul>
+                  <li>Revisión de transacciones intercompañía</li>
+                  <li>Estudios de precios de transferencia</li>
+                  <li>Declaraciones informativas</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv7" id="btnServ7"><span class="ficha__num">07</span><span class="ficha__nombre">Gobierno corporativo</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv7" role="region" aria-labelledby="btnServ7" hidden>
+              <div class="ficha__cuerpo">
+                <p>Prácticas y sistemas de dirección para que la empresa trascienda a sus fundadores.</p>
+                <ul>
+                  <li>Políticas corporativas</li>
+                  <li>Procesos de sucesión</li>
+                  <li>Fusiones y escisiones</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv8" id="btnServ8"><span class="ficha__num">08</span><span class="ficha__nombre">Comercio exterior</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv8" role="region" aria-labelledby="btnServ8" hidden>
+              <div class="ficha__cuerpo">
+                <p>Importa y exporta cumpliendo las regulaciones, con las certificaciones que tu operación necesita.</p>
+                <ul>
+                  <li>Certificación IVA / IEPS</li>
+                  <li>Certificación C-TPAT</li>
+                  <li>Padrón de importadores</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="ficha reveal">
+            <h3><button class="ficha__btn" aria-expanded="false" aria-controls="serv9" id="btnServ9"><span class="ficha__num">09</span><span class="ficha__nombre">Oficina de representación</span><span class="ficha__mas" aria-hidden="true"></span></button></h3>
+            <div class="ficha__panel" id="serv9" role="region" aria-labelledby="btnServ9" hidden>
+              <div class="ficha__cuerpo">
+                <p>Acompañamos a empresas extranjeras a establecerse y operar en México con certeza legal y fiscal.</p>
+                <ul>
+                  <li>Establecimiento de empresas</li>
+                  <li>Trámites legales y fiscales</li>
+                  <li>Asesoría a expatriados</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- diferenciadores del despacho -->
+        <div class="difs">
+          <div class="dif reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="8"/><path d="M8 42c2-10 8-14 16-14s14 4 16 14"/><path class="d-oro" d="M33 6l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1Z"/></svg>
+            <h3>Personalizados</h3>
+            <p>Cada cliente tiene un plan a su medida, no una plantilla.</p>
+          </div>
+          <div class="dif reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 8h20l8 10-18 24L6 18Z"/><path class="d-oro" d="M6 18h36M24 42 15 18l9-10 9 10Z"/></svg>
+            <h3>Especializados</h3>
+            <p>Expertos por materia: fiscal, legal, financiera y laboral.</p>
+          </div>
+          <div class="dif reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="20" r="11"/><circle cx="30" cy="20" r="11"/><circle class="d-oro" cx="24" cy="31" r="11"/></svg>
+            <h3>Integrales</h3>
+            <p>Todas las áreas de tu negocio conversan en un solo despacho.</p>
+          </div>
+          <div class="dif reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V12l14-6v36M22 42h18V18l-18-6"/><path class="d-oro" d="M13 16h4m-4 7h4m-4 7h4m11-9h4m-4 7h4"/><path d="M4 42h40"/></svg>
+            <h3>In Plant</h3>
+            <p>Nuestro equipo trabaja dentro de tu empresa cuando lo necesitas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTORES ============ -->
+    <section class="section section--noche" id="sectores">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">02 — Sectores</p>
+          <h2 class="section__title">¿Para quién <em>trabajamos</em>?</h2>
+        </header>
+
+        <ul class="sectores">
+          <li class="reveal"><span>Profesionistas</span><small>Médicos, arquitectos, abogados y más</small></li>
+          <li class="reveal"><span>Emprendedores</span><small>Del plan de negocio a la constitución</small></li>
+          <li class="reveal"><span>PyMEs</span><small>Pequeñas y medianas empresas en crecimiento</small></li>
+          <li class="reveal"><span>Personas físicas</span><small>Con actividad empresarial y profesional</small></li>
+          <li class="reveal"><span>Personas morales</span><small>Cumplimiento y estrategia corporativa</small></li>
+          <li class="reveal"><span>Empresas extranjeras</span><small>Representación y aterrizaje en México</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MÉTODO ============ -->
+    <section class="section" id="metodo">
+      <div class="container metodo">
+        <div class="metodo__texto">
+          <header class="section__head reveal">
+            <p class="tag">03 — Método</p>
+            <h2 class="section__title">Así <em>trabajamos</em>.</h2>
+          </header>
+          <ol class="pasos">
+            <li class="reveal"><span>I</span><div><h3>Diagnóstico</h3><p>Conocemos tu negocio, revisamos su situación fiscal, contable y legal, y detectamos riesgos y oportunidades.</p></div></li>
+            <li class="reveal"><span>II</span><div><h3>Plan a la medida</h3><p>Diseñamos la estrategia y el paquete de servicios que tu empresa necesita — ni más, ni menos.</p></div></li>
+            <li class="reveal"><span>III</span><div><h3>Implementación</h3><p>Ejecutamos contigo o por ti, incluso dentro de tus instalaciones con el esquema In Plant.</p></div></li>
+            <li class="reveal"><span>IV</span><div><h3>Acompañamiento</h3><p>Seguimiento continuo, capacitación y un experto disponible cuando la autoridad toca la puerta.</p></div></li>
+          </ol>
+        </div>
+        <figure class="metodo__foto reveal">
+          <img src="images/analisis-graficas.jpg" alt="Análisis de estados financieros y gráficas" loading="lazy" width="1600" height="1060">
+          <figcaption>Números claros para decidir</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="section section--crema" id="nosotros">
+      <div class="container nosotros">
+        <figure class="nosotros__foto reveal">
+          <img src="images/planeacion.jpg" alt="Equipo de Sasseri en sesión de planeación" loading="lazy" width="1600" height="900">
+        </figure>
+        <div class="nosotros__texto">
+          <p class="tag reveal">04 — Nosotros</p>
+          <h2 class="section__title reveal">Un despacho con <em>calidad humana</em>.</h2>
+          <blockquote class="mision reveal">
+            «Brindar asesoría integral y especializada con honestidad, eficiencia
+            y compromiso, que pueda impactar en el crecimiento del negocio de
+            nuestros clientes.»
+            <cite>— Nuestra misión</cite>
+          </blockquote>
+          <ul class="valores reveal" aria-label="Valores">
+            <li>Honestidad</li><li>Eficiencia</li><li>Compromiso</li><li>Integridad</li><li>Ética empresarial</li><li>Excelencia</li><li>Calidad humana</li><li>Valor agregado</li><li>Pasión</li>
+          </ul>
+          <p class="afiliaciones reveal">Afiliados a&ensp;<b>CANACINTRA</b>&ensp;·&ensp;<b>IMCP</b>&ensp;·&ensp;<b>Cámara de Comercio de S.L.P.</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OFICINAS ============ -->
+    <section class="section section--torre" id="oficinas">
+      <div class="section__velo" aria-hidden="true">
+        <img src="images/edificio.jpg" alt="" loading="lazy" width="1600" height="1067">
+      </div>
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">05 — Oficinas</p>
+          <h2 class="section__title">Cerca de <em>tu negocio</em>.</h2>
+        </header>
+        <div class="oficinas">
+          <!-- TODO: confirmar con el cliente la dirección vigente en SLP (el sitio menciona también Pl. Lomas Q) -->
+          <a class="oficina reveal" href="https://maps.google.com/?q=Torre+Tangente+52,+Lomas+del+Tecnol%C3%B3gico,+78211+San+Luis+Potos%C3%AD" target="_blank" rel="noopener">
+            <span class="oficina__ciudad">San Luis Potosí</span>
+            <span class="oficina__dir">Torre Tangente 52, Piso 5,<br>Lomas del Tecnológico, 78211, S.L.P.</span>
+            <span class="oficina__ver">Ver en mapa →</span>
+          </a>
+          <a class="oficina reveal" href="https://maps.google.com/?q=Orvit+Corporate+Center,+Av.+Paseo+Monte+Miranda+17,+El+Marqu%C3%A9s,+Quer%C3%A9taro" target="_blank" rel="noopener">
+            <span class="oficina__ciudad">Querétaro · El Marqués</span>
+            <span class="oficina__dir">Av. Paseo Monte Miranda 17, Piso 5,<br>Orvit Corporate Center, 76240</span>
+            <span class="oficina__ver">Ver en mapa →</span>
+          </a>
+          <a class="oficina reveal" href="https://maps.google.com/?q=The+Village+Corporate+Center,+Blvd.+de+las+Ciencias+3015,+Juriquilla,+Quer%C3%A9taro" target="_blank" rel="noopener">
+            <span class="oficina__ciudad">Querétaro · Juriquilla</span>
+            <span class="oficina__dir">Blvd. de las Ciencias 3015, Piso 3,<br>The Village Corporate Center, 76220</span>
+            <span class="oficina__ver">Ver en mapa →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="ctaband">
+      <div class="container ctaband__inner reveal">
+        <h2 class="ctaband__title">Platiquemos de <em>tu empresa</em>.</h2>
+        <p>La primera asesoría no cuesta: cuéntanos dónde estás y te decimos cómo crecer.</p>
+        <a class="btn btn--noche" href="#contacto">Agendar asesoría gratuita</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">06 — Contacto</p>
+          <h2 class="section__title">Un experto te <em>escucha</em>.</h2>
+        </header>
+
+        <div class="contacto">
+          <form class="form reveal" id="formAsesoria">
+            <div class="form__fila">
+              <label class="campo"><span>Nombre</span><input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
+              <label class="campo"><span>Correo</span><input type="email" name="correo" required autocomplete="email" placeholder="tu@correo.com"></label>
+            </div>
+            <div class="form__fila">
+              <label class="campo"><span>Teléfono</span><input type="tel" name="telefono" autocomplete="tel" placeholder="444 000 0000"></label>
+              <label class="campo"><span>Tema de interés</span>
+                <select name="tema">
+                  <option>Asesoría fiscal</option><option>Contabilidad</option><option>Legal</option><option>Finanzas</option><option>Nóminas</option><option>Precios de transferencia</option><option>Gobierno corporativo</option><option>Comercio exterior</option><option>Oficina de representación</option><option>Aún no lo sé</option>
+                </select>
+              </label>
+            </div>
+            <label class="campo"><span>Cuéntanos tu caso</span><textarea name="mensaje" rows="4" required placeholder="Ej. Tengo una PyME y quiero ordenar mi contabilidad…"></textarea></label>
+            <button type="submit" class="btn btn--oro btn--full">Enviar solicitud</button>
+            <p class="form__nota">El formulario abre tu correo con el mensaje listo para enviarse a contacto@sasseri.com.mx.</p>
+          </form>
+
+          <div class="datos reveal">
+            <a class="dato" href="tel:+524448704231"><span class="dato__label">Teléfono</span><span class="dato__valor">444 870 4231</span></a>
+            <a class="dato" href="mailto:contacto@sasseri.com.mx"><span class="dato__label">Correo</span><span class="dato__valor">contacto@sasseri.com.mx</span></a>
+            <div class="dato"><span class="dato__label">Horario</span>
+              <!-- TODO: confirmar horario real con el cliente -->
+              <span class="dato__valor">Lun – Vie · 9:00 – 18:00</span></div>
+            <div class="dato"><span class="dato__label">Síguenos</span>
+              <div class="social">
+                <a href="https://www.facebook.com/SasseriConsultores/" target="_blank" rel="noopener" aria-label="Facebook de Sasseri"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.6V4.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4v2.4H7.6V14h2.7v8h3.2Z"/></svg></a>
+                <a href="https://mx.linkedin.com/company/sasseri-consultores" target="_blank" rel="noopener" aria-label="LinkedIn de Sasseri"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.9 8.6H3.6V21h3.3ZM5.3 3.2a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM21 13.4c0-3.4-1.8-5-4.2-5-1.9 0-2.8 1-3.3 1.8V8.6H10.2V21h3.3v-6.7c0-1.5.3-2.9 2.1-2.9s2 1.7 2 3V21H21Z"/></svg></a>
+                <a href="https://www.instagram.com/sassericonsultores/" target="_blank" rel="noopener" aria-label="Instagram de Sasseri"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 4.3c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 0-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9 0-1-.1-1.3-.1-3.8s0-2.8.1-3.8C4.4 5.7 5.6 4.5 8.2 4.4c1-.1 1.3-.1 3.8-.1ZM12 2C9.4 2 9.1 2 8.1 2.1 4.6 2.2 2.7 4.1 2.6 7.6 2.5 8.6 2.5 9 2.5 11.5s0 2.9.1 3.9c.1 3.5 2 5.4 5.5 5.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.1 5.4-2 5.5-5.5.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-3.5-2-5.4-5.5-5.5C14.9 2 14.6 2 12 2Zm0 4.6a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8Zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm5.1-9.4a1.1 1.1 0 1 0 0 2.3 1.1 1.1 0 0 0 0-2.3Z"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <svg class="footer__marca" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="46"/>
+        <path d="M28 80 L50 20 L72 80"/>
+        <path d="M37 62 H63"/>
+        <path d="M66 28 C52 16 32 24 36 38 C40 52 64 50 66 62 C68 78 42 84 32 70"/>
+      </svg>
+      <p class="footer__nombre">SASSERI</p>
+      <p class="footer__sub">Consultoría Empresarial Estratégica, S.C.</p>
+      <nav class="footer__links" aria-label="Enlaces del pie">
+        <a href="#servicios">Servicios</a>
+        <a href="#metodo">Método</a>
+        <a href="#oficinas">Oficinas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://sasseri.com.mx/aviso-de-privacidad/" target="_blank" rel="noopener">Aviso de privacidad</a>
+      </nav>
+      <p class="footer__legal">© <span id="anio">2026</span> Sasseri Consultoría Empresarial Estratégica, S.C. · San Luis Potosí · Querétaro</p>
+    </div>
+  </footer>
+
+  <!-- botón flotante de llamada -->
+  <a class="tel-float" href="tel:+524448704231" aria-label="Llamar a Sasseri: 444 870 4231">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# archivos de trabajo (render del catálogo PDF), no forman parte del sitio
+_catalogo/
+Thumbs.db
+desktop.ini

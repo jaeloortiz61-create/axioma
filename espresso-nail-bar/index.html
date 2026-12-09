@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <!-- Propuesta de diseño: no indexar hasta que el negocio la apruebe -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espresso Nail Bar — Belleza y relajación en Lomas, SLP</title>
+  <meta name="description" content="Espresso Nail Bar: el nail bar mejor calificado de San Luis Potosí. Manicure, pedicure, gelish y uñas esculturales en Lomas 3ra Sección. Abrimos a las 9:00 a.m." />
+
+  <!-- ============ TIPOGRAFÍA: Fraunces (display serif) + Karla (cuerpo) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Karla:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+
+  <!-- ============ TAILWIND CSS (CDN) ============ -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    /* Configuración del tema: paleta "coffee shop" + fuentes personalizadas */
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crema:     '#F7F2E9',   // fondo principal, marfil neutro
+            latte:     '#EDE6D9',   // paneles y tarjetas
+            arena:     '#D9CFBE',   // bordes y detalles
+            moka:      '#7A5C42',   // acento sobrio, marrón moka
+            oro:       '#B29A6B',   // acento champán envejecido
+            espresso: {
+              700: '#4A3A2A',
+              800: '#352A1E',
+              900: '#231A12',       // CTA de mayor contraste
+              950: '#17110B',
+            },
+          },
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            body:    ['Karla', 'ui-sans-serif', 'sans-serif'],
+          },
+          letterSpacing: {
+            widest2: '0.28em',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- ============ ESTILOS PERSONALIZADOS (animaciones y texturas) ============ -->
+  <style>
+    /* ---- Textura de grano sutil sobre toda la página (estética analógica/café) ---- */
+    .grain::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      pointer-events: none;
+      opacity: 0.05;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* ---- Revelado al hacer scroll (activado por IntersectionObserver) ---- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ---- Marquee infinito (cinta de servicios) ----
+       El track contiene DOS mitades idénticas; al desplazarse exactamente el 50%
+       la segunda mitad queda en la posición inicial de la primera y el loop es invisible. */
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .marquee-track { animation: marquee 60s linear infinite; }
+
+    /* ---- Flotación suave para las tarjetas insignia del hero ---- */
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .float-slow   { animation: float 5s ease-in-out infinite; }
+    .float-slower { animation: float 7s ease-in-out infinite reverse; }
+
+    /* ---- Brillo dorado que recorre las estrellas ---- */
+    @keyframes shimmer { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+    .star-shimmer span { display: inline-block; animation: shimmer 2.4s ease-in-out infinite; }
+    .star-shimmer span:nth-child(2) { animation-delay: 0.2s; }
+    .star-shimmer span:nth-child(3) { animation-delay: 0.4s; }
+    .star-shimmer span:nth-child(4) { animation-delay: 0.6s; }
+    .star-shimmer span:nth-child(5) { animation-delay: 0.8s; }
+
+    /* ---- Subrayado dibujado a mano bajo la palabra acentuada del H1 ---- */
+    .underline-brush { position: relative; white-space: nowrap; }
+    .underline-brush svg {
+      position: absolute; left: 0; bottom: -0.18em; width: 100%; height: 0.35em;
+    }
+
+    /* ---- Accesibilidad: respetar preferencia de menos movimiento ---- */
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track, .float-slow, .float-slower, .star-shimmer span { animation: none; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body class="grain bg-crema font-body text-espresso-800 antialiased selection:bg-moka selection:text-crema">
+  <div style="background:#111;color:#cfcfcf;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px;position:relative;z-index:9999"><b style="color:#fff">Propuesta de diseño</b> preparada por AXIOMA IA para Espresso Nail Bar · no es el sitio oficial</div>
+
+  <!-- ==================================================================
+       1. HEADER / NAVBAR (fijo, cambia de fondo al hacer scroll vía JS)
+  =================================================================== -->
+  <header id="header" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8" aria-label="Navegación principal">
+
+      <!-- Logo en texto -->
+      <a href="#inicio" class="group leading-none">
+        <span class="font-display text-2xl italic font-medium text-espresso-900">Espresso</span>
+        <span class="ml-1.5 align-middle font-body text-[0.6rem] font-bold uppercase tracking-widest2 text-moka">Nail Bar</span>
+      </a>
+
+      <!-- Enlaces ancla (desktop) -->
+      <ul class="hidden items-center gap-8 md:flex">
+        <li><a href="#servicios" class="text-sm font-semibold uppercase tracking-widest text-espresso-700 transition-colors hover:text-moka">Servicios</a></li>
+        <li><a href="#resenas"   class="text-sm font-semibold uppercase tracking-widest text-espresso-700 transition-colors hover:text-moka">Reseñas</a></li>
+        <li><a href="#ubicacion" class="text-sm font-semibold uppercase tracking-widest text-espresso-700 transition-colors hover:text-moka">Ubicación</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <!-- CTA primario del header · TODO: reemplazar el número de WhatsApp por el real -->
+        <a href="https://wa.me/524445722259?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Espresso%20Nail%20Bar"
+           target="_blank" rel="noopener"
+           class="hidden rounded-full bg-espresso-900 px-6 py-2.5 text-sm font-bold text-crema shadow-lg shadow-espresso-900/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-moka sm:inline-block">
+          Reserva tu cita
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"
+                class="flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-full border border-espresso-800/20 md:hidden">
+          <span class="menu-line block h-0.5 w-5 bg-espresso-900 transition-transform duration-300"></span>
+          <span class="menu-line block h-0.5 w-5 bg-espresso-900 transition-opacity duration-300"></span>
+          <span class="menu-line block h-0.5 w-5 bg-espresso-900 transition-transform duration-300"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Menú móvil de pantalla completa -->
+    <div id="mobile-menu" class="pointer-events-none fixed inset-0 -z-10 flex flex-col items-center justify-center gap-8 bg-crema opacity-0 transition-opacity duration-300 md:hidden">
+      <a href="#servicios" class="mobile-link font-display text-4xl italic text-espresso-900 transition-colors hover:text-moka">Servicios</a>
+      <a href="#resenas"   class="mobile-link font-display text-4xl italic text-espresso-900 transition-colors hover:text-moka">Reseñas</a>
+      <a href="#ubicacion" class="mobile-link font-display text-4xl italic text-espresso-900 transition-colors hover:text-moka">Ubicación</a>
+      <a href="https://wa.me/524445722259?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Espresso%20Nail%20Bar"
+         target="_blank" rel="noopener"
+         class="mobile-link mt-4 rounded-full bg-espresso-900 px-10 py-4 text-lg font-bold text-crema transition-colors hover:bg-moka">
+        Reserva tu cita
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ==================================================================
+         2. HERO SECTION
+    =================================================================== -->
+    <section class="relative overflow-hidden pb-20 pt-32 md:pb-28 md:pt-44">
+      <!-- Círculo decorativo de fondo -->
+      <div aria-hidden="true" class="absolute -right-40 -top-40 h-[30rem] w-[30rem] rounded-full bg-latte md:-right-24"></div>
+
+      <div class="relative mx-auto grid max-w-6xl items-center gap-14 px-5 md:grid-cols-2 md:px-8">
+
+        <!-- Columna de texto -->
+        <div>
+          <p class="reveal mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest2 text-moka">
+            <span aria-hidden="true">✦</span> Lomas 3ra Sección · San Luis Potosí
+          </p>
+
+          <h1 class="reveal font-display text-[2.6rem] font-light leading-[1.08] text-espresso-900 md:text-6xl" style="transition-delay:.1s">
+            Belleza y relajación,
+            <em class="underline-brush font-medium italic text-moka">servidas
+              <!-- Trazo de subrayado dibujado -->
+              <svg viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2 9 Q 30 3, 60 7 T 118 5" fill="none" stroke="#B29A6B" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </em>
+            a la perfección.
+          </h1>
+
+          <h2 class="reveal mt-6 max-w-md text-lg leading-relaxed text-espresso-700 md:text-xl" style="transition-delay:.2s">
+            El nail bar <strong class="font-bold text-espresso-900">mejor calificado de San Luis Potosí</strong>, con una reputación impecable de 5 estrellas en Google.
+          </h2>
+
+          <!-- CTA principal: máximo contraste sobre fondo crema -->
+          <div class="reveal mt-10 flex flex-wrap items-center gap-5" style="transition-delay:.3s">
+            <a href="https://wa.me/524445722259?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Espresso%20Nail%20Bar"
+               target="_blank" rel="noopener"
+               class="group inline-flex items-center gap-3 rounded-full bg-espresso-900 px-9 py-4.5 py-4 text-base font-bold text-crema shadow-xl shadow-espresso-900/25 transition-all duration-300 hover:-translate-y-1 hover:bg-moka hover:shadow-2xl hover:shadow-moka/30 md:px-10 md:py-5 md:text-lg">
+              Agendar Cita Ahora
+              <svg class="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <p class="text-sm font-semibold text-espresso-700">
+              <span class="text-oro" aria-hidden="true">★★★★★</span><br />Calificación perfecta en Google
+            </p>
+          </div>
+        </div>
+
+        <!-- Columna visual: fotografía en marco de arco.
+             ▸ Imagen representativa (Unsplash) — reemplazar por una foto real del local cuando esté disponible. -->
+        <div class="reveal relative mx-auto w-full max-w-sm md:max-w-md" style="transition-delay:.25s">
+          <figure class="relative aspect-[3/4] overflow-hidden rounded-t-full rounded-b-3xl border border-arena shadow-2xl shadow-espresso-900/20">
+            <img src="img/hero.jpg"
+                 alt="Manicure elegante en tonos café y negro, estilo Espresso Nail Bar"
+                 class="h-full w-full object-cover" />
+            <!-- Velo cálido para integrar la foto a la paleta espresso -->
+            <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-espresso-950/40 via-transparent to-transparent"></div>
+          </figure>
+
+          <!-- Insignias flotantes -->
+          <div class="float-slow absolute -left-6 top-14 rounded-2xl border border-arena bg-crema px-5 py-3.5 shadow-xl shadow-espresso-900/10 md:-left-12">
+            <p class="text-lg leading-none text-oro" aria-hidden="true">★★★★★</p>
+            <p class="mt-1.5 text-xs font-bold uppercase tracking-widest text-espresso-800">5.0 en Google</p>
+          </div>
+          <div class="float-slower absolute -right-4 bottom-16 rounded-2xl bg-espresso-900 px-5 py-3.5 shadow-xl shadow-espresso-900/30 md:-right-10">
+            <p class="font-display text-xl italic leading-none text-oro">9:00 a.m.</p>
+            <p class="mt-1.5 text-xs font-bold uppercase tracking-widest text-crema/80">Lunes a sábado</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Cinta marquee de servicios (transición hero → prueba social)
+    =================================================================== -->
+    <div class="overflow-hidden border-y border-espresso-900/10 bg-moka py-3.5" aria-hidden="true">
+      <!-- Dos mitades idénticas; cada una repite la frase 3 veces para cubrir
+           cualquier ancho de pantalla sin que el loop deje huecos visibles. -->
+      <div class="marquee-track flex w-max whitespace-nowrap">
+        <span class="block shrink-0 font-display text-lg italic text-crema">Manicure&nbsp;&nbsp;✦&nbsp;&nbsp;Pedicure Spa&nbsp;&nbsp;✦&nbsp;&nbsp;Gelish&nbsp;&nbsp;✦&nbsp;&nbsp;Uñas Esculturales&nbsp;&nbsp;✦&nbsp;&nbsp;Nail Art&nbsp;&nbsp;✦&nbsp;&nbsp;Espresso Nail Bar&nbsp;&nbsp;✦&nbsp;&nbsp;Manicure&nbsp;&nbsp;✦&nbsp;&nbsp;Pedicure Spa&nbsp;&nbsp;✦&nbsp;&nbsp;Gelish&nbsp;&nbsp;✦&nbsp;&nbsp;Uñas Esculturales&nbsp;&nbsp;✦&nbsp;&nbsp;Nail Art&nbsp;&nbsp;✦&nbsp;&nbsp;Espresso Nail Bar&nbsp;&nbsp;✦&nbsp;&nbsp;Manicure&nbsp;&nbsp;✦&nbsp;&nbsp;Pedicure Spa&nbsp;&nbsp;✦&nbsp;&nbsp;Gelish&nbsp;&nbsp;✦&nbsp;&nbsp;Uñas Esculturales&nbsp;&nbsp;✦&nbsp;&nbsp;Nail Art&nbsp;&nbsp;✦&nbsp;&nbsp;Espresso Nail Bar&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span class="block shrink-0 font-display text-lg italic text-crema">Manicure&nbsp;&nbsp;✦&nbsp;&nbsp;Pedicure Spa&nbsp;&nbsp;✦&nbsp;&nbsp;Gelish&nbsp;&nbsp;✦&nbsp;&nbsp;Uñas Esculturales&nbsp;&nbsp;✦&nbsp;&nbsp;Nail Art&nbsp;&nbsp;✦&nbsp;&nbsp;Espresso Nail Bar&nbsp;&nbsp;✦&nbsp;&nbsp;Manicure&nbsp;&nbsp;✦&nbsp;&nbsp;Pedicure Spa&nbsp;&nbsp;✦&nbsp;&nbsp;Gelish&nbsp;&nbsp;✦&nbsp;&nbsp;Uñas Esculturales&nbsp;&nbsp;✦&nbsp;&nbsp;Nail Art&nbsp;&nbsp;✦&nbsp;&nbsp;Espresso Nail Bar&nbsp;&nbsp;✦&nbsp;&nbsp;Manicure&nbsp;&nbsp;✦&nbsp;&nbsp;Pedicure Spa&nbsp;&nbsp;✦&nbsp;&nbsp;Gelish&nbsp;&nbsp;✦&nbsp;&nbsp;Uñas Esculturales&nbsp;&nbsp;✦&nbsp;&nbsp;Nail Art&nbsp;&nbsp;✦&nbsp;&nbsp;Espresso Nail Bar&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         3. PRUEBA SOCIAL / RESEÑAS
+    =================================================================== -->
+    <section id="resenas" class="scroll-mt-24 bg-espresso-950 py-20 text-crema md:py-28">
+      <div class="mx-auto max-w-6xl px-5 md:px-8">
+
+        <!-- Banner destacado de calificación -->
+        <div class="reveal text-center">
+          <p class="star-shimmer text-4xl leading-none text-oro md:text-5xl" role="img" aria-label="5 de 5 estrellas">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </p>
+          <h2 class="mt-6 font-display text-4xl font-light leading-tight md:text-5xl">
+            Excelente calificación <em class="italic text-oro">en Google</em>
+          </h2>
+          <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-crema/70 md:text-lg">
+            Calificación perfecta de <strong class="font-bold text-crema">5.0</strong> con 14 reseñas: una reputación impecable construida cita a cita, detalle a detalle.
+          </p>
+        </div>
+
+        <!-- Reseñas reales tomadas del perfil de Google Maps del negocio (julio 2026) -->
+        <div class="mt-14 grid gap-6 md:grid-cols-3 md:gap-8">
+          <blockquote class="reveal rounded-3xl border border-crema/10 bg-espresso-900 p-8" style="transition-delay:.1s">
+            <p class="text-oro" aria-hidden="true">★★★★★</p>
+            <p class="mt-4 font-display text-lg italic leading-relaxed text-crema/90">“Lo recomiendo ampliamente, me encanta poder consentir a mis uñas mientras tomo un cafecito delicioso y la plática siempre 100/10.”</p>
+            <footer class="mt-5 text-sm font-bold uppercase tracking-widest text-crema/50">— Paola Galván · Google</footer>
+          </blockquote>
+          <blockquote class="reveal rounded-3xl border border-crema/10 bg-espresso-900 p-8" style="transition-delay:.2s">
+            <p class="text-oro" aria-hidden="true">★★★★★</p>
+            <p class="mt-4 font-display text-lg italic leading-relaxed text-crema/90">“Excelente experiencia, todas las chicas super amables, muy atentas, el servicio 100/10 y el café le da un enorme toque… el lugar super bonito.”</p>
+            <footer class="mt-5 text-sm font-bold uppercase tracking-widest text-crema/50">— Tania Itzel Palacios · Google</footer>
+          </blockquote>
+          <blockquote class="reveal rounded-3xl border border-crema/10 bg-espresso-900 p-8" style="transition-delay:.3s">
+            <p class="text-oro" aria-hidden="true">★★★★★</p>
+            <p class="mt-4 font-display text-lg italic leading-relaxed text-crema/90">“El mejor servicio, concepto, talento, café, atención, todo está de 10, las niñas son top… yo me mordía las uñas y literal me salvaron.”</p>
+            <footer class="mt-5 text-sm font-bold uppercase tracking-widest text-crema/50">— Mary Al · Google</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         4. SERVICIOS (GRID)
+    =================================================================== -->
+    <section id="servicios" class="scroll-mt-24 py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-5 md:px-8">
+
+        <div class="reveal max-w-2xl">
+          <p class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-widest2 text-moka">
+            <span aria-hidden="true">✦</span> Nuestro menú
+          </p>
+          <h2 class="font-display text-4xl font-light leading-tight text-espresso-900 md:text-5xl">
+            Servicios preparados <em class="italic text-moka">al gusto</em>
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-espresso-700 md:text-lg">
+            Como en una buena barra de café: técnica precisa, ingredientes de primera y atención en cada detalle.
+          </p>
+        </div>
+
+        <!-- Grid responsive: 1 col (móvil) → 2 (tablet) → 4 (desktop) -->
+        <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+          <!-- Tarjeta: Manicure (clic → modal con ejemplos y precios) -->
+          <article data-servicio="manicure" role="button" tabindex="0" aria-haspopup="dialog"
+                   class="reveal group cursor-pointer overflow-hidden rounded-t-[4rem] rounded-b-3xl border border-arena bg-latte transition-all duration-300 hover:-translate-y-2 hover:border-moka hover:shadow-xl hover:shadow-moka/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moka focus-visible:ring-offset-2 focus-visible:ring-offset-crema" style="transition-delay:.05s">
+            <div class="relative">
+              <div class="h-52 overflow-hidden">
+                <img src="img/servicio-manicure.jpg" alt="Manicure nude elegante con acabado natural" loading="lazy"
+                     class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              </div>
+              <span class="absolute left-6 top-5 rounded-full bg-crema/90 px-3.5 py-1 font-display text-sm italic text-espresso-900 backdrop-blur-sm">01</span>
+              <div class="absolute -bottom-7 right-6 flex h-14 w-14 items-center justify-center rounded-full border border-arena bg-crema text-moka shadow-lg transition-colors duration-300 group-hover:bg-moka group-hover:text-crema">
+                <!-- Ícono: frasco de esmalte -->
+                <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 3h4v3h-4zM9 6h6v3H9zM8 9h8a1 1 0 011 1v9a2 2 0 01-2 2H9a2 2 0 01-2-2v-9a1 1 0 011-1z" />
+                  <path stroke-linecap="round" d="M10.5 13.5c1-.8 2-.8 3 0" />
+                </svg>
+              </div>
+            </div>
+            <div class="px-8 pb-8 pt-10">
+              <h3 class="font-display text-2xl font-medium text-espresso-900">Manicure</h3>
+              <p class="mt-3 text-sm leading-relaxed text-espresso-700">
+                Clásico, ruso o spa. Limpieza profunda, cutícula perfecta y un acabado pulido que habla por sí solo.
+              </p>
+              <p class="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-moka transition-colors duration-300 group-hover:text-espresso-900">
+                Ver ejemplos y precios
+                <svg class="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta: Pedicure (clic → modal con ejemplos y precios) -->
+          <article data-servicio="pedicure" role="button" tabindex="0" aria-haspopup="dialog"
+                   class="reveal group cursor-pointer overflow-hidden rounded-t-[4rem] rounded-b-3xl border border-arena bg-latte transition-all duration-300 hover:-translate-y-2 hover:border-moka hover:shadow-xl hover:shadow-moka/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moka focus-visible:ring-offset-2 focus-visible:ring-offset-crema" style="transition-delay:.15s">
+            <div class="relative">
+              <div class="h-52 overflow-hidden">
+                <img src="img/servicio-pedicure.jpg" alt="Sillones de pedicure spa en un salón cálido y elegante" loading="lazy"
+                     class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              </div>
+              <span class="absolute left-6 top-5 rounded-full bg-crema/90 px-3.5 py-1 font-display text-sm italic text-espresso-900 backdrop-blur-sm">02</span>
+              <div class="absolute -bottom-7 right-6 flex h-14 w-14 items-center justify-center rounded-full border border-arena bg-crema text-moka shadow-lg transition-colors duration-300 group-hover:bg-moka group-hover:text-crema">
+                <!-- Ícono: gota spa con burbujas -->
+                <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.5s6 6.2 6 10.5a6 6 0 11-12 0C6 9.7 12 3.5 12 3.5z" />
+                  <circle cx="10" cy="14.5" r="1" /><circle cx="13.5" cy="12" r="0.6" />
+                </svg>
+              </div>
+            </div>
+            <div class="px-8 pb-8 pt-10">
+              <h3 class="font-display text-2xl font-medium text-espresso-900">Pedicure</h3>
+              <p class="mt-3 text-sm leading-relaxed text-espresso-700">
+                Un ritual de spa para tus pies: exfoliación, hidratación y esmaltado impecable en un ambiente de calma.
+              </p>
+              <p class="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-moka transition-colors duration-300 group-hover:text-espresso-900">
+                Ver ejemplos y precios
+                <svg class="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta: Gelish (clic → modal con ejemplos y precios) -->
+          <article data-servicio="gelish" role="button" tabindex="0" aria-haspopup="dialog"
+                   class="reveal group cursor-pointer overflow-hidden rounded-t-[4rem] rounded-b-3xl border border-arena bg-latte transition-all duration-300 hover:-translate-y-2 hover:border-moka hover:shadow-xl hover:shadow-moka/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moka focus-visible:ring-offset-2 focus-visible:ring-offset-crema" style="transition-delay:.25s">
+            <div class="relative">
+              <div class="h-52 overflow-hidden">
+                <img src="img/servicio-gelish.jpg" alt="Aplicación profesional de gelish en el salón" loading="lazy"
+                     class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              </div>
+              <span class="absolute left-6 top-5 rounded-full bg-crema/90 px-3.5 py-1 font-display text-sm italic text-espresso-900 backdrop-blur-sm">03</span>
+              <div class="absolute -bottom-7 right-6 flex h-14 w-14 items-center justify-center rounded-full border border-arena bg-crema text-moka shadow-lg transition-colors duration-300 group-hover:bg-moka group-hover:text-crema">
+                <!-- Ícono: destello / brillo -->
+                <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18.5 15.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2z" />
+                </svg>
+              </div>
+            </div>
+            <div class="px-8 pb-8 pt-10">
+              <h3 class="font-display text-2xl font-medium text-espresso-900">Aplicación de Gelish</h3>
+              <p class="mt-3 text-sm leading-relaxed text-espresso-700">
+                Color intenso y brillo espejo hasta por 3 semanas, con aplicación precisa que cuida tu uña natural.
+              </p>
+              <p class="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-moka transition-colors duration-300 group-hover:text-espresso-900">
+                Ver ejemplos y precios
+                <svg class="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta: Uñas Acrílicas / Esculturales (clic → modal con ejemplos y precios) -->
+          <article data-servicio="esculturales" role="button" tabindex="0" aria-haspopup="dialog"
+                   class="reveal group cursor-pointer overflow-hidden rounded-t-[4rem] rounded-b-3xl border border-arena bg-latte transition-all duration-300 hover:-translate-y-2 hover:border-moka hover:shadow-xl hover:shadow-moka/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moka focus-visible:ring-offset-2 focus-visible:ring-offset-crema" style="transition-delay:.35s">
+            <div class="relative">
+              <div class="h-52 overflow-hidden">
+                <img src="img/servicio-esculturales.jpg" alt="Muestrario de tips y formas para uñas esculturales" loading="lazy"
+                     class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              </div>
+              <span class="absolute left-6 top-5 rounded-full bg-crema/90 px-3.5 py-1 font-display text-sm italic text-espresso-900 backdrop-blur-sm">04</span>
+              <div class="absolute -bottom-7 right-6 flex h-14 w-14 items-center justify-center rounded-full border border-arena bg-crema text-moka shadow-lg transition-colors duration-300 group-hover:bg-moka group-hover:text-crema">
+                <!-- Ícono: uña almendra esculpida -->
+                <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.5c3 4.5 4.5 8.5 4.5 12a4.5 4.5 0 11-9 0c0-3.5 1.5-7.5 4.5-12z" />
+                  <path stroke-linecap="round" d="M12 21.5v-3" />
+                </svg>
+              </div>
+            </div>
+            <div class="px-8 pb-8 pt-10">
+              <h3 class="font-display text-2xl font-medium text-espresso-900">Uñas Esculturales</h3>
+              <p class="mt-3 text-sm leading-relaxed text-espresso-700">
+                Acrílico y esculpidos a tu medida: largo, forma y diseño personalizados con estructura resistente.
+              </p>
+              <p class="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-moka transition-colors duration-300 group-hover:text-espresso-900">
+                Ver ejemplos y precios
+                <svg class="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mini galería · Imágenes representativas (Unsplash/Pexels) — reemplazar por fotos reales del local -->
+        <div class="mt-20 md:mt-28">
+          <p class="reveal mb-10 flex items-center justify-center gap-2 text-center text-xs font-bold uppercase tracking-widest2 text-moka">
+            <span aria-hidden="true">✦</span> Directo de nuestra barra <span aria-hidden="true">✦</span>
+          </p>
+          <div class="grid gap-5 sm:grid-cols-3 md:gap-8">
+            <figure class="reveal overflow-hidden rounded-t-full rounded-b-3xl border border-arena shadow-lg shadow-espresso-900/10">
+              <img src="img/galeria-proceso.jpg" alt="Nail artist trabajando el detalle de un manicure" loading="lazy"
+                   class="h-72 w-full object-cover transition-transform duration-700 hover:scale-105 md:h-80" />
+            </figure>
+            <div class="sm:translate-y-8">
+              <figure class="reveal overflow-hidden rounded-t-full rounded-b-3xl border border-arena shadow-lg shadow-espresso-900/10" style="transition-delay:.15s">
+                <img src="img/galeria-clasico.jpg" alt="Manicure rojo clásico recién terminado en el salón" loading="lazy"
+                     class="h-72 w-full object-cover transition-transform duration-700 hover:scale-105 md:h-80" />
+              </figure>
+            </div>
+            <figure class="reveal overflow-hidden rounded-t-full rounded-b-3xl border border-arena shadow-lg shadow-espresso-900/10" style="transition-delay:.3s">
+              <img src="img/galeria-glitter.jpg" alt="Uñas rosa con glitter bajo una luz cálida" loading="lazy"
+                   class="h-72 w-full object-cover transition-transform duration-700 hover:scale-105 md:h-80" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         5. UBICACIÓN Y HORARIOS
+    =================================================================== -->
+    <section id="ubicacion" class="scroll-mt-24 bg-latte py-20 md:py-28">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2 md:gap-16 md:px-8">
+
+        <!-- Información -->
+        <div class="reveal">
+          <p class="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-widest2 text-moka">
+            <span aria-hidden="true">✦</span> Visítanos
+          </p>
+          <h2 class="font-display text-4xl font-light leading-tight text-espresso-900 md:text-5xl">
+            Tu momento te espera <em class="italic text-moka">en Lomas</em>
+          </h2>
+
+          <address class="mt-8 not-italic">
+            <p class="flex items-start gap-3 text-base leading-relaxed text-espresso-800 md:text-lg">
+              <svg class="mt-1 h-5 w-5 shrink-0 text-moka" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              Cordillera Real 225-Loc 8, Lomas 3ra Secc,<br />78216 San Luis Potosí, S.L.P.
+            </p>
+          </address>
+
+          <!-- Horario destacado -->
+          <div class="mt-8 inline-flex items-center gap-4 rounded-2xl border border-arena bg-crema px-6 py-4">
+            <svg class="h-8 w-8 text-oro" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 7.5V12l3 2" />
+            </svg>
+            <div>
+              <p class="font-display text-2xl italic text-espresso-900">Abrimos a las 9:00 a.m.</p>
+              <p class="mt-0.5 text-sm text-espresso-700">Lun – Vie · 9:00 a.m. a 7:00 p.m. &nbsp;·&nbsp; Sáb · 9:00 a.m. a 2:00 p.m.</p>
+            </div>
+          </div>
+
+          <!-- CTA secundario: Cómo llegar -->
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Espresso+Nail+Bar%2C+Cordillera+Real+225-Loc+8%2C+Lomas+3ra+Secc%2C+78216+San+Luis+Potos%C3%AD"
+               target="_blank" rel="noopener"
+               class="group inline-flex items-center gap-3 rounded-full border-2 border-espresso-900 px-8 py-4 text-base font-bold text-espresso-900 transition-all duration-300 hover:-translate-y-0.5 hover:bg-espresso-900 hover:text-crema">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.5L3.5 9v9L9 15.5l6 2.5 5.5-2.5v-9L15 9 9 6.5zM9 6.5v9M15 9v9" />
+              </svg>
+              Cómo llegar
+            </a>
+            <a href="https://wa.me/524445722259?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Espresso%20Nail%20Bar"
+               target="_blank" rel="noopener"
+               class="inline-flex items-center rounded-full bg-moka px-8 py-4 text-base font-bold text-crema shadow-lg shadow-moka/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-espresso-900">
+              Reserva tu cita
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa embebido en marco de arco -->
+        <div class="reveal" style="transition-delay:.15s">
+          <div class="overflow-hidden rounded-t-full rounded-b-3xl border border-arena shadow-2xl shadow-espresso-900/15">
+            <iframe
+              title="Mapa de ubicación de Espresso Nail Bar"
+              src="https://maps.google.com/maps?q=Cordillera%20Real%20225%2C%20Lomas%203ra%20Secc%2C%2078216%20San%20Luis%20Potos%C3%AD&z=16&output=embed"
+              class="h-[26rem] w-full border-0 md:h-[30rem]"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Banda final de conversión
+    =================================================================== -->
+    <section class="bg-espresso-950 py-20 text-center md:py-24">
+      <div class="reveal mx-auto max-w-3xl px-5">
+        <h2 class="font-display text-4xl font-light leading-tight text-crema md:text-5xl">
+          ¿Lista para tu <em class="italic text-oro">momento espresso</em>?
+        </h2>
+        <p class="mt-5 text-base text-crema/70 md:text-lg">Agenda hoy y vive la experiencia mejor calificada de San Luis Potosí.</p>
+        <a href="https://wa.me/524445722259?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Espresso%20Nail%20Bar"
+           target="_blank" rel="noopener"
+           class="group mt-9 inline-flex items-center gap-3 rounded-full bg-crema px-10 py-5 text-lg font-bold text-espresso-900 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-moka hover:text-crema">
+          Agendar Cita Ahora
+          <svg class="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         MODAL DE SERVICIO — ejemplos y precios (se llena con JS)
+    =================================================================== -->
+    <div id="modal-servicio" class="pointer-events-none fixed inset-0 z-[70] flex items-end justify-center opacity-0 transition-opacity duration-300 sm:items-center sm:p-6"
+         role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+      <!-- Fondo oscurecido: clic para cerrar -->
+      <div id="modal-fondo" class="absolute inset-0 bg-espresso-950/70 backdrop-blur-sm"></div>
+
+      <!-- Panel -->
+      <div id="modal-panel" class="relative max-h-[88vh] w-full max-w-lg translate-y-8 overflow-y-auto rounded-t-[2.5rem] bg-crema shadow-2xl transition-transform duration-300 sm:rounded-3xl sm:border sm:border-arena">
+        <!-- Imagen de cabecera -->
+        <div class="relative h-44 shrink-0 overflow-hidden sm:h-52">
+          <img id="modal-img" src="" alt="" class="h-full w-full object-cover" />
+          <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-espresso-950/50 to-transparent"></div>
+          <button id="modal-cerrar" aria-label="Cerrar ventana de servicio"
+                  class="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-crema/95 text-espresso-900 shadow-lg transition-colors hover:bg-moka hover:text-crema">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
+        </div>
+
+        <!-- Contenido -->
+        <div class="p-7 md:p-9">
+          <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest2 text-moka">
+            <span aria-hidden="true">✦</span> Ejemplos y precios
+          </p>
+          <h3 id="modal-titulo" class="mt-2 font-display text-3xl font-medium text-espresso-900"></h3>
+
+          <!-- Lista de variantes con precio aproximado -->
+          <ul id="modal-lista" class="mt-6 divide-y divide-arena border-y border-arena"></ul>
+
+          <p class="mt-5 text-xs leading-relaxed text-espresso-700/80">
+            * Precios aproximados en pesos mexicanos. Pueden variar según largo, diseño y estado de las uñas; confirma tu cotización al reservar.
+          </p>
+
+          <a id="modal-cta" href="#" target="_blank" rel="noopener"
+             class="group mt-7 inline-flex w-full items-center justify-center gap-3 rounded-full bg-espresso-900 px-8 py-4 text-base font-bold text-crema shadow-lg shadow-espresso-900/20 transition-all duration-300 hover:bg-moka">
+            Reservar este servicio
+            <svg class="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ==================================================================
+       6. FOOTER
+  =================================================================== -->
+  <footer class="border-t border-crema/10 bg-espresso-950 py-12 text-crema">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-8 px-5 md:flex-row md:justify-between md:px-8">
+
+      <!-- Logo -->
+      <p class="leading-none">
+        <span class="font-display text-2xl italic font-medium">Espresso</span>
+        <span class="ml-1.5 align-middle text-[0.6rem] font-bold uppercase tracking-widest2 text-oro">Nail Bar</span>
+      </p>
+
+      <!-- Redes sociales · TODO: colocar los enlaces reales de los perfiles -->
+      <ul class="flex items-center gap-4">
+        <li>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Espresso Nail Bar"
+             class="flex h-11 w-11 items-center justify-center rounded-full border border-crema/20 transition-all duration-300 hover:-translate-y-1 hover:border-oro hover:text-oro">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook de Espresso Nail Bar"
+             class="flex h-11 w-11 items-center justify-center rounded-full border border-crema/20 transition-all duration-300 hover:-translate-y-1 hover:border-oro hover:text-oro">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3V11H9v3h2.3v7h2.2z" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/524445722259" target="_blank" rel="noopener" aria-label="WhatsApp de Espresso Nail Bar"
+             class="flex h-11 w-11 items-center justify-center rounded-full border border-crema/20 transition-all duration-300 hover:-translate-y-1 hover:border-oro hover:text-oro">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Derechos reservados (el año se actualiza con JS) -->
+      <p class="text-sm text-crema/50">© <span id="year">2026</span> Espresso Nail Bar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==================================================================
+       VANILLA JAVASCRIPT — interactividad
+  =================================================================== -->
+  <script>
+    // ---------- 1. Header: fondo sólido + sombra al hacer scroll ----------
+    const header = document.getElementById('header');
+    const onScroll = () => {
+      const scrolled = window.scrollY > 24;
+      header.classList.toggle('bg-crema/90', scrolled);
+      header.classList.toggle('backdrop-blur-md', scrolled);
+      header.classList.toggle('shadow-md', scrolled);
+      header.classList.toggle('shadow-espresso-900/5', scrolled);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll(); // estado inicial correcto si la página carga ya scrolleada
+
+    // ---------- 2. Menú móvil: abrir/cerrar con animación de hamburguesa ----------
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuLines = menuBtn.querySelectorAll('.menu-line');
+    let menuOpen = false;
+
+    const toggleMenu = (open) => {
+      menuOpen = open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      mobileMenu.classList.toggle('opacity-0', !open);
+      mobileMenu.classList.toggle('pointer-events-none', !open);
+      mobileMenu.classList.toggle('-z-10', !open);
+      mobileMenu.classList.toggle('z-40', open);
+      document.body.classList.toggle('overflow-hidden', open);
+      // Hamburguesa → X
+      menuLines[0].style.transform = open ? 'translateY(8px) rotate(45deg)' : '';
+      menuLines[1].style.opacity   = open ? '0' : '1';
+      menuLines[2].style.transform = open ? 'translateY(-8px) rotate(-45deg)' : '';
+    };
+
+    menuBtn.addEventListener('click', () => toggleMenu(!menuOpen));
+    // Cerrar el menú al elegir cualquier enlace
+    document.querySelectorAll('.mobile-link').forEach((link) =>
+      link.addEventListener('click', () => toggleMenu(false))
+    );
+
+    // ---------- 3. Revelado de secciones al hacer scroll (IntersectionObserver) ----------
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target); // se anima una sola vez
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // ---------- 4. Año dinámico en el footer ----------
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ---------- 5. Modal de servicios: ejemplos y precios aproximados ----------
+    // TODO: ajustar nombres y precios a la lista oficial del salón.
+    const SERVICIOS = {
+      manicure: {
+        titulo: 'Manicure',
+        img: 'img/servicio-manicure.jpg',
+        alt: 'Manicure nude elegante con acabado natural',
+        opciones: [
+          { nombre: 'Manicure clásico',  detalle: 'Limado, cutícula, hidratación y esmalte tradicional.',            precio: '$180' },
+          { nombre: 'Manicure ruso',     detalle: 'Técnica en seco con acabado ultra limpio y más duradero.',        precio: '$260' },
+          { nombre: 'Manicure spa',      detalle: 'Exfoliación, mascarilla e hidratación profunda + esmaltado.',     precio: '$320' },
+        ],
+      },
+      pedicure: {
+        titulo: 'Pedicure',
+        img: 'img/servicio-pedicure.jpg',
+        alt: 'Sillones de pedicure spa en un salón cálido y elegante',
+        opciones: [
+          { nombre: 'Pedicure exprés',   detalle: 'Limado, cutícula y esmaltado para retocar entre citas.',          precio: '$260' },
+          { nombre: 'Pedicure spa',      detalle: 'Ritual completo: exfoliación, hidratación y masaje relajante.',   precio: '$380' },
+          { nombre: 'Pedicure + gelish', detalle: 'Ritual spa con esmaltado en gel de larga duración.',              precio: '$450' },
+        ],
+      },
+      gelish: {
+        titulo: 'Aplicación de Gelish',
+        img: 'img/servicio-gelish.jpg',
+        alt: 'Aplicación profesional de gelish en el salón',
+        opciones: [
+          { nombre: 'Gelish en manos',        detalle: 'Color uniforme y brillo espejo hasta por 3 semanas.',        precio: '$280' },
+          { nombre: 'Gelish + manicure ruso', detalle: 'La combinación más pedida: limpieza profunda + gel.',        precio: '$400' },
+          { nombre: 'Retiro de gelish',       detalle: 'Retiro seguro que protege tu uña natural.',                  precio: '$100' },
+        ],
+      },
+      esculturales: {
+        titulo: 'Uñas Esculturales',
+        img: 'img/servicio-esculturales.jpg',
+        alt: 'Muestrario de tips y formas para uñas esculturales',
+        opciones: [
+          { nombre: 'Acrílicas naturales',       detalle: 'Estructura resistente con acabado discreto y elegante.',  precio: '$450' },
+          { nombre: 'Esculturales con diseño',   detalle: 'Largo, forma y nail art personalizados a tu estilo.',     precio: '$550' },
+          { nombre: 'Retoque / relleno',         detalle: 'Mantenimiento cada 3–4 semanas para un set impecable.',   precio: '$350' },
+        ],
+      },
+    };
+
+    const modal       = document.getElementById('modal-servicio');
+    const modalPanel  = document.getElementById('modal-panel');
+    const modalImg    = document.getElementById('modal-img');
+    const modalTitulo = document.getElementById('modal-titulo');
+    const modalLista  = document.getElementById('modal-lista');
+    const modalCta    = document.getElementById('modal-cta');
+    let ultimoDisparador = null; // para devolver el foco al cerrar
+
+    const abrirModal = (clave, disparador) => {
+      const s = SERVICIOS[clave];
+      if (!s) return;
+      ultimoDisparador = disparador || null;
+
+      // Poblar contenido
+      modalImg.src = s.img;
+      modalImg.alt = s.alt;
+      modalTitulo.textContent = s.titulo;
+      modalLista.innerHTML = s.opciones.map((o) => `
+        <li class="flex items-baseline justify-between gap-4 py-4">
+          <div>
+            <p class="font-semibold text-espresso-900">${o.nombre}</p>
+            <p class="mt-0.5 text-sm leading-relaxed text-espresso-700">${o.detalle}</p>
+          </div>
+          <span class="shrink-0 font-display text-lg italic text-moka">desde ${o.precio}*</span>
+        </li>`).join('');
+      modalCta.href = 'https://wa.me/524445722259?text=' +
+        encodeURIComponent(`Hola, me interesa el servicio de ${s.titulo} en Espresso Nail Bar. ¿Me ayudas a agendar una cita?`);
+
+      // Mostrar
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.setAttribute('aria-hidden', 'false');
+      modalPanel.classList.remove('translate-y-8');
+      document.body.classList.add('overflow-hidden');
+      document.getElementById('modal-cerrar').focus();
+    };
+
+    const cerrarModal = () => {
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modal.setAttribute('aria-hidden', 'true');
+      modalPanel.classList.add('translate-y-8');
+      document.body.classList.remove('overflow-hidden');
+      if (ultimoDisparador) ultimoDisparador.focus(); // accesibilidad: foco de regreso
+    };
+
+    // Tarjetas: clic o Enter/Espacio abren el modal
+    document.querySelectorAll('[data-servicio]').forEach((card) => {
+      card.addEventListener('click', () => abrirModal(card.dataset.servicio, card));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          abrirModal(card.dataset.servicio, card);
+        }
+      });
+    });
+
+    // Cierres: botón ✕, clic en el fondo o tecla Escape
+    document.getElementById('modal-cerrar').addEventListener('click', cerrarModal);
+    document.getElementById('modal-fondo').addEventListener('click', cerrarModal);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') cerrarModal();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Propuesta de diseño: no indexar hasta que el negocio la apruebe -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIA — Corte Láser y Doblez CNC | San Luis Potosí</title>
+  <meta name="description" content="MIA Corte láser y doblez CNC en San Luis Potosí: corte láser de fibra, doblez CNC de 100 ton, torneado, fresado, rectificado, soldadura y pailería. Priv. de Mariano Hidalgo 183, Barrio de Santiago. Tel. 444 249 6367.">
+  <meta name="theme-color" content="#0C0E10">
+
+  <!-- Open Graph / redes sociales (og:url y og:image absolutos se completan al publicar) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MIA Corte láser y doblez CNC">
+  <meta property="og:title" content="MIA — Corte Láser y Doblez CNC | San Luis Potosí">
+  <meta property="og:description" content="Corte láser de fibra, doblez CNC de 100 toneladas, maquinado y soldadura especializada en San Luis Potosí. Cotiza por WhatsApp: 444 249 6367.">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,700;10..72,800;10..72,900&family=IBM+Plex+Mono:wght@400;500&family=Saira:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23EE5A3C'/><path d='M18 76 L50 16 L82 76' stroke='%2321282C' stroke-width='10' fill='none'/><rect x='45' y='36' width='10' height='24' fill='%2321282C'/><line x1='50' y1='62' x2='50' y2='76' stroke='%2321282C' stroke-width='4'/><line x1='34' y1='84' x2='66' y2='84' stroke='%2321282C' stroke-width='6'/></svg>">
+
+  <!-- Datos estructurados para Google (negocio local). TODO: confirmar horario y agregar redes en sameAs -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MIA Corte láser y doblez CNC",
+    "description": "Taller de corte láser de fibra, doblez CNC de 100 toneladas, torneado, fresado, rectificado, soldadura y pailería en San Luis Potosí.",
+    "telephone": "+524442496367",
+    "image": "images/hero.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Priv. de Mariano Hidalgo 183, Barrio de Santiago",
+      "addressLocality": "San Luis Potosí",
+      "addressRegion": "S.L.P.",
+      "postalCode": "78049",
+      "addressCountry": "MX"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div style="background:#111;color:#cfcfcf;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 16px;position:relative;z-index:9999"><b style="color:#fff">Propuesta de diseño</b> preparada por AXIOMA IA para MIA Corte láser y doblez CNC · no es el sitio oficial</div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="MIA — inicio">
+        <svg class="logo" viewBox="0 0 240 56" aria-hidden="true">
+          <g class="logo__marca" transform="translate(4,2) scale(0.52)">
+            <path class="m-trazo" d="M10 74 L50 4 L90 74"/>
+            <path class="m-trazo" d="M28 74 L42 44 L47.5 55"/>
+            <path class="m-trazo" d="M52.5 55 L58 44 L72 74"/>
+            <path class="m-torreta" d="M44 30h12v26h-12Z"/>
+            <path class="m-torreta" d="M41 56h18l-5 9h-8Z"/>
+            <line class="m-laser" x1="50" y1="67" x2="50" y2="78"/>
+            <g class="m-chispa">
+              <line x1="50" y1="78" x2="50" y2="90"/>
+              <line x1="43" y1="84" x2="57" y2="84"/>
+              <line x1="45" y1="79" x2="55" y2="89"/>
+              <line x1="55" y1="79" x2="45" y2="89"/>
+            </g>
+            <line class="m-suelo" x1="34" y1="97" x2="66" y2="97"/>
+          </g>
+          <text x="64" y="40" class="logo__mia">MIA</text>
+          <text x="148" y="18" class="logo__sub">CORTE</text>
+          <text x="148" y="30" class="logo__sub">LÁSER</text>
+          <text x="148" y="42" class="logo__sub">CNC</text>
+        </svg>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajo">Trabajo</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#capacidades">Capacidades</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <!-- WhatsApp/teléfono oficial: 444 249 6367 -->
+        <a class="btn btn--laser nav__cta" href="https://wa.me/524442496367?text=Hola%20MIA%2C%20quiero%20cotizar%20un%20corte%20l%C3%A1ser" target="_blank" rel="noopener">Cotizar ahora</a>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__laser" aria-hidden="true"></div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="images/hero.jpg" alt="" loading="eager" fetchpriority="high" width="1920" height="2880">
+        <div class="hero__scrim"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <!-- marcas de plano técnico -->
+      <div class="hero__marks" aria-hidden="true">
+        <span class="mark mark--tl">+</span>
+        <span class="mark mark--tr">+</span>
+        <span class="mark mark--bl">+</span>
+        <span class="mark mark--br">+</span>
+      </div>
+
+      <div class="hero__content container">
+        <p class="tag reveal">[ TECNOLOGÍA, PRECISIÓN Y EXPERIENCIA A TU SERVICIO ]</p>
+
+        <h1 class="hero__title">
+          <span class="hero__line hero__line--outline reveal">DEL PLANO</span>
+          <span class="hero__beam" aria-hidden="true"></span>
+          <span class="hero__line reveal">A LA PIEZA</span>
+        </h1>
+
+        <p class="hero__sub reveal">
+          Corte láser de fibra, doblez CNC de 100 toneladas, maquinado y soldadura
+          especializada en San Luis Potosí. Filos limpios, ángulos exactos y entregas
+          puntuales para industria, arquitectura y diseño.
+        </p>
+
+        <div class="hero__ctas reveal">
+          <a class="btn btn--laser" href="https://wa.me/524442496367?text=Hola%20MIA%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .6-.1 1.2Z"/></svg>
+            Cotiza por WhatsApp
+          </a>
+          <a class="btn btn--ghost" href="#trabajo">Ver el trabajo <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <!-- TODO: confirmar con el taller la precisión (±0.1 mm) y el tiempo de cotización (48 h) -->
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <span class="stat__num" data-count="0.1" data-prefix="±" data-decimals="1">±0.1</span>
+          <span class="stat__label">mm de precisión</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="100">100</span>
+          <span class="stat__label">ton en doblez CNC</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="12">12</span>
+          <span class="stat__label">servicios industriales</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="48">48</span>
+          <span class="stat__label">h cotización express</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE MATERIALES ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>CORTE LÁSER DE FIBRA</span><i>◆</i><span>DOBLEZ CNC 100 TON</span><i>◆</i><span>TORNEADO CNC</span><i>◆</i><span>FRESADO CNC</span><i>◆</i><span>RECTIFICADO</span><i>◆</i><span>SOLDADURA LÁSER</span><i>◆</i><span>PAILERÍA</span><i>◆</i><span>SANDBLASTEADO</span><i>◆</i>
+        <span>CORTE LÁSER DE FIBRA</span><i>◆</i><span>DOBLEZ CNC 100 TON</span><i>◆</i><span>TORNEADO CNC</span><i>◆</i><span>FRESADO CNC</span><i>◆</i><span>RECTIFICADO</span><i>◆</i><span>SOLDADURA LÁSER</span><i>◆</i><span>PAILERÍA</span><i>◆</i><span>SANDBLASTEADO</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">[ 01 / SERVICIOS ]</p>
+          <h2 class="section__title">LO QUE HACEMOS<span class="dot">.</span></h2>
+        </header>
+
+        <div class="servicios">
+          <article class="servicio reveal">
+            <!-- TODO: cambiar por foto real del servicio (misma ruta) -->
+            <figure class="servicio__foto" aria-hidden="true">
+              <img src="images/corte-1.jpg" alt="" loading="lazy" width="1200" height="1800">
+            </figure>
+            <span class="servicio__num">01</span>
+            <div class="servicio__icon" aria-hidden="true">
+              <!-- cabezal láser cortando lámina -->
+              <svg viewBox="0 0 48 48"><path class="i-line" d="M19 5h10l-2 7h-6Z"/><path class="i-line" d="M22 12h4v5h-4Z"/><path class="i-laser" d="M24 17v13"/><path class="i-line" d="M4 32h16m8 0h16"/><circle class="i-dot" cx="24" cy="31" r="2.2"/><path class="i-laser" d="M24 35l-4 6m4-6l4 6m-4-5v7"/></svg>
+            </div>
+            <h3>Corte láser CNC por fibra</h3>
+            <p>Láser de fibra óptica sobre lámina y placa: filo limpio, sin rebaba y listo para ensamble. Geometrías complejas, barrenos y destajes en una sola pasada.</p>
+            <ul class="servicio__specs">
+              <li>Acero al carbón e inoxidable</li>
+              <li>Aluminio y más aleaciones</li>
+              <li>Grabado y marcado de piezas</li>
+            </ul>
+          </article>
+
+          <article class="servicio reveal">
+            <!-- TODO: cambiar por foto real del servicio (misma ruta) -->
+            <figure class="servicio__foto" aria-hidden="true">
+              <img src="images/bobina-acero.jpg" alt="" loading="lazy" width="1200" height="800">
+            </figure>
+            <span class="servicio__num">02</span>
+            <div class="servicio__icon" aria-hidden="true">
+              <!-- punzón doblando lámina en V sobre la matriz -->
+              <svg viewBox="0 0 48 48"><path class="i-line" d="M21 4h6v8h-6Z"/><path class="i-line" d="M18 12h12l-6 10Z"/><path class="i-laser" d="M6 26l18 8 18-8"/><circle class="i-dot" cx="24" cy="34" r="2.2"/><path class="i-line" d="M14 44l10-8 10 8"/><path class="i-dot-line" d="M4 44h40"/></svg>
+            </div>
+            <h3>Doblez CNC de 100 ton</h3>
+            <p>Prensa dobladora CNC de 100 toneladas: ángulos exactos y repetibles, pieza tras pieza. Ideal para gabinetes, chasis, escuadras y perfiles.</p>
+            <ul class="servicio__specs">
+              <li>Capacidad de 100 toneladas</li>
+              <li>Ángulos repetibles</li>
+              <li>Series cortas y producción</li>
+            </ul>
+          </article>
+
+          <article class="servicio reveal">
+            <!-- TODO: cambiar por foto real del servicio (misma ruta) -->
+            <figure class="servicio__foto" aria-hidden="true">
+              <img src="images/precision.jpg" alt="" loading="lazy" width="1200" height="800">
+            </figure>
+            <span class="servicio__num">03</span>
+            <div class="servicio__icon" aria-hidden="true">
+              <!-- torno: chuck, pieza escalonada y buril con viruta -->
+              <svg viewBox="0 0 48 48"><path class="i-dot-line" d="M2 24h44"/><path class="i-line" d="M4 12h8v24H4Z"/><path class="i-line" d="M12 17h18v14H12Z"/><path class="i-line" d="M30 20h12v8H30Z"/><path class="i-line" d="M36 28l-4 12h9Z"/><circle class="i-dot" cx="36" cy="28" r="1.8"/><path class="i-laser" d="M39 25l4-4m-2 7l5-2"/></svg>
+            </div>
+            <h3>Maquinado industrial</h3>
+            <p>Torneado convencional y CNC, fresado CNC, rectificado cilíndrico y erosión por penetración. Piezas a plano con tolerancias finas.</p>
+            <ul class="servicio__specs">
+              <li>Torneado CNC y convencional</li>
+              <li>Fresado CNC</li>
+              <li>Rectificado · Erosión</li>
+            </ul>
+          </article>
+
+          <article class="servicio reveal">
+            <!-- TODO: cambiar por foto real del servicio (misma ruta) -->
+            <figure class="servicio__foto" aria-hidden="true">
+              <img src="images/chispas.jpg" alt="" loading="lazy" width="1200" height="2131">
+            </figure>
+            <span class="servicio__num">04</span>
+            <div class="servicio__icon" aria-hidden="true">
+              <!-- soplete con arco y cordón de soldadura entre placas -->
+              <svg viewBox="0 0 48 48"><path class="i-line" d="M36 4l8 8-12 12-8-8Z"/><path class="i-line" d="M28 20l-6 6"/><path class="i-laser" d="M22 26l-3 5 4-1-3 6"/><path class="i-line" d="M4 38h14m12 0h14"/><path class="i-laser" d="M18 38q6-7 12 0"/><circle class="i-dot" cx="24" cy="34" r="1.8"/><path class="i-laser" d="M11 33l-4-4m30 4l4-4"/></svg>
+            </div>
+            <h3>Soldadura y pailería</h3>
+            <p>Soldadura láser y de microalambre, pailería y sandblasteado. Fabricamos, unimos y damos acabado a tus piezas en un solo lugar.</p>
+            <ul class="servicio__specs">
+              <li>Soldadura láser</li>
+              <li>Soldadura microalambre</li>
+              <li>Pailería · Sandblasteado</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- servicios tomados del catálogo oficial de MIA (PDF) -->
+        <div class="catalogo reveal">
+          <p class="catalogo__titulo">CATÁLOGO COMPLETO <b>// SERVICIOS INDUSTRIALES Y DE MAQUINADO</b></p>
+          <ul class="catalogo-lista">
+            <li>Corte láser CNC por fibra</li>
+            <li>Doblez CNC de 100 ton</li>
+            <li>Torneado convencional</li>
+            <li>Torneado CNC</li>
+            <li>Fresado CNC</li>
+            <li>Rectificado cilíndrico</li>
+            <li>Erosión por penetración</li>
+            <li>Sandblasteado</li>
+            <li>Pailería</li>
+            <li>Soldadura láser</li>
+            <li>Soldadura microalambre</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA / TRABAJO ============ -->
+    <section class="section section--alt" id="trabajo">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">[ 02 / TRABAJO ]</p>
+          <h2 class="section__title">EL METAL HABLA<span class="dot">.</span></h2>
+          <p class="section__sub">Cortes, dobleces y acabados salidos del taller. Cada pieza pasa control de calidad antes de entregarse.</p>
+        </header>
+
+        <div class="filtros reveal" role="group" aria-label="Filtrar galería">
+          <button class="filtro is-active" data-filter="todo" aria-pressed="true">Todo</button>
+          <button class="filtro" data-filter="corte" aria-pressed="false">Corte láser</button>
+          <button class="filtro" data-filter="taller" aria-pressed="false">Taller</button>
+          <button class="filtro" data-filter="material" aria-pressed="false">Materiales</button>
+        </div>
+
+        <!-- TODO: reemplazar fotos de stock por trabajos reales de MIA (mismas rutas en images/) -->
+        <div class="galeria">
+          <figure class="obra reveal" data-cat="corte">
+            <img src="images/corte-1.jpg" alt="Corte láser sobre lámina de acero" loading="lazy" width="1200" height="1800">
+            <figcaption><span class="obra__cat">CORTE LÁSER</span><span class="obra__nombre">Lámina de acero al carbón</span></figcaption>
+          </figure>
+          <figure class="obra obra--tall reveal" data-cat="corte">
+            <img src="images/panel-decorativo.jpg" alt="Panel decorativo cortado con láser" loading="lazy" width="1200" height="1861">
+            <figcaption><span class="obra__cat">CORTE LÁSER</span><span class="obra__nombre">Celosía arquitectónica</span></figcaption>
+          </figure>
+          <figure class="obra reveal" data-cat="corte">
+            <img src="images/corte-2.jpg" alt="Máquina láser cortando en serie" loading="lazy" width="1200" height="1800">
+            <figcaption><span class="obra__cat">CORTE LÁSER</span><span class="obra__nombre">Producción en serie</span></figcaption>
+          </figure>
+          <figure class="obra reveal" data-cat="taller">
+            <img src="images/chispas.jpg" alt="Acabado de pieza metálica con chispas" loading="lazy" width="1200" height="2131">
+            <figcaption><span class="obra__cat">TALLER</span><span class="obra__nombre">Acabado y pulido</span></figcaption>
+          </figure>
+          <figure class="obra reveal" data-cat="corte">
+            <img src="images/precision.jpg" alt="Detalle de corte de precisión" loading="lazy" width="1200" height="800">
+            <figcaption><span class="obra__cat">CORTE LÁSER</span><span class="obra__nombre">Detalle de precisión</span></figcaption>
+          </figure>
+          <figure class="obra obra--tall reveal" data-cat="taller">
+            <img src="images/maquina-2.jpg" alt="Centro de corte láser en operación" loading="lazy" width="1200" height="1800">
+            <figcaption><span class="obra__cat">TALLER</span><span class="obra__nombre">Centro de corte en operación</span></figcaption>
+          </figure>
+          <figure class="obra reveal" data-cat="material">
+            <img src="images/bobina-acero.jpg" alt="Bobina de acero en almacén" loading="lazy" width="1200" height="800">
+            <figcaption><span class="obra__cat">MATERIALES</span><span class="obra__nombre">Acero calibre industrial</span></figcaption>
+          </figure>
+          <figure class="obra reveal" data-cat="material">
+            <img src="images/almacen.jpg" alt="Almacén de materia prima metálica" loading="lazy" width="1200" height="800">
+            <figcaption><span class="obra__cat">MATERIALES</span><span class="obra__nombre">Materia prima certificada</span></figcaption>
+          </figure>
+          <figure class="obra reveal" data-cat="taller">
+            <img src="images/maquina-1.jpg" alt="Corte láser en proceso" loading="lazy" width="1200" height="1800">
+            <figcaption><span class="obra__cat">TALLER</span><span class="obra__nombre">Corte en proceso</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESO ============ -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">[ 03 / PROCESO ]</p>
+          <h2 class="section__title">DE TU IDEA AL ACERO<span class="dot">.</span></h2>
+        </header>
+
+        <ol class="proceso">
+          <li class="paso reveal">
+            <span class="paso__num">01</span>
+            <h3>Mándanos tu plano</h3>
+            <p>DXF, DWG, AI o PDF. ¿No tienes plano? Un boceto, una foto o la muestra física también funcionan.</p>
+          </li>
+          <li class="paso reveal">
+            <span class="paso__num">02</span>
+            <h3>Cotizamos</h3>
+            <p>Precio y tiempo de entrega claros, sin letras chiquitas. Cotización express en menos de 48 horas.</p>
+          </li>
+          <li class="paso reveal">
+            <span class="paso__num">03</span>
+            <h3>Fabricamos</h3>
+            <p>Corte, doblez, grabado y acabado. Cada pieza se verifica contra plano antes de salir del taller.</p>
+          </li>
+          <li class="paso reveal">
+            <span class="paso__num">04</span>
+            <h3>Entregamos</h3>
+            <p>Recoge en taller o te lo enviamos. Piezas listas para ensamblar, pintar o instalar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CAPACIDADES ============ -->
+    <section class="section section--alt" id="capacidades">
+      <div class="container capacidades__grid">
+        <header class="section__head reveal">
+          <p class="tag">[ 04 / CAPACIDADES ]</p>
+          <h2 class="section__title">FICHA TÉCNICA<span class="dot">.</span></h2>
+          <p class="section__sub">Espesores y dimensiones máximas de trabajo. ¿Tu proyecto pide algo fuera de tabla? Pregúntanos, casi siempre hay manera.</p>
+          <a class="btn btn--ghost reveal" href="https://wa.me/524442496367?text=Hola%20MIA%2C%20tengo%20una%20duda%20t%C3%A9cnica" target="_blank" rel="noopener">Consulta técnica <span aria-hidden="true">→</span></a>
+        </header>
+
+        <!-- Fuente de fibra y prensa de 100 ton: confirmadas por el catálogo oficial.
+             TODO: confirmar espesores máximos y área de corte con el taller -->
+        <div class="ficha reveal" role="table" aria-label="Capacidades técnicas">
+          <div class="ficha__row" role="row"><span role="cell">FUENTE DE CORTE</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">láser de fibra óptica</span></div>
+          <div class="ficha__row" role="row"><span role="cell">PRENSA DE DOBLEZ</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">100 toneladas</span></div>
+          <div class="ficha__row" role="row"><span role="cell">ACERO AL CARBÓN</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">0.9 — 19 mm</span></div>
+          <div class="ficha__row" role="row"><span role="cell">ACERO INOXIDABLE</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">0.9 — 12 mm</span></div>
+          <div class="ficha__row" role="row"><span role="cell">ALUMINIO</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">0.9 — 10 mm</span></div>
+          <div class="ficha__row" role="row"><span role="cell">ÁREA DE CORTE</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">1500 × 3000 mm</span></div>
+          <div class="ficha__row" role="row"><span role="cell">FORMATOS</span><span class="ficha__linea" aria-hidden="true"></span><span role="cell">DXF · DWG · AI · PDF</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="section" id="nosotros">
+      <div class="container nosotros">
+        <div class="nosotros__foto reveal">
+          <img src="images/maquina-3.jpg" alt="Taller de MIA con equipo de corte láser" loading="lazy" width="1200" height="800">
+          <span class="nosotros__sello" aria-hidden="true">HECHO<br>EN<br>MX</span>
+        </div>
+        <div class="nosotros__texto">
+          <p class="tag reveal">[ 05 / NOSOTROS ]</p>
+          <h2 class="section__title reveal">MIA ES TALLER,<br>NO INTERMEDIARIO<span class="dot">.</span></h2>
+          <p class="reveal">
+            Aquí el que te cotiza es el mismo que opera la máquina. Sin vueltas, sin
+            revendedores: hablas directo con quien va a cortar tu pieza, y eso se nota
+            en el precio, en el tiempo y en el resultado.
+          </p>
+          <p class="reveal">
+            Desde nuestro taller en el Barrio de Santiago, San Luis Potosí, trabajamos
+            igual una pieza única que una serie de mil: con el plano en la mano, el
+            material correcto y la máquina calibrada.
+          </p>
+          <ul class="valores reveal">
+            <li><strong>Trato directo</strong> — hablas con el taller, no con un call center.</li>
+            <li><strong>Precisión</strong> — cada pieza se verifica contra plano.</li>
+            <li><strong>Puntualidad</strong> — la fecha que te damos es la fecha que cumplimos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section class="ctaband">
+      <div class="container ctaband__inner reveal">
+        <h2 class="ctaband__title">¿TIENES UN PLANO<br><span>EN LA MANO?</span></h2>
+        <p>Mándalo por WhatsApp y te cotizamos hoy mismo.</p>
+        <a class="btn btn--laser btn--xl" href="https://wa.me/524442496367?text=Hola%20MIA%2C%20te%20mando%20mi%20plano%20para%20cotizar" target="_blank" rel="noopener">Mandar mi plano</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="tag">[ 06 / CONTACTO ]</p>
+          <h2 class="section__title">HABLEMOS DE TU PIEZA<span class="dot">.</span></h2>
+        </header>
+
+        <div class="contacto">
+          <form class="form reveal" id="formCotiza">
+            <div class="form__row">
+              <label class="campo">
+                <span>Nombre</span>
+                <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre">
+              </label>
+              <label class="campo">
+                <span>Teléfono</span>
+                <input type="tel" name="telefono" autocomplete="tel" placeholder="444 000 0000">
+              </label>
+            </div>
+            <label class="campo">
+              <span>Material</span>
+              <select name="material">
+                <option value="Acero al carbón">Acero al carbón</option>
+                <option value="Acero inoxidable">Acero inoxidable</option>
+                <option value="Aluminio">Aluminio</option>
+                <option value="Otro / no sé aún">Otro / no sé aún</option>
+              </select>
+            </label>
+            <label class="campo">
+              <span>Cuéntanos tu proyecto</span>
+              <textarea name="mensaje" rows="4" required placeholder="Ej. Necesito 20 placas de acero de 6 mm con este diseño…"></textarea>
+            </label>
+            <button type="submit" class="btn btn--laser btn--full">Enviar por WhatsApp</button>
+            <p class="form__nota">El formulario abre WhatsApp con tu mensaje listo para enviar. Ahí mismo puedes adjuntar tu plano o fotos.</p>
+          </form>
+
+          <div class="datos reveal">
+            <!-- Teléfono y dirección oficiales. TODO: falta el correo y el horario reales -->
+            <a class="dato" href="https://wa.me/524442496367" target="_blank" rel="noopener">
+              <span class="dato__label">WHATSAPP</span>
+              <span class="dato__valor">444 249 6367</span>
+            </a>
+            <a class="dato" href="tel:+524442496367">
+              <span class="dato__label">TELÉFONO</span>
+              <span class="dato__valor">(444) 249 6367</span>
+            </a>
+            <a class="dato" href="mailto:contacto@miacortelaser.com">
+              <span class="dato__label">CORREO</span>
+              <span class="dato__valor">contacto@miacortelaser.com</span>
+            </a>
+            <a class="dato" href="https://maps.google.com/?q=Priv.+de+Mariano+Hidalgo+183,+Barrio+de+Santiago,+78049+San+Luis+Potos%C3%AD,+S.L.P." target="_blank" rel="noopener">
+              <span class="dato__label">DIRECCIÓN</span>
+              <span class="dato__valor">Priv. de Mariano Hidalgo 183, Barrio de Santiago, 78049 San Luis Potosí, S.L.P.</span>
+            </a>
+            <div class="dato">
+              <span class="dato__label">HORARIO</span>
+              <!-- TODO: horario real -->
+              <span class="dato__valor">Lun – Vie · 9:00 – 18:00<br>Sáb · 9:00 – 14:00</span>
+            </div>
+            <div class="dato dato--social">
+              <span class="dato__label">SÍGUENOS</span>
+              <div class="social">
+                <!-- TODO: enlaces reales de redes -->
+                <a href="#" aria-label="Facebook de MIA"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.6V4.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4v2.4H7.6V14h2.7v8h3.2Z"/></svg></a>
+                <a href="#" aria-label="Instagram de MIA"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 4.3c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.3 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.6-1.3 3.8-3.9 3.9-1 0-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.3-3.9-3.9 0-1-.1-1.3-.1-3.8s0-2.8.1-3.8C4.4 5.7 5.6 4.5 8.2 4.4c1-.1 1.3-.1 3.8-.1ZM12 2C9.4 2 9.1 2 8.1 2.1 4.6 2.2 2.7 4.1 2.6 7.6 2.5 8.6 2.5 9 2.5 11.5s0 2.9.1 3.9c.1 3.5 2 5.4 5.5 5.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.5-.1 5.4-2 5.5-5.5.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-3.5-2-5.4-5.5-5.5C14.9 2 14.6 2 12 2Zm0 4.6a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8Zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm5.1-9.4a1.1 1.1 0 1 0 0 2.3 1.1 1.1 0 0 0 0-2.3Z"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mapa reveal">
+          <iframe src="https://www.google.com/maps?q=Priv.+de+Mariano+Hidalgo+183,+Barrio+de+Santiago,+78049+San+Luis+Potos%C3%AD,+S.L.P.&output=embed" title="Ubicación del taller MIA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__marca" aria-hidden="true">MIA</p>
+      <div class="footer__info">
+        <p>MIA — Corte láser y doblez CNC · San Luis Potosí</p>
+        <nav class="footer__links" aria-label="Enlaces del pie">
+          <a href="#servicios">Servicios</a>
+          <a href="#trabajo">Trabajo</a>
+          <a href="#capacidades">Capacidades</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <p class="footer__legal">© <span id="anio">2026</span> MIA. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-float" href="https://wa.me/524442496367?text=Hola%20MIA%2C%20quiero%20informes" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .6-.1 1.2Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
