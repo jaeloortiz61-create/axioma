@@ -822,3 +822,8 @@ a.dato:hover .dato__valor { color: var(--aqua); }
 
   .emergencia__inner { justify-content: center; text-align: center; }
 }
+
+/* Ajuste celular: el formulario no debe desbordar la pantalla */
+.contacto > * { min-width: 0; }
+.form input, .form select, .form textarea { min-width: 0; width: 100%; }
+@media (max-width: 520px) { .form { padding: 24px 18px; } }
