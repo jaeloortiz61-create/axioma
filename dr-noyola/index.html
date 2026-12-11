@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dr. José de Jesús Eduardo Noyola Cherpitel · Psiquiatra en San Luis Potosí</title>
+<meta name="description" content="Consulta psiquiátrica con trato humano en San Luis Potosí. Valoración, tratamiento y seguimiento, terapia individual y grupal. Agenda por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,100;1,9..144,300..500,100&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F4EFE6;
+  --papel-2:#EAE3D6;
+  --pino:#1E3B34;
+  --pino-2:#2C5148;
+  --salvia:#8FA89A;
+  --arcilla:#B4643E;
+  --tinta:#22302C;
+  --gris:#5E6B66;
+  --linea:rgba(30,59,52,.16);
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Instrument Sans",system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+.serif{font-family:"Fraunces",Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 144}
+.wrap{width:min(1120px,90vw);margin:0 auto}
+
+/* franja de propuesta */
+.aviso{background:var(--pino);color:#E9E2D2;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.02em}
+.aviso b{color:#F1C9A8;font-weight:600}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(244,239,230,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.marca{display:flex;flex-direction:column;line-height:1.1;text-decoration:none}
+.marca .n{font-family:"Fraunces",serif;font-size:19px;font-weight:500;color:var(--pino)}
+.marca .e{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--arcilla);font-weight:600}
+.links{display:flex;gap:28px;font-size:15px}
+.links a{text-decoration:none;color:var(--gris);transition:color .2s}
+.links a:hover{color:var(--pino)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--pino);color:#F4EFE6;box-shadow:0 8px 24px -10px rgba(30,59,52,.6)}
+.btn-wa:hover{transform:translateY(-2px);background:var(--pino-2);box-shadow:0 14px 30px -12px rgba(30,59,52,.7)}
+.btn-linea{border:1.5px solid var(--pino);color:var(--pino)}
+.btn-linea:hover{background:var(--pino);color:var(--papel)}
+nav .btn{padding:10px 18px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;padding:84px 0 110px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--arcilla);font-weight:600;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:var(--arcilla)}
+h1{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:350;font-size:clamp(42px,6.2vw,80px);line-height:1.02;letter-spacing:-.02em;color:var(--pino)}
+h1 em{font-style:italic;font-weight:300;color:var(--arcilla)}
+.hero p.lead{font-size:19px;color:var(--gris);max-width:520px;margin:26px 0 34px}
+.hero p.lead strong{color:var(--tinta);font-weight:600}
+.acciones{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.estrellas{display:flex;align-items:center;gap:14px;margin-top:38px;font-size:14.5px;color:var(--gris)}
+.estrellas .num{font-family:"Fraunces",serif;font-size:34px;color:var(--pino);font-weight:400;line-height:1}
+.estrellas .st{color:var(--arcilla);letter-spacing:2px;font-size:15px}
+
+/* círculo que respira */
+.respira{position:relative;aspect-ratio:1;width:min(420px,80vw);justify-self:center;display:grid;place-items:center}
+.respira .anillo{position:absolute;border-radius:50%;border:1px solid var(--linea)}
+.respira .a1{inset:0}
+.respira .a2{inset:12%;border-style:dashed;border-color:rgba(180,100,62,.28);animation:gira 60s linear infinite}
+.respira .orbe{width:58%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#B9CBBF 0%,var(--salvia) 35%,var(--pino-2) 78%,var(--pino) 100%);
+  box-shadow:0 30px 80px -20px rgba(30,59,52,.55),inset 0 -18px 40px rgba(20,40,35,.35);
+  animation:respirar 8s ease-in-out infinite}
+.respira .halo{position:absolute;width:58%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(143,168,154,.45),transparent 70%);animation:respirar-halo 8s ease-in-out infinite}
+.respira .txt{position:absolute;bottom:-6px;left:0;right:0;text-align:center;font-family:"Fraunces",serif;font-style:italic;font-size:17px;color:var(--gris);height:26px}
+.respira .txt span{position:absolute;left:0;right:0;opacity:0}
+.respira .txt .in{animation:t-in 8s ease-in-out infinite}
+.respira .txt .out{animation:t-out 8s ease-in-out infinite}
+@keyframes respirar{0%,100%{transform:scale(.78)}50%{transform:scale(1)}}
+@keyframes respirar-halo{0%,100%{transform:scale(.9);opacity:.4}50%{transform:scale(1.45);opacity:1}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes t-in{0%{opacity:0}8%,40%{opacity:1}50%,100%{opacity:0}}
+@keyframes t-out{0%,50%{opacity:0}58%,90%{opacity:1}100%{opacity:0}}
+.mancha{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;z-index:-1}
+.m1{width:520px;height:520px;background:#DCCBB2;right:-160px;top:-120px}
+.m2{width:380px;height:380px;background:#C9D6CC;left:-140px;bottom:-160px}
+
+/* entrada escalonada */
+.sube{opacity:0;transform:translateY(22px);animation:sube .9s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.75s}
+@keyframes sube{to{opacity:1;transform:none}}
+.revela{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.revela.si{opacity:1;transform:none}
+
+/* bloque de cita */
+.cita-grande{background:var(--pino);color:#EDE6D8;padding:110px 0;position:relative;overflow:hidden}
+.cita-grande .wrap{display:grid;grid-template-columns:120px 1fr;gap:40px}
+.cita-grande .comilla{font-family:"Fraunces",serif;font-size:180px;line-height:.8;color:var(--arcilla);font-style:italic}
+.cita-grande blockquote{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:300;font-size:clamp(28px,3.6vw,46px);line-height:1.2;letter-spacing:-.01em}
+.cita-grande blockquote em{color:#F1C9A8}
+.cita-grande p{margin-top:28px;color:#B9C4BC;max-width:640px;font-size:17.5px}
+
+/* secciones */
+section.bloque{padding:110px 0}
+.titulo-sec{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:end;margin-bottom:60px}
+h2{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:350;font-size:clamp(34px,4.4vw,56px);line-height:1.05;letter-spacing:-.015em;color:var(--pino)}
+h2 em{font-style:italic;color:var(--arcilla);font-weight:300}
+.titulo-sec p{color:var(--gris);font-size:17.5px;max-width:520px}
+
+.servicios{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--linea)}
+.serv{padding:40px 36px 44px 0;border-bottom:1px solid var(--linea);display:grid;grid-template-columns:64px 1fr;gap:10px;transition:background .35s,padding .35s}
+.serv:nth-child(odd){border-right:1px solid var(--linea)}
+.serv:nth-child(even){padding-left:36px}
+.serv:hover{background:rgba(255,255,255,.4)}
+.serv .i{font-family:"Fraunces",serif;font-style:italic;color:var(--arcilla);font-size:22px;padding-top:4px}
+.serv h3{font-family:"Fraunces",serif;font-weight:450;font-size:26px;color:var(--pino);margin-bottom:8px;letter-spacing:-.01em}
+.serv p{color:var(--gris)}
+
+.motivos{margin-top:56px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.motivos .lbl{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin-right:8px;font-weight:600}
+.chip{padding:10px 18px;border-radius:999px;background:var(--papel-2);color:var(--pino);font-size:15px;border:1px solid var(--linea)}
+
+/* pasos */
+.pasos-sec{background:var(--papel-2)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:p}
+.paso{background:var(--papel);border-radius:var(--r);padding:36px 32px 40px;position:relative;border:1px solid var(--linea)}
+.paso::before{counter-increment:p;content:"0" counter(p);font-family:"Fraunces",serif;font-size:64px;font-weight:300;color:var(--salvia);line-height:1;display:block;margin-bottom:22px}
+.paso h3{font-family:"Fraunces",serif;font-weight:450;font-size:23px;color:var(--pino);margin-bottom:10px}
+.paso p{color:var(--gris);font-size:16px}
+.paso:nth-child(2){transform:translateY(28px)}
+.paso:nth-child(3){transform:translateY(56px)}
+.nota-wa{margin-top:96px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:30px 36px;border-radius:var(--r);background:var(--pino);color:#EDE6D8}
+.nota-wa p{font-family:"Fraunces",serif;font-size:24px;font-weight:350;max-width:620px;line-height:1.3}
+.nota-wa .btn-wa{background:var(--arcilla)}
+.nota-wa .btn-wa:hover{background:#9D5432}
+
+/* reseñas */
+.resenas{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:26px;align-items:start}
+.res{padding:34px 30px;border-radius:var(--r);border:1px solid var(--linea);background:rgba(255,255,255,.35)}
+.res:first-child{background:var(--pino);color:#EDE6D8;border:none;padding:44px 40px}
+.res:first-child .q{color:#F4EFE6;font-size:28px}
+.res:first-child .who{color:#B9C4BC}
+.res:nth-child(3){margin-top:60px}
+.res .st{color:var(--arcilla);letter-spacing:2px;font-size:14px;margin-bottom:16px}
+.res .q{font-family:"Fraunces",serif;font-weight:350;font-size:21px;line-height:1.35;color:var(--pino)}
+.res .who{margin-top:20px;font-size:14px;color:var(--gris)}
+.fuente{margin-top:34px;font-size:14.5px;color:var(--gris)}
+.fuente a{color:var(--pino);font-weight:600}
+
+/* ubicación */
+.ubi{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:28px;overflow:hidden;border:1px solid var(--linea);background:var(--papel)}
+.ubi .datos{padding:52px 48px}
+.ubi h3{font-family:"Fraunces",serif;font-weight:400;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--arcilla);margin:0 0 10px;font-family:"Instrument Sans",sans-serif;font-weight:600}
+.ubi .dir{font-family:"Fraunces",serif;font-size:26px;line-height:1.25;color:var(--pino);margin-bottom:34px}
+.horario{width:100%;border-collapse:collapse;margin-bottom:34px}
+.horario td{padding:12px 0;border-bottom:1px solid var(--linea);font-size:16px}
+.horario td:last-child{text-align:right;color:var(--pino);font-weight:600}
+.horario .cerrado td:last-child{color:var(--gris);font-weight:400}
+.ubi iframe{width:100%;height:100%;min-height:460px;border:0;filter:grayscale(.55) sepia(.18) contrast(.95)}
+
+/* crisis */
+.crisis{margin-top:60px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;padding:28px 32px;border-left:3px solid var(--arcilla);background:rgba(180,100,62,.07);border-radius:0 16px 16px 0}
+.crisis .ic{font-family:"Fraunces",serif;font-size:34px;color:var(--arcilla);line-height:1}
+.crisis p{color:var(--tinta);font-size:16.5px}
+.crisis strong{color:var(--pino)}
+
+footer{padding:60px 0 120px;border-top:1px solid var(--linea);margin-top:40px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-size:14px;color:var(--gris)}
+footer .firma{font-family:"Fraunces",serif;font-size:22px;color:var(--pino)}
+
+/* botón flotante */
+.flotante{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--pino);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(30,59,52,.7);transition:transform .25s}
+.flotante:hover{transform:scale(1.07)}
+.flotante svg{width:28px;height:28px;fill:#F4EFE6}
+.flotante::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid var(--salvia);animation:respirar-halo 8s ease-in-out infinite}
+
+@media (max-width:900px){
+  .links{display:none}
+  .hero{padding:48px 0 80px}
+  .hero .wrap,.titulo-sec,.ubi,.resenas{grid-template-columns:1fr}
+  .respira{width:min(250px,64vw);margin-top:10px}
+  .estrellas{margin-top:28px}
+  .cita-grande .wrap{grid-template-columns:1fr;gap:0}
+  .cita-grande .comilla{font-size:120px}
+  .servicios{grid-template-columns:1fr}
+  .serv,.serv:nth-child(even),.serv:nth-child(odd){padding:32px 0;border-right:none;grid-template-columns:44px 1fr}
+  .pasos{grid-template-columns:1fr}
+  .paso:nth-child(2),.paso:nth-child(3),.res:nth-child(3){transform:none;margin-top:0}
+  .nota-wa{margin-top:40px}
+  .ubi .datos{padding:36px 28px}
+  .ubi iframe{min-height:320px}
+  section.bloque{padding:80px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .sube,.revela{opacity:1;transform:none}
+  .respira .txt .in{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<div class="aviso">Propuesta de diseño preparada por <b>AXIOMA IA</b> para el Dr. Noyola Cherpitel · no es el sitio oficial</div>
+
+<nav>
+  <div class="wrap">
+    <a class="marca" href="#inicio">
+      <span class="n">Dr. Noyola Cherpitel</span>
+      <span class="e">Psiquiatría</span>
+    </a>
+    <div class="links">
+      <a href="#atencion">Atención</a>
+      <a href="#primera-consulta">Primera consulta</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#ubicacion">Ubicación</a>
+    </div>
+    <a class="btn btn-wa" href="https://wa.me/524444576236?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20con%20el%20Dr.%20Noyola." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+      Agendar
+    </a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="mancha m1"></div><div class="mancha m2"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow sube d1">Psiquiatra en San Luis Potosí</div>
+      <h1 class="sube d2">Un lugar para sentirte <em>mejor,</em> sin juicios.</h1>
+      <p class="lead sube d3">Consulta psiquiátrica con <strong>Dr. José de Jesús Eduardo Noyola Cherpitel</strong>: valoración, tratamiento y seguimiento, con terapia individual y grupal. Te atendemos como persona, no como diagnóstico.</p>
+      <div class="acciones sube d4">
+        <a class="btn btn-wa" href="https://wa.me/524444576236?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20con%20el%20Dr.%20Noyola." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          Agendar por WhatsApp
+        </a>
+        <a class="btn btn-linea" href="#ubicacion">Cómo llegar</a>
+      </div>
+      <div class="estrellas sube d5">
+        <span class="num">4.9</span>
+        <span><span class="st">★★★★★</span><br>27 opiniones en Google</span>
+      </div>
+    </div>
+    <div class="respira sube d3" aria-hidden="true">
+      <div class="anillo a1"></div><div class="anillo a2"></div>
+      <div class="halo"></div>
+      <div class="orbe"></div>
+      <div class="txt"><span class="in">inhala…</span><span class="out">exhala…</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="cita-grande">
+  <div class="wrap revela">
+    <div class="comilla" aria-hidden="true">“</div>
+    <div>
+      <blockquote>Pedir ayuda ya es el <em>primer paso</em>. Lo que sigue lo caminamos juntos.</blockquote>
+      <p>Muchas personas tardan meses en animarse a escribir. Por eso aquí puedes hacerlo a la hora que te nazca, con un mensaje, sin tener que explicar todo por teléfono.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="atencion">
+  <div class="wrap">
+    <div class="titulo-sec revela">
+      <h2>Atención <em>integral</em> y cercana</h2>
+      <p>Cada consulta busca entender lo que estás viviendo, encontrar un diagnóstico claro y acompañarte en el tratamiento hasta que notes la diferencia.</p>
+    </div>
+    <div class="servicios">
+      <div class="serv revela"><span class="i">i.</span><div><h3>Consulta psiquiátrica</h3><p>Valoración completa, diagnóstico y un plan de tratamiento pensado para ti y tu ritmo de vida.</p></div></div>
+      <div class="serv revela"><span class="i">ii.</span><div><h3>Seguimiento del tratamiento</h3><p>Revisiones periódicas para ver cómo vas, ajustar lo necesario y resolver tus dudas.</p></div></div>
+      <div class="serv revela"><span class="i">iii.</span><div><h3>Terapia individual</h3><p>Un espacio confidencial y cómodo para hablar con calma de lo que te preocupa.</p></div></div>
+      <div class="serv revela"><span class="i">iv.</span><div><h3>Terapia grupal</h3><p>Acompañamiento junto a otras personas que viven situaciones parecidas. Sanar también es compartir.</p></div></div>
+    </div>
+    <div class="motivos revela">
+      <span class="lbl">Motivos frecuentes</span>
+      <span class="chip">Estado de ánimo</span>
+      <span class="chip">Ansiedad</span>
+      <span class="chip">Problemas de sueño</span>
+      <span class="chip">Estrés y rendimiento laboral</span>
+      <span class="chip">Seguimiento de tratamiento previo</span>
+    </div>
+  </div>
+</section>
+
+<section class="bloque pasos-sec" id="primera-consulta">
+  <div class="wrap">
+    <div class="titulo-sec revela">
+      <h2>Tu primera consulta, <em>paso a paso</em></h2>
+      <p>Sin trámites complicados. Si es tu primera vez con un psiquiatra, es normal tener dudas: escríbenos y te orientamos.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso revela"><h3>Escríbenos</h3><p>Manda un WhatsApp a cualquier hora. Te contestamos con los horarios disponibles.</p></div>
+      <div class="paso revela"><h3>Elige tu horario</h3><p>Apartamos tu cita y te enviamos la ubicación y un recordatorio un día antes.</p></div>
+      <div class="paso revela"><h3>Llega con calma</h3><p>Un consultorio cómodo y libre de juicios, donde puedes hablar con confianza.</p></div>
+    </div>
+    <div class="nota-wa revela">
+      <p>¿Tienes una duda antes de agendar? Pregunta sin compromiso.</p>
+      <a class="btn btn-wa" href="https://wa.me/524444576236?text=Hola%2C%20tengo%20una%20duda%20antes%20de%20agendar." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="opiniones">
+  <div class="wrap">
+    <div class="titulo-sec revela">
+      <h2>Lo que dicen <em>sus pacientes</em></h2>
+      <p>4.9 de 5 en Google, con opiniones de pacientes de San Luis Potosí y de otros estados.</p>
+    </div>
+    <div class="resenas">
+      <div class="res revela"><div class="st">★★★★★</div><p class="q">«Muy humano, no te ve como una enfermedad sino como una persona; su consultorio es un lugar libre de juicios.»</p><p class="who">Alesi G. · Google</p></div>
+      <div class="res revela"><div class="st">★★★★★</div><p class="q">«Es el mejor psiquiatra que he tenido, por eso sigue siendo mi doctor.»</p><p class="who">Paciente · Google</p></div>
+      <div class="res revela"><div class="st">★★★★★</div><p class="q">«Excelente psiquiatra, lo recomiendo desde Zacatecas. Vale la pena cada consulta.»</p><p class="who">Pedro G. · Google</p></div>
+    </div>
+    <p class="fuente revela">Ver las <a href="https://www.google.com/maps/place/Noyola+Cherpitel+Jose+De+Jesus+Eduardo/@22.1394716,-101.0150291,17z" target="_blank" rel="noopener">27 opiniones en Google Maps →</a></p>
+  </div>
+</section>
+
+<section class="bloque" id="ubicacion" style="padding-top:20px">
+  <div class="wrap">
+    <div class="ubi revela">
+      <div class="datos">
+        <h3>Consultorio</h3>
+        <p class="dir">Carlos López Zertuche 325,<br>Las Lomas 1.ª Secc., 78290<br>San Luis Potosí, S.L.P.</p>
+        <h3>Horario de recepción</h3>
+        <table class="horario">
+          <tr><td>Lunes a viernes</td><td>9:00 – 14:00</td></tr>
+          <tr><td></td><td>16:00 – 19:30</td></tr>
+          <tr class="cerrado"><td>Fuera de horario</td><td>déjanos tu mensaje</td></tr>
+        </table>
+        <div class="acciones">
+          <a class="btn btn-wa" href="https://wa.me/524444576236?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20con%20el%20Dr.%20Noyola." target="_blank" rel="noopener">444 457 6236</a>
+          <a class="btn btn-linea" href="https://www.google.com/maps/dir/?api=1&destination=22.1394716,-101.0150291" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <iframe title="Mapa del consultorio" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=22.1394716,-101.0150291&z=16&output=embed"></iframe>
+    </div>
+
+    <div class="crisis revela">
+      <span class="ic">✶</span>
+      <p><strong>Si estás en crisis o piensas en hacerte daño, no esperes a la cita.</strong> Llama al <strong>911</strong> o a la Línea de la Vida, <strong>800 911 2000</strong>, gratuita y disponible las 24 horas.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><div class="firma">Dr. José de Jesús Eduardo Noyola Cherpitel</div>Psiquiatría · San Luis Potosí</div>
+    <div>© 2026 · Propuesta de página por <a href="https://wa.me/524445412348" target="_blank" rel="noopener">AXIOMA IA</a></div>
+  </div>
+</footer>
+
+<a class="flotante" href="https://wa.me/524444576236?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta%20con%20el%20Dr.%20Noyola." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('si');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.revela').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+</script>
+</body>
+</html>
