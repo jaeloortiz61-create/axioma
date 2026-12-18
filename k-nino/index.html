@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>K-nino · Clínica veterinaria en la colonia Progreso, San Luis Potosí</title>
 <meta name="description" content="Consulta, medicina preventiva, limpieza dental, cirugía menor y consulta a domicilio. Av. Salk 1310-C, colonia Progreso, San Luis Potosí.">
-<meta name="theme-color" content="#0C1E3B">
+<meta name="theme-color" content="#ECE8DF">
 <meta property="og:title" content="K-nino · Clínica veterinaria">
 <meta property="og:description" content="Av. Salk 1310-C, colonia Progreso, San Luis Potosí. Consulta en la clínica y a domicilio.">
 <meta property="og:type" content="website">
@@ -21,199 +21,275 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <style>
-:root{--cal:#ECE8DF;--cal-2:#DFDACE;--azul:#17427C;--noche:#0C1E3B;--noche-2:#132A4F;--rojo:#BC2631;--tinta:#131A26;--gris:#545C69;--palido:#B4C1D6}
+:root{--cal:#ECE8DF;--azul:#17427C;--noche:#0C1E3B;--rojo:#BC2631;--tinta:#131A26;--palido:#C3D0E4;--raya:#4A6FA3;
+ --lado:max(24px,calc((100vw - 1290px)/2));
+ --grano:url(img/t-grano.webp)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:63px;-webkit-text-size-adjust:100%}
-body{font:400 18px/1.55 "Archivo",system-ui,sans-serif;background:var(--cal);color:var(--tinta);-webkit-font-smoothing:antialiased}
+a,label,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+html{scroll-behavior:smooth;scroll-padding-top:75px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 "Archivo",system-ui,sans-serif;background:var(--cal);color:var(--tinta);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 svg{display:block}
-.w{width:min(1180px,100% - 48px);margin-inline:auto}
-h1,h2,h3,.rot{font-family:"Archivo",Impact,sans-serif;font-stretch:74%;font-weight:800;line-height:.95;letter-spacing:-.005em;word-spacing:.07em;text-wrap:balance}
+h1,h2,h3,.rot{font-family:"Archivo",Impact,sans-serif;font-stretch:64%;font-weight:850;line-height:.9;letter-spacing:-.004em;word-spacing:.06em;text-wrap:balance}
+h2{font-size:clamp(52px,7vw,104px)}
 :focus-visible{outline:3px solid #F0B429;outline-offset:3px}
-
-.nota{background:#080F1D;color:#93A2BA;font-size:13.5px;text-align:center;padding:7px 16px}
-nav{position:sticky;top:0;z-index:20;background:var(--noche);color:#fff}
-nav .w{height:64px;display:flex;align-items:center;gap:26px}
-nav .m{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
-nav .m span{background:var(--cal);padding:5px 6px;border-radius:3px}
-nav .m img{display:block}
-nav .m b{font:800 23px/1 "Archivo",sans-serif;font-stretch:88%}
-nav .l{font-size:16px;text-decoration:none;color:#D5DDEA}
-nav .l:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
-.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:4px;font-weight:700;font-size:17.5px;line-height:1.2;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:background .18s,color .18s}
+.pin{-webkit-mask:var(--grano);mask:var(--grano)}
+.entra{font-size:20px;max-width:30em}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px;border-radius:3px;font:700 18px/1.2 "Archivo",sans-serif;text-decoration:none;transition:background .18s,color .18s}
 .b svg{width:21px;height:21px;flex:none}
-.rojo{background:var(--rojo);color:#fff}.rojo:hover{background:#9F1D27}
-.linea{box-shadow:inset 0 0 0 1.5px #5C7299;color:#fff}.linea:hover{background:#fff;color:var(--noche)}
-nav .b{min-height:42px;padding:8px 16px;font-size:16px}
+.rojo{background:var(--rojo);color:#fff}.rojo:hover{background:#9A1B25}
+.linea{box-shadow:inset 0 0 0 2px currentColor}
+.linea:hover{background:var(--azul);color:#fff}
+.estado{white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+.estado i{width:10px;height:10px;border-radius:50%;background:#8E9AAD;flex:none}
+.abierto i{background:#3FBF86;box-shadow:0 0 0 4px #3fbf8640}
 
 /* Muro encalado */
 .cal-m{position:relative;background:var(--cal)}
-.cal-m::before{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .43 0 0 0 0 .38 0 0 0 .9 -.32'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cal-m::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.42;background:url(img/t-muro.webp)}
+
+.nota{background:var(--noche);color:#B4C1D6;font-size:13.5px;line-height:20px;text-align:center;padding:7px 16px}
+nav.cal-m{position:sticky;top:0;z-index:20;color:var(--azul);height:76px;padding-inline:var(--lado);display:flex;align-items:center;gap:30px}
+nav>*{position:relative}
+nav .m{display:flex;align-items:center;gap:13px;text-decoration:none;margin-right:auto}
+nav .m b{white-space:nowrap;font:900 27px/1 "Archivo",sans-serif;font-stretch:96%}
+nav .m small{font-size:16px;font-weight:600;border-left:2px solid #17427c40;padding-left:13px}
+nav .l{font-size:17px;font-weight:600;text-decoration:none}
+nav .l:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+nav .b{min-height:46px;padding:8px 18px;font-size:17px}
+nav .estado,nav .tel{display:none;font-size:16px;font-weight:700}
 
 /* Fachada */
-.fachada{display:grid;grid-template-columns:1fr 1fr;min-height:min(800px,calc(100svh - 96px));background:var(--noche)}
-.puerta{color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:36px;padding:44px 48px 0 max(24px,calc(100% - 590px))}
-.puerta h1{font-size:clamp(64px,8.7vw,136px);line-height:.88;margin-bottom:26px}
-.puerta p{font-size:20px;max-width:29em;color:#D5DDEA}
-.estado{display:inline-flex;align-items:center;gap:10px;font-size:17px;color:#D5DDEA}
-.estado i{width:11px;height:11px;border-radius:50%;background:#8593AB;flex:none}
-.abierto i{background:#4CC38A;box-shadow:0 0 0 4px #4cc38a33}
-.acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.pisos{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:20px;border-top:1px solid #2B4674;padding:20px 0 24px;font-size:16px;color:var(--palido);line-height:1.35}
-.pisos b{display:block;color:#fff;font-size:18px}
-.pisos a{text-decoration:none}.pisos a:hover b{text-decoration:underline;text-underline-offset:4px}
-.muro{display:flex;align-items:center;justify-content:center;padding:30px 34px 92px;overflow:hidden}
-.zocalo::after{content:"";position:absolute;inset:auto 0 0;height:64px;background:var(--azul)}
-.mural{position:relative;width:min(100%,540px,calc((100svh - 230px)*.835));aspect-ratio:1370/1640}
-.mural img,.mini img{position:absolute;inset:0;width:100%;height:100%}
+.fachada{display:flex;flex-direction:column;min-height:min(900px,calc(100svh - 110px))}
+.barda{flex:1;display:flex;align-items:center;padding:12px var(--lado) 30px;overflow:clip}
+.lema{position:relative;z-index:1;width:min(46vw,640px)}
+h1{color:var(--azul);font-size:min(9.9vw,20svh);line-height:.84;margin-left:-.03em}
+h1 span{display:block;white-space:nowrap}
+.lema p{font-size:20px;line-height:1.5;max-width:min(24.5em,40vw);margin:26px 0 28px}
+.acc{display:flex;flex-wrap:wrap;gap:12px}
+.lema .linea{color:var(--azul)}.lema .linea:hover{color:#fff}
+.arte{position:absolute;right:0;bottom:-1px;height:min(100%,41.5vw);aspect-ratio:1330/1010}
+.arte img,.mini img{position:absolute;inset:0;width:100%;height:100%}
+.michi{position:absolute;inset:0}
+.cola{transform-origin:5.7% 41%}
+.zoc{background:var(--azul);color:var(--palido);padding:22px var(--lado);display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px 40px;line-height:1.4;font-size:17px}
+.zoc b{display:block;color:#fff;font-size:21px}
+.zoc a{text-decoration:none}.zoc a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 @media (prefers-reduced-motion:no-preference){
- .m1{clip-path:inset(0 100% 0 0);animation:pinta .9s .15s cubic-bezier(.6,0,.2,1) forwards}
- .m2{clip-path:inset(17% 0 83% 0);animation:pinta .8s .75s cubic-bezier(.6,0,.2,1) forwards}
- .m3{clip-path:inset(0 100% 0 0);animation:pinta .9s 1.25s cubic-bezier(.6,0,.2,1) forwards}
- .m4{clip-path:inset(0 100% 0 0);animation:pinta .7s 1.85s cubic-bezier(.6,0,.2,1) forwards}
+ h1 span{clip-path:inset(-5% 100% -15% -5%);animation:brocha .7s .1s cubic-bezier(.6,0,.2,1) forwards}
+ h1 span+span{animation-delay:.55s}
+ .barda .cruz{clip-path:inset(0 0 100% 0);animation:brocha .8s .7s cubic-bezier(.6,0,.2,1) forwards}
+ .barda .michi{clip-path:inset(0 100% 0 -10%);animation:brocha .9s 1.2s cubic-bezier(.6,0,.2,1) forwards}
+ .barda .cola{animation:cola 9s 2.3s ease-in-out infinite}
 }
-@keyframes pinta{to{clip-path:inset(0)}}
-
-section{padding:104px 0}
-h2{font-size:clamp(44px,5.6vw,80px);margin-bottom:18px}
-.entra{font-size:20px;max-width:34em;color:var(--gris)}
+@keyframes brocha{to{clip-path:inset(-5% -5% -15% -10%)}}
+@keyframes cola{0%,20%,100%{transform:none}4%{transform:rotate(-7deg)}8%{transform:rotate(3deg)}12%{transform:rotate(-6deg)}16%{transform:rotate(1.5deg)}}
 
 /* Servicios */
-.serv{background:var(--noche);color:#fff;padding:0;display:grid;grid-template-columns:1fr 1fr}
-.serv .pared{display:flex;align-items:center;justify-content:center}
-.pared .fig{position:sticky;top:calc(50vh - 190px);width:min(62%,400px);aspect-ratio:1;margin:90px 0 140px}
-.fig img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transform:rotate(-14deg) scale(.94);transition:opacity .22s,transform .45s cubic-bezier(.2,.9,.3,1)}
-.fig img.ve{opacity:1;transform:none}
-.lista{padding:96px max(24px,calc(100% - 590px)) 100px 56px}
-.serv .entra{color:var(--palido)}
-.serv ul{list-style:none;margin-top:38px;border-bottom:1px solid #2B4674}
-.serv li a{display:block;padding:22px 0;border-top:1px solid #2B4674;text-decoration:none;position:relative}
-.serv li img{display:none}
-.serv h3{font-size:clamp(32px,3.5vw,50px);margin-bottom:8px;transition:color .2s}
-.serv li p{color:var(--palido);max-width:27em}
-.serv li a::after{content:"Escribir";position:absolute;right:0;top:30px;font-weight:700;font-size:16px;color:#fff;border-bottom:2px solid var(--rojo);opacity:0;transition:opacity .2s}
-.serv li a.ve::after{opacity:1}
+.serv{background:var(--azul);color:#fff;padding:84px var(--lado) 110px;border-top:1px solid var(--raya)}
+.cab{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 60px;margin-bottom:52px}
+.cab .entra{color:var(--palido);max-width:21em;padding-bottom:6px}
+.serv ul{list-style:none;border-bottom:1px solid var(--raya)}
+.serv li a{position:relative;display:grid;grid-template-columns:148px minmax(0,1.15fr) minmax(0,1fr) 30px;column-gap:36px;align-items:center;min-height:148px;padding-right:28px;text-decoration:none;border-top:1px solid var(--raya);transition:color .25s .05s}
+.serv li a::before{content:"";position:absolute;inset:0;background:var(--cal);clip-path:inset(0 calc(100% - 148px) 0 0);transition:clip-path .5s cubic-bezier(.6,0,.2,1)}
+.serv li a>*{position:relative}
+.serv img{width:112px;height:112px;display:block;margin:auto;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.serv h3{font-size:clamp(42px,4.5vw,66px)}
+.serv p{color:var(--palido);transition:color .25s .05s}
+.serv li svg{width:28px;height:28px}
+@media (hover:hover){.serv li a:hover{color:var(--azul)}.serv li a:hover::before{clip-path:inset(0)}.serv li a:hover p{color:var(--tinta)}.serv li a:hover img{transform:rotate(-9deg) scale(1.06)}}
+.serv li a:focus-visible{color:var(--azul)}.serv li a:focus-visible::before{clip-path:inset(0)}.serv li a:focus-visible p{color:var(--tinta)}
 
-/* Reseñas */
-.res{background:var(--rojo);color:#fff;padding:88px 0}
-.res .w{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(48px,8vw,120px);align-items:center}
-.nota-g{font:900 clamp(170px,24vw,340px)/.74 "Archivo",sans-serif;font-stretch:66%;letter-spacing:-.02em;font-variant-numeric:lining-nums}
-.res h2{font-size:clamp(34px,3.8vw,54px);margin-bottom:24px}
-.res ul{list-style:none;font-size:21px}
-.res li{padding:14px 0;border-top:1px solid #DB7D84}
-.res .w p{margin-top:22px;font-size:18px}
-.res p a{font-weight:700;text-underline-offset:5px}
+/* Reseñas: la misma cruz, entrando por el otro lado */
+.res{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center;padding:96px var(--lado) 96px 0;overflow:clip}
+.res .x{position:relative;width:calc(100% + 60px);margin-left:-60px;max-width:760px}
+.res h2{color:var(--azul);font-size:clamp(44px,5vw,74px);margin-bottom:34px}
+.res ul{list-style:none}
+.res li{font-size:clamp(21px,1.75vw,25px);line-height:1.35;font-weight:600;padding-left:38px;position:relative}
+.res li+li{margin-top:20px}
+.res li::before{content:"";position:absolute;left:0;top:.28em;width:20px;height:20px;background:var(--rojo);clip-path:polygon(33% 0,67% 0,67% 33%,100% 33%,100% 67%,67% 67%,67% 100%,33% 100%,33% 67%,0 67%,0 33%,33% 33%)}
+.res p{margin-top:34px}
+.res p a{font-weight:700;color:var(--azul);text-underline-offset:5px;text-decoration-thickness:2px}
 
-/* Mensaje */
-.arma .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:72px;align-items:start}
-fieldset{border:0;margin-bottom:28px}
-.campos{margin-top:40px}
-legend,.et{font-weight:700;font-size:18px;margin-bottom:12px;display:block}
-.op{display:flex;flex-wrap:wrap;gap:10px}
+/* Pedir cita */
+.arma{background:var(--noche);color:#fff;padding:108px var(--lado)}
+.arma form{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:80px;align-items:end}
+.arma .entra{color:var(--palido);margin-top:20px}
+fieldset{border:0;margin-top:40px}
+legend{font-size:18px;color:var(--palido);margin-bottom:8px}
+.op{display:flex;flex-wrap:wrap;gap:6px 34px}
 .op label{position:relative;cursor:pointer}
 .op input{position:absolute;inset:0;opacity:0;cursor:pointer}
-.op span{display:block;padding:12px 18px;border:1.5px solid #A9A493;border-radius:4px;background:#F6F3EC;transition:.15s}
-.op label:hover span{border-color:var(--azul)}
-.op input:checked+span{background:var(--azul);border-color:var(--azul);color:#fff}
+.op span{display:block;position:relative;padding:6px 0 14px;font:800 clamp(34px,3.5vw,50px)/1 "Archivo",sans-serif;font-stretch:66%;color:#8299C2;transition:color .15s}
+.op span::after{content:"";position:absolute;inset:auto -3px 3px;height:7px;background:var(--rojo);clip-path:polygon(0 25%,30% 5%,100% 0,99% 80%,55% 88%,1% 100%);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s cubic-bezier(.6,0,.2,1)}
+.op label:hover span{color:#fff}
+.op input:checked+span{color:#fff}.op input:checked+span::after{transform:none}
 .op input:focus-visible+span{outline:3px solid #F0B429;outline-offset:3px}
-#nom{width:100%;max-width:340px;min-height:50px;padding:10px 14px;font:inherit;border:1.5px solid #A9A493;border-radius:4px;background:#F6F3EC;color:inherit}
-.previa{position:sticky;top:88px;background:var(--noche);color:#fff;border-radius:6px;overflow:hidden}
-.cuadro{height:290px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
-.mini{position:relative;width:330px;aspect-ratio:1370/1640;flex:none;top:8px;clip-path:inset(16.5% 0 22.5% 0)}
-.mini img{transition:opacity .3s}
-.mini.gato .mc,.mini.perro .mg{opacity:.15}
-.globo{padding:28px 30px 30px}
-.globo small{display:block;font-size:15.5px;color:var(--palido);margin-bottom:10px}
-.globo p{font-size:20px;line-height:1.5;min-height:4.6em;margin-bottom:20px}
+.previa{position:sticky;top:100px;border-radius:4px;overflow:hidden}
+.cuadro{height:clamp(250px,25vw,350px);overflow:hidden}
+.mini{position:absolute;right:0;bottom:-1px;height:91%;aspect-ratio:1330/1010}
+.mini img{transition:opacity .3s;opacity:0}
+.mini.perro .mp,.mini.gato .mg,.mini.mascota .mp,.mini.mascota .mc,.mini.gato .mc{opacity:1}
+.globo{background:var(--azul);padding:26px 30px 30px}
+.globo small{display:block;font-size:16px;color:var(--palido);margin-bottom:8px}
+.globo p{font-size:21px;line-height:1.45;min-height:4.4em;margin-bottom:22px}
 .globo .b{width:100%}
 
-.arma{background:var(--noche);color:#fff}
-.arma .entra{color:var(--palido)}
-.arma .op span,.arma #nom{background:var(--noche-2);border-color:#4B638D;color:#fff}
-.arma .op label:hover span{border-color:#fff}
-.arma .op input:checked+span{background:var(--cal);border-color:var(--cal);color:var(--noche);font-weight:700}
-.arma .previa{background:var(--azul)}
-.arma .previa small{color:#C9D6EA}
+/* Antes de venir: todo parado en una repisa */
+.antes{padding:108px 0 104px}
+.antes>*{position:relative}
+.antes .cab{padding-inline:var(--lado);margin-bottom:34px;color:var(--azul)}
+.antes .cab .entra{color:var(--tinta)}
+.antes ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:44px;padding-inline:var(--lado);background:linear-gradient(var(--azul),var(--azul)) 0 230px/100% 16px no-repeat}
+.antes .ob{height:231px;display:flex;align-items:end;clip-path:inset(-110px -60px 0)}
+.cosa{position:relative;flex:none;width:230px;height:230px;margin-left:calc(var(--x)*-230px)}
+.cosa img{position:absolute;inset:0;width:100%;height:100%}
+.antes h3{color:var(--azul);font-size:clamp(30px,2.7vw,40px);line-height:.95;margin:46px 0 12px}
 
-/* Antes de venir */
-.antes{background:var(--cal-2)}
-.antes .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}
-.antes h2{font-size:clamp(38px,4.6vw,66px)}
-.antes dl div{display:grid;grid-template-columns:11em 1fr;gap:24px;padding:20px 0;border-top:1px solid #B9B3A2}
-.antes dt{font-weight:700;font-size:20px}
-.antes dd{color:#3F4652}
+/* Cada cosa se mueve como lo que es. En celular se mueve sola al aparecer (.va) */
+.cartilla{perspective:900px}
+.cartilla .p2{transform-origin:20.7% 50%;transition:transform .6s cubic-bezier(.4,0,.2,1)}
+.transporta img{transform-origin:50% 22%;transition:translate .35s cubic-bezier(.3,1.4,.5,1)}
+.medicina img{transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.medicina .p3{transform-origin:70% 37%}.medicina .p1{transform-origin:50% 28.7%}
+.video img{transform-origin:50% 100%}
+.video .p3{transform-origin:51% 40%;transition:transform .3s,opacity .3s}
+.video .p1{clip-path:inset(0 30.7% 12% 30.7%)}
+@media (prefers-reduced-motion:no-preference){
+ li:is(:hover,.va) .cartilla .p2{transform:rotateY(-66deg)}
+ li:is(:hover,.va) .transporta img{translate:0 -20px;animation:mece 1.1s .2s ease-in-out infinite}
+ li:is(:hover,.va) .transporta .p1{animation:mece 1.1s .28s ease-in-out infinite}
+ li:is(:hover,.va) .medicina .p3{transform:translate(21%,-18%) rotate(28deg)}
+ li:is(:hover,.va) .medicina .p1{animation:brinca .9s .12s cubic-bezier(.3,0,.4,1) infinite}
+ li:is(:hover,.va) .video .p3{transform:scale(1.5);opacity:0}
+ li:is(:hover,.va) .video .p1{animation:camina 1.8s .15s linear infinite}
+ li:is(:hover,.va) .video .p4{animation:graba .9s steps(1) infinite}
+}
+@keyframes mece{0%,100%{transform:none}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+@keyframes brinca{0%,100%{transform:none}45%{transform:translate(-9%,-17%) rotate(-165deg)}55%{transform:translate(-9%,-17%) rotate(-195deg)}}
+@keyframes camina{0%{transform:none;clip-path:inset(0 30.7% 12% 30.7%)}12%{transform:translate(8%,-2.5%);clip-path:inset(0 38.7% 12% 22.7%)}25%{transform:translateX(16%);clip-path:inset(0 46.7% 12% 14.7%)}37%{transform:translate(24%,-2.5%);clip-path:inset(0 54.7% 12% 6.7%)}50%{transform:translateX(39%);clip-path:inset(0 69.7% 12% -8.3%)}50.01%{transform:translateX(-39%);clip-path:inset(0 -8.3% 12% 69.7%)}65%{transform:translate(-24%,-2.5%);clip-path:inset(0 6.7% 12% 54.7%)}80%{transform:translateX(-12%);clip-path:inset(0 18.7% 12% 42.7%)}90%{transform:translate(-6%,-2.5%);clip-path:inset(0 24.7% 12% 36.7%)}100%{transform:none;clip-path:inset(0 30.7% 12% 30.7%)}}
+@keyframes graba{50%{opacity:0}}
 
-/* Despedida */
-.adios .w{max-width:720px;text-align:center}
-.adios h2{font-size:clamp(36px,4.2vw,56px);color:var(--azul)}
-.adios p{font-size:20px;color:#3F4652;max-width:30em;margin:0 auto 22px}
-.adios a{font-weight:700;color:var(--azul);text-underline-offset:5px}
+/* Despedida: el gato sale de la franja de abajo */
+.adios{position:relative;background:var(--noche);color:#fff;padding:120px var(--lado) 130px;overflow:clip}
+.adios div{position:relative;max-width:min(560px,46vw)}
+.adios h2{font-size:clamp(46px,5.4vw,80px)}
+.adios p{font-size:20px;color:var(--palido);margin:22px 0 24px}
+.adios a{font-weight:700;text-underline-offset:6px;text-decoration-thickness:2px}
+.adios img{position:absolute;right:max(0px,calc(var(--lado) - 90px));bottom:-2px;height:82%;width:auto}
 
-/* Visita */
-.guarda{background:var(--azul);color:#fff;padding:0;display:grid;grid-template-columns:1fr 1fr}
-.guarda .dir{padding:92px 56px 96px max(24px,calc(100% - 590px))}
-.guarda address{font-style:normal;font-size:21px;margin-bottom:34px}
-.sem{list-style:none;font-size:18px}
-.sem li{display:grid;grid-template-columns:8.4em 1fr 8.2em;gap:16px;align-items:center;padding:12px 0;border-top:1px solid #4A6FA3}
-.sem li>span:last-child{text-align:right;word-spacing:.1em}
-.tr{position:relative;height:12px;background:#0f335f;border-radius:2px}
-.tr i{position:absolute;inset:0 auto;background:var(--cal);border-radius:2px}
-.tr b{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;background:#FF5A66;border-radius:2px}
-.hoy{font-weight:700}
-.hoy>span:first-child::after{content:"hoy";font-size:14px;background:#fff;color:var(--azul);border-radius:3px;padding:2px 7px;margin-left:9px}
-.mapa{border:0;width:100%;height:100%;min-height:420px;background:#0f335f;display:block}
-.guarda .linea{box-shadow:inset 0 0 0 1.5px #9DB5D6}
-footer{background:var(--noche);color:#8FA0BC;font-size:15px;padding:26px 0}
-footer .w{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+/* Horario: letras pintadas y el letrero de la puerta */
+.hora{background:var(--azul);color:#fff;padding:100px var(--lado) 112px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:60px clamp(50px,8vw,140px);align-items:center}
+.sem{list-style:none;margin-top:44px}
+.sem li{display:grid;grid-template-columns:272px 1fr;align-items:baseline;color:#A9C0E2}
+.sem li+li{margin-top:16px}
+.sem span{font-size:22px;font-weight:600}
+.sem b{font-family:"Archivo",sans-serif;font-stretch:64%;font-weight:850;font-size:clamp(50px,7.3vw,110px);line-height:.92;word-spacing:.04em;white-space:nowrap}
+.sem .hoy{color:#fff}
+.sem .hoy span::after{content:"hoy";font-size:15px;line-height:1;background:var(--cal);color:var(--azul);border-radius:2px;padding:3px 8px 4px;margin-left:10px;vertical-align:3px}
+.letrero{position:relative;width:clamp(300px,29vw,410px);padding-top:104px;transform-origin:50% 5px;margin-top:-30px}
+.letrero svg{position:absolute;top:0;left:0;width:100%;height:112px}
+.tabla{background:var(--cal);color:var(--azul);border-radius:5px;padding:34px 24px 32px;text-align:center;position:relative;box-shadow:0 18px 0 -6px #0f335f}
+.tabla::after{content:"";position:absolute;inset:9px;border:3px solid currentColor;border-radius:2px}
+.tabla b{display:block;font-family:"Archivo",sans-serif;font-stretch:62%;font-weight:900;font-size:clamp(84px,8.6vw,124px);line-height:.86}
+.tabla span{display:block;font-size:21px;font-weight:700;margin-top:16px}
+.letrero.ab .tabla{color:var(--rojo)}
+@media (prefers-reduced-motion:no-preference){.letrero{animation:cuelga 5s ease-in-out infinite}.letrero:hover{animation-duration:1.6s}}
+@keyframes cuelga{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+
+/* Ubicación: placa de calle sobre el mapa */
+.donde{position:relative;padding:92px var(--lado) 100px;min-height:640px;display:flex;align-items:center}
+.mapa{border:0;position:absolute;inset:0 0 0 auto;width:62%;height:100%;display:block;filter:saturate(.45)}
+.placa{position:relative;z-index:1;width:min(600px,52%);background:var(--azul);color:#fff;border-radius:10px;padding:46px 48px 48px;box-shadow:0 0 0 9px var(--cal)}
+.placa::before{content:"";position:absolute;inset:10px;border:3px solid #fff;border-radius:5px;pointer-events:none}
+.placa h2{font-size:clamp(40px,4vw,58px)}
+.placa h2 span{display:block;font-size:clamp(110px,12.4vw,184px);line-height:.82;margin:8px 0 0 -.02em;white-space:nowrap}
+.placa address{font-style:normal;font-size:20px;margin:26px 0 28px}
+.placa .linea:hover{background:#fff;color:var(--azul)}
+footer{background:var(--noche);color:#A3B2CB;font-size:15.5px;padding:28px var(--lado);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
 .fijo{display:none}
-nav .estado{font-size:15.5px}
-@media (min-width:861px){nav .estado{display:none}}
 
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+ .res .x svg{animation:entra linear both;animation-timeline:view();animation-range:entry 10% cover 38%}
+ .cosa{animation:sube linear both;animation-timeline:view();animation-range:entry 30% cover 32%}
+ li:nth-child(2) .cosa{animation-range:entry 45% cover 35%}li:nth-child(3) .cosa{animation-range:entry 60% cover 38%}li:nth-child(4) .cosa{animation-range:entry 75% cover 41%}
+}}
+@keyframes entra{from{transform:translateX(-45%)}}
+@keyframes sube{from{transform:translateY(70%)}}
+
+@media (min-width:861px) and (max-height:740px){.lema p{margin:20px 0 22px;font-size:19px}.barda{padding-block:0 18px}.zoc{padding-block:15px}h1{font-size:min(9.9vw,19svh)}}
+@media (min-width:1501px) and (max-height:859px){h1{font-size:17.5svh}}
+@media (min-width:1501px) and (min-height:860px){h1{font-size:min(9.3vw,18svh,190px)}h1 span{white-space:normal}h1 span:first-child{width:min-content}.lema{width:34vw}}
+/* Celular acostado */
+@media (min-width:861px) and (max-height:500px){nav.cal-m{position:relative}.fachada{min-height:0}.barda{min-height:340px}h1{font-size:88px}.lema p{font-size:17px}}
+@media (max-width:1180px){.sem li{grid-template-columns:1fr}.sem li+li{margin-top:22px}}
+@media (max-width:1080px){nav .m small{display:none}}
 @media (max-width:860px){
  body{font-size:17.5px}
+ html{scroll-padding-top:60px}
+ nav.cal-m{height:60px}
  nav .l,nav .b{display:none}
- nav .w{height:58px}
- .fachada,.serv,.guarda,.arma .g,.res .w,.antes .w{grid-template-columns:1fr}
+ nav.cal-m{gap:16px}nav .estado{display:inline-flex;gap:9px}nav .tel{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-right:-6px;border-radius:3px;background:var(--azul);color:#fff}nav .tel svg{width:23px;height:23px}
+ nav .m{min-height:44px}nav .m img{width:44px;height:auto}nav .m b{font-size:23px}
  .fachada{min-height:0}
- .muro{order:-1;padding:20px 24px 52px}
- .zocalo::after{height:32px}
- .mural{width:min(70vw,310px)}
- .puerta{padding:32px 24px 0;gap:34px}
- .puerta .estado{display:none}
- .puerta h1{font-size:clamp(60px,19vw,96px);margin-bottom:18px}
- .puerta p{font-size:18.5px}
- .acc .b{flex:1 1 100%}
- .pisos{grid-template-columns:1fr 1fr;gap:16px 20px}
- .pisos>*:last-child{grid-column:1/-1}
- section{padding:72px 0}
- .serv .pared{display:none}
- .lista{padding:68px 0 0}
- .lista>h2,.lista>.entra{margin-inline:24px}
- .serv ul{border:0;margin-top:30px}
- .serv li a{display:grid;grid-template-columns:118px 1fr;border:0;padding:0;align-items:stretch}
- .serv li a::after{display:none}
- .serv li .cr{background:var(--cal);display:grid;place-items:center;padding:14px;border-bottom:1px solid #CFC9BB}
- .serv li img{display:block;width:90px;height:90px}
- .serv li .tx{padding:20px 20px 20px 20px;border-top:1px solid #2B4674;align-self:stretch}
- .serv h3{font-size:29px;margin-bottom:5px}
- .serv li p{font-size:16.5px;line-height:1.4}
- .res{padding:64px 0}
- .res .w,.arma .g,.antes .w{gap:40px}
- .nota-g{font-size:54vw}
- .cuadro{height:230px}
- .previa{position:static}
- .mini{width:262px}
+ .barda{display:block;padding:20px 0 0}
+ .lema{width:auto;padding-inline:24px}
+ h1{font-size:min(calc((100vw - 48px)/3.92),150px)}
+ .lema p{font-size:18.5px;margin:18px 0 0;max-width:27em}
+ .lema .acc{display:none}
+ .arte{position:relative;height:auto;width:min(100%,560px);margin:14px 0 0 auto}
+ .zoc{grid-template-columns:1.12fr 1fr;column-gap:16px;padding-block:20px 24px;font-size:16px}
+ .zoc b{font-size:19px}.zoc>:first-child{grid-column:1/-1}
+ .serv{padding:64px 0 72px;border:0}
+ .cab{padding-inline:24px;margin-bottom:34px;gap:14px}
+ .serv li a{grid-template-columns:112px minmax(0,1fr);column-gap:20px;min-height:124px;padding:0 24px 0 0}
+ .serv li a::before{clip-path:inset(0 calc(100% - 112px) 0 0)}
+ .serv img{width:88px;height:88px}
+ .serv li svg{display:none}
+ .serv h3{font-size:31px;margin-top:16px}.serv h3,.serv p{grid-column:2}.serv li span{grid-row:1/3}
+ .serv li a{align-content:center}
+ .serv p{font-size:16.5px;line-height:1.4;margin:5px 0 16px}
+ .res{grid-template-columns:1fr;padding:64px 24px 68px;gap:36px}
+ .res .x{width:calc(100% + 34px);margin-left:-58px;max-width:460px}
+ .arma{padding:72px 24px}
+ .arma form{grid-template-columns:1fr;gap:44px}
+ .op{gap:2px 24px}.op span{font-size:31px}
+ .previa{position:static;margin-inline:-24px;border-radius:0}
+ .cuadro{height:270px}
  .globo{padding:24px}
- .antes .w{gap:20px}
- .antes dl div{grid-template-columns:1fr;gap:3px;padding:16px 0}
- .guarda .dir{padding:72px 24px 56px}
- .sem li{grid-template-columns:1fr auto;gap:10px}
- .sem .tr{grid-column:1/-1;grid-row:2}
- .mapa{min-height:340px}
+ .arma{padding-bottom:0}
+ .antes{padding:72px 0 64px}
+ .antes ul{grid-template-columns:1fr 1fr;column-gap:24px;background:none;padding:0;row-gap:44px}
+ .antes li{position:relative;padding-inline:24px}
+ .antes li:nth-child(odd){padding-right:0}.antes li:nth-child(even){padding-left:0}
+ .antes .ob{height:151px}.cosa{width:150px;height:150px;margin-left:calc(var(--x)*-150px)}
+ .antes li::before{content:"";position:absolute;left:0;right:-24px;top:150px;height:12px;background:var(--azul)}
+ .antes li:nth-child(even)::before{right:0}
+ .antes h3{margin:30px 0 8px;font-size:29px}.antes li p{font-size:16.5px;line-height:1.45}
+ .adios{padding:72px 24px 250px}.adios div{max-width:none}
+ .adios img{height:210px;right:0}
+ .hora{grid-template-columns:1fr;padding:56px 24px 72px;gap:48px}
+ .letrero{order:-1;width:min(300px,82%);margin:0 auto;padding-top:84px}.letrero svg{height:92px}
+ .tabla b{font-size:88px}.tabla span{font-size:19px}
+ .sem{margin-top:30px}
+ .sem li{grid-template-columns:1fr}.sem span{font-size:19px}.sem b{font-size:58px;margin-top:4px}
+ .donde{flex-direction:column;align-items:stretch;padding:0;min-height:0}
+ .placa{width:auto;margin:40px 24px;padding:36px 32px 38px;order:-1}
+ .placa h2 span{font-size:27.5vw}
+ .placa .b{flex:1 1 100%}
+ .mapa{position:relative;width:100%;height:430px}
  footer{padding-bottom:104px}
- .fijo{display:block;position:fixed;z-index:30;inset:auto 0 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--noche);border-top:1px solid #2B4674}
+ .fijo{display:block;position:fixed;z-index:30;inset:auto 0 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--noche)}
  .fijo .b{width:100%}
+ .fijo{transition:transform .3s}.fijo.baja{transform:translateY(110%)}
+ .res p a,.adios a{display:inline-block;padding:10px 0}
+ .serv li a:active{color:var(--azul)}.serv li a:active::before{clip-path:inset(0)}.serv li a:active p{color:var(--tinta)}
+ .b:active{filter:brightness(.85)}
+ .op span{padding:10px 0 16px}
+ .lema p,.entra,.serv p,.antes li p{text-wrap:pretty}
 }
+@media (max-width:389px){.zoc b{font-size:17.5px;white-space:nowrap}.zoc{font-size:15px}h2{font-size:13.2vw}.res h2,.adios h2{font-size:12vw}}
+@media (max-width:345px){html{overflow-x:clip}nav.cal-m{gap:12px;padding-inline:18px}.fijo .b{padding-inline:12px;font-size:17px}nav .m b{font-size:21px}.antes h3{font-size:25px}.tabla b{font-size:74px}.serv h3{font-size:28px}.zoc{column-gap:10px;grid-template-columns:1.2fr 1fr;font-size:14px}.zoc b{font-size:16px}}
 </style>
 </head>
 <body>
@@ -221,128 +297,111 @@ nav .estado{font-size:15.5px}
 
 <div class="nota">Borrador para K-nino, preparado por AXIOMA IA</div>
 
-<nav aria-label="Principal"><div class="w">
- <a class="m" href="#inicio"><span><img src="img/logo.svg" alt="" width="40" height="31"></span><b>K-nino</b></a>
- <span class="estado" data-estado><i></i><span></span></span>
+<nav class="cal-m" aria-label="Principal">
+ <a class="m" href="#inicio"><img src="img/logo.svg" alt="" width="52" height="41"><b>K-nino</b><small>Clínica veterinaria</small></a>
+ <span class="estado" data-estado="corto"><i></i><span></span></span>
+ <a class="tel" href="tel:+524442087896" aria-label="Llamar al 444 208 7896"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.600 10.800a15.200 15.200 0 0 0 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .7-.2 1Z"/></svg></a>
  <a class="l" href="#servicios">Servicios</a>
  <a class="l" href="#mensaje">Pedir cita</a>
  <a class="l" href="#visita">Horario y ubicación</a>
  <a class="b rojo" data-wa="Hola, quiero pedir informes de la veterinaria." href="https://wa.me/524442087896"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
-</div></nav>
+</nav>
 
 <main id="inicio">
 <div class="fachada">
- <div class="puerta">
-  <span class="estado" data-estado><i></i><span>Lunes a viernes de 12 a 2 y de 5 a 8</span></span>
-  <div>
-   <h1>En buenas manos.</h1>
+ <div class="barda cal-m">
+  <div class="lema">
+   <h1 class="pin"><span>En buenas </span><span>manos.</span></h1>
    <p>Consulta veterinaria en la colonia Progreso, con trato paciente y explicaciones claras. Si tu mascota no puede venir, vamos a tu casa.</p>
    <div class="acc">
     <a class="b rojo" data-wa="Hola, quiero pedir una cita para mi mascota." href="https://wa.me/524442087896"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir cita por WhatsApp</a>
-    <a class="b linea" href="#visita">Cómo llegar</a>
+    <a class="b linea" href="#donde">Cómo llegar</a>
    </div>
   </div>
-  <div class="pisos">
-   <div><b id="hoyh">12 a 2 y 5 a 8</b><span id="hoyt">Horario entre semana</span></div>
-   <a href="https://maps.google.com/?cid=6920155128693555343" target="_blank" rel="noopener"><b>4.4 de 5</b>80 reseñas en Google</a>
-   <a href="#visita"><b>Av. Salk 1310-C</b>Colonia Progreso</a>
-  </div>
+  <div class="arte" role="img" aria-label="El logotipo de K-nino pintado en la pared: un gato azul y un perro blanco sobre una cruz roja, y una mano que se acerca"><img class="cruz" fetchpriority="high" src="img/h-cruz.webp" srcset="img/h-cruz-m.webp 900w, img/h-cruz.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" alt=""><div class="michi"><img class="cola" src="img/h-cola.webp" srcset="img/h-cola-m.webp 900w, img/h-cola.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" alt=""><img src="img/h-cuerpo.webp" srcset="img/h-cuerpo-m.webp 900w, img/h-cuerpo.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" alt=""></div></div>
  </div>
- <div class="muro cal-m zocalo">
-  <div class="mural" role="img" aria-label="Logotipo de K-nino: un gato azul y un perro blanco sobre una cruz roja, con una mano que los sostiene">
-   <img class="m1" src="img/m-letrero.webp" alt=""><img class="m2" src="img/m-cruz.webp" alt=""><img class="m3" src="img/m-gato.webp" alt=""><img class="m4" src="img/m-nombre.webp" alt="">
-  </div>
+ <div class="zoc">
+  <div><b id="hoyh">Lunes a viernes, 12 a 2 y 5 a 8</b><span class="estado" data-estado><i></i><span>Sábado de 10 a 6</span></span></div>
+  <a href="https://maps.google.com/?cid=6920155128693555343" target="_blank" rel="noopener"><b>4.4 de 5</b>80 reseñas en Google</a>
+  <a href="#donde"><b>Av. Salk 1310-C</b>Colonia Progreso</a>
  </div>
 </div>
 
 <section class="serv" id="servicios">
- <div class="pared cal-m zocalo" aria-hidden="true"><div class="fig"><img src="img/s-consulta.webp" alt="" width="300" height="300" class=ve><img src="img/s-prevencion.webp" alt="" width="300" height="300"><img src="img/s-dental.webp" alt="" width="300" height="300"><img src="img/s-cirugia.webp" alt="" width="300" height="300"><img src="img/s-domicilio.webp" alt="" width="300" height="300"></div></div>
- <div class="lista">
-  <h2>Qué atendemos</h2>
-  <p class="entra">Toca el que necesitas y se abre WhatsApp con el mensaje ya escrito.</p>
-  <ul>
-  <li><a data-s="0" data-wa="Hola, quiero una consulta para mi mascota." href="https://wa.me/524442087896"><span class="cr"><img src="img/s-consulta.webp" alt="" width="300" height="300" loading="lazy"></span><div class="tx"><h3>Consulta</h3><p>Cuando algo no anda bien: no come, está decaído o le duele.</p></div></a></li>
-  <li><a data-s="1" data-wa="Hola, quiero saber qué medicina preventiva le toca a mi mascota." href="https://wa.me/524442087896"><span class="cr"><img src="img/s-prevencion.webp" alt="" width="300" height="300" loading="lazy"></span><div class="tx"><h3>Medicina preventiva</h3><p>Para adelantarse a la enfermedad. Pregunta qué le toca según su edad.</p></div></a></li>
-  <li><a data-s="2" data-wa="Hola, quiero informes de la limpieza dental." href="https://wa.me/524442087896"><span class="cr"><img src="img/s-dental.webp" alt="" width="300" height="300" loading="lazy"></span><div class="tx"><h3>Limpieza dental</h3><p>Si tiene mal aliento o sarro, conviene revisarlo.</p></div></a></li>
-  <li><a data-s="3" data-wa="Hola, quiero informes de una cirugía menor para mi mascota." href="https://wa.me/524442087896"><span class="cr"><img src="img/s-cirugia.webp" alt="" width="300" height="300" loading="lazy"></span><div class="tx"><h3>Cirugía menor</h3><p>Primero se revisa a tu mascota y te explicamos qué sigue.</p></div></a></li>
-  <li><a data-s="4" data-wa="Hola, quiero una consulta a domicilio. Mi colonia es: " href="https://wa.me/524442087896"><span class="cr"><img src="img/s-domicilio.webp" alt="" width="300" height="300" loading="lazy"></span><div class="tx"><h3>Consulta a domicilio</h3><p>Para mascotas que no pueden moverse o se estresan al salir.</p></div></a></li>
-  </ul>
- </div>
+ <div class="cab"><h2>Qué atendemos</h2><p class="entra">Toca el que necesitas y se abre WhatsApp con el mensaje ya escrito.</p></div>
+ <ul>
+  <li><a data-wa="Hola, quiero una consulta para mi mascota." href="https://wa.me/524442087896"><span><img src="img/s-consulta.webp" srcset="img/s-consulta-m.webp 264w, img/s-consulta.webp 600w" sizes="(max-width:860px) 88px, 112px" alt="" width="300" height="300" loading="lazy"></span><h3>Consulta</h3><p>Cuando algo no anda bien: no come, está decaído o le duele.</p><svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+  <li><a data-wa="Hola, quiero saber qué medicina preventiva le toca a mi mascota." href="https://wa.me/524442087896"><span><img src="img/s-prevencion.webp" srcset="img/s-prevencion-m.webp 264w, img/s-prevencion.webp 600w" sizes="(max-width:860px) 88px, 112px" alt="" width="300" height="300" loading="lazy"></span><h3>Medicina preventiva</h3><p>Para adelantarse a la enfermedad. Pregunta qué le toca según su edad.</p><svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+  <li><a data-wa="Hola, quiero informes de la limpieza dental." href="https://wa.me/524442087896"><span><img src="img/s-dental.webp" srcset="img/s-dental-m.webp 264w, img/s-dental.webp 600w" sizes="(max-width:860px) 88px, 112px" alt="" width="300" height="300" loading="lazy"></span><h3>Limpieza dental</h3><p>Si tiene mal aliento o sarro, conviene revisarlo.</p><svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+  <li><a data-wa="Hola, quiero informes de una cirugía menor para mi mascota." href="https://wa.me/524442087896"><span><img src="img/s-cirugia.webp" srcset="img/s-cirugia-m.webp 264w, img/s-cirugia.webp 600w" sizes="(max-width:860px) 88px, 112px" alt="" width="300" height="300" loading="lazy"></span><h3>Cirugía menor</h3><p>Primero se revisa a tu mascota y te explicamos qué sigue.</p><svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+  <li><a data-wa="Hola, quiero una consulta a domicilio. Mi colonia es: " href="https://wa.me/524442087896"><span><img src="img/s-domicilio.webp" srcset="img/s-domicilio-m.webp 264w, img/s-domicilio.webp 600w" sizes="(max-width:860px) 88px, 112px" alt="" width="300" height="300" loading="lazy"></span><h3>Consulta a domicilio</h3><p>Para mascotas que no pueden moverse o se estresan al salir.</p><svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+ </ul>
 </section>
 
-<section class="res"><div class="w">
- <div class="nota-g" aria-label="4.4 de 5 estrellas">4.4</div>
+<section class="res cal-m">
+ <div class="x"><svg class="pin" viewBox="0 0 300 300" role="img" aria-label="4.4 de 5 estrellas en Google"><path fill="#BC2631" d="M100 0H200V100H300V200H200V300H100V200H0V100H100Z"/><text x="150" y="193" text-anchor="middle" fill="#ECE8DF" style="font:900 126px Archivo;font-stretch:70%">4.4</text></svg></div>
  <div><h2>Lo que más se repite en sus reseñas</h2>
  <ul><li>No intenta venderte lo que no hace falta.</li><li>Explica con claridad y resuelve las dudas.</li><li>Trata a los animales con cariño y paciencia.</li><li>Cobra precios accesibles.</li></ul>
  <p>Promedio de 80 reseñas. <a href="https://maps.google.com/?cid=6920155128693555343" target="_blank" rel="noopener">Léelas en Google</a></p></div>
-</div></section>
+</section>
 
-<section class="arma" id="mensaje"><div class="w" style="position:relative">
- <form class="g" onsubmit="return false">
+<section class="arma" id="mensaje">
+ <form onsubmit="return false">
   <div>
    <h2>Pide tu cita en tres toques</h2>
    <p class="entra">Elige y el mensaje se escribe solo. Tú lo revisas antes de enviarlo.</p>
-   <div class="campos">
-   <fieldset><legend>¿Para quién es?</legend><div class="op">
-    <label><input type="radio" name="q" value="mi perro" checked><span>Perro</span></label>
-    <label><input type="radio" name="q" value="mi gato"><span>Gato</span></label>
-    <label><input type="radio" name="q" value="mi mascota"><span>Otra mascota</span></label></div></fieldset>
-   <fieldset><legend>¿Qué necesita?</legend><div class="op">
-    <label><input type="radio" name="s" value="una consulta" checked><span>Consulta</span></label>
-    <label><input type="radio" name="s" value="medicina preventiva"><span>Medicina preventiva</span></label>
-    <label><input type="radio" name="s" value="una limpieza dental"><span>Limpieza dental</span></label>
-    <label><input type="radio" name="s" value="informes de una cirugía menor"><span>Cirugía menor</span></label></div></fieldset>
-   <fieldset><legend>¿Dónde?</legend><div class="op">
-    <label><input type="radio" name="d" value="en la clínica" checked><span>En la clínica</span></label>
-    <label><input type="radio" name="d" value="a domicilio"><span>A domicilio</span></label></div></fieldset>
-   <label class="et" for="nom">¿Cómo se llama? (opcional)</label>
-   <input id="nom" type="text" maxlength="24" autocomplete="off">
-  
-   </div>
+   <fieldset><legend>¿Para quién es?</legend><div class="op"><label><input type="radio" name="q" value="mi perro" checked><span>Perro</span></label><label><input type="radio" name="q" value="mi gato"><span>Gato</span></label><label><input type="radio" name="q" value="mi mascota"><span>Otra mascota</span></label></div></fieldset>
+   <fieldset><legend>¿Qué necesita?</legend><div class="op"><label><input type="radio" name="s" value="una consulta" checked><span>Consulta</span></label><label><input type="radio" name="s" value="medicina preventiva"><span>Medicina preventiva</span></label><label><input type="radio" name="s" value="una limpieza dental"><span>Limpieza dental</span></label><label><input type="radio" name="s" value="informes de una cirugía menor"><span>Cirugía menor</span></label></div></fieldset>
+   <fieldset><legend>¿Dónde?</legend><div class="op"><label><input type="radio" name="d" value="en la clínica" checked><span>En la clínica</span></label><label><input type="radio" name="d" value="a domicilio"><span>A domicilio</span></label></div></fieldset>
   </div>
   <div class="previa">
-   <div class="cuadro cal-m" aria-hidden="true"><div class="mini perro" id="mini"><img class="mc" src="img/m-cruz.webp" alt=""><img class="mg" src="img/m-gato.webp" alt=""></div></div>
+   <div class="cuadro cal-m" aria-hidden="true"><div class="mini perro" id="mini"><img class="mp" src="img/h-cruz.webp" srcset="img/h-cruz-m.webp 900w, img/h-cruz.webp 1600w" sizes="(max-width:860px) 100vw, 32vw" alt="" loading="lazy"><img class="mg" src="img/h-cruzgato.webp" srcset="img/h-cruzgato-m.webp 900w, img/h-cruzgato.webp 1600w" sizes="(max-width:860px) 100vw, 32vw" alt="" loading="lazy"><img class="mc" src="img/h-gato.webp" srcset="img/h-gato-m.webp 900w, img/h-gato.webp 1600w" sizes="(max-width:860px) 100vw, 32vw" alt="" loading="lazy"></div></div>
    <div class="globo"><small>Tu mensaje</small><p id="msj" aria-live="polite">Hola, necesito una consulta para mi perro, en la clínica. ¿Qué horario tienen disponible?</p>
    <a class="b rojo" id="enviar" target="_blank" rel="noopener" href="https://wa.me/524442087896"><svg aria-hidden="true"><use href="#wa"/></svg>Abrir en WhatsApp</a></div>
   </div>
  </form>
-</div></section>
+</section>
 
-<section class="antes"><div class="w">
- <div><h2>Antes de venir</h2><p class="entra">Con esto la consulta rinde más.</p></div>
- <dl>
-  <div><dt>Su cartilla</dt><dd>Si ya tiene, tráela para ver qué vacunas lleva.</dd></div>
-  <div><dt>Correa o transportadora</dt><dd>El perro con correa y el gato en su transportadora, para que espere tranquilo.</dd></div>
-  <div><dt>Lo que está tomando</dt><dd>El nombre o una foto de la caja de cualquier medicina que le estés dando.</dd></div>
-  <div><dt>Un video</dt><dd>Si lo que te preocupa va y viene, como una tos o una cojera, grábalo con tu celular.</dd></div>
- </dl>
-</div></section>
+<section class="antes cal-m">
+ <div class="cab"><h2 class="pin">Antes de venir</h2><p class="entra">Con esto la consulta rinde más.</p></div>
+ <ul>
+  <li><div class="ob"><div class="cosa cartilla" style="--x:0.207"><img class="p1" src="img/o-cartilla-1.webp" alt="" width="260" height="260" loading="lazy"><img class="p2" src="img/o-cartilla-2.webp" alt="" width="260" height="260" loading="lazy"></div></div><h3>Su cartilla</h3><p>Si ya tiene, tráela para ver qué vacunas lleva.</p></li>
+  <li><div class="ob"><div class="cosa transporta" style="--x:0.087"><img class="p1" src="img/o-transporta-1.webp" alt="" width="260" height="260" loading="lazy"><img class="p2" src="img/o-transporta-2.webp" alt="" width="260" height="260" loading="lazy"></div></div><h3>Correa o transportadora</h3><p>El perro con correa y el gato en su transportadora, para que espere tranquilo.</p></li>
+  <li><div class="ob"><div class="cosa medicina" style="--x:0.247"><img class="p1" src="img/o-medicina-1.webp" alt="" width="260" height="260" loading="lazy"><img class="p2" src="img/o-medicina-2.webp" alt="" width="260" height="260" loading="lazy"><img class="p3" src="img/o-medicina-3.webp" alt="" width="260" height="260" loading="lazy"></div></div><h3>Lo que está tomando</h3><p>El nombre o una foto de la caja de cualquier medicina que le estés dando.</p></li>
+  <li><div class="ob"><div class="cosa video" style="--x:0.26"><img class="p1" src="img/o-video-1.webp" alt="" width="260" height="260" loading="lazy"><img class="p2" src="img/o-video-2.webp" alt="" width="260" height="260" loading="lazy"><img class="p3" src="img/o-video-3.webp" alt="" width="260" height="260" loading="lazy"><img class="p4" src="img/o-video-4.webp" alt="" width="260" height="260" loading="lazy"></div></div><h3>Un video</h3><p>Si lo que te preocupa va y viene, como una tos o una cojera, grábalo con tu celular.</p></li>
+ </ul>
+</section>
 
-<section class="adios cal-m"><div class="w" style="position:relative">
- <h2>Cuando toca despedirse</h2>
+<section class="adios">
+ <img src="img/h-gato.webp" srcset="img/h-gato-m.webp 900w, img/h-gato.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" alt="" width="1330" height="1010" loading="lazy">
+ <div><h2>Cuando toca despedirse</h2>
  <p>También contamos con servicio de cremación. Escríbenos y te explicamos con calma cómo funciona.</p>
- <a data-wa="Hola, necesito informes del servicio de cremación." href="https://wa.me/524442087896">Preguntar por el servicio</a>
-</div></section>
+ <a data-wa="Hola, necesito informes del servicio de cremación." href="https://wa.me/524442087896">Preguntar por el servicio</a></div>
+</section>
 
-<section class="guarda" id="visita">
- <div class="dir">
-  <h2>Av. Salk 1310-C</h2>
-  <address>Colonia Progreso, 78370<br>San Luis Potosí, S.L.P.</address>
-  <ul class="sem"><li data-d="1"><span>Lunes</span><div class="tr" aria-hidden="true"></div><span>12 a 2 y 5 a 8</span></li><li data-d="2"><span>Martes</span><div class="tr" aria-hidden="true"></div><span>12 a 2 y 5 a 8</span></li><li data-d="3"><span>Miércoles</span><div class="tr" aria-hidden="true"></div><span>12 a 2 y 5 a 8</span></li><li data-d="4"><span>Jueves</span><div class="tr" aria-hidden="true"></div><span>12 a 2 y 5 a 8</span></li><li data-d="5"><span>Viernes</span><div class="tr" aria-hidden="true"></div><span>12 a 2 y 5 a 8</span></li><li data-d="6"><span>Sábado</span><div class="tr" aria-hidden="true"></div><span>10 a 6</span></li><li data-d="0"><span>Domingo</span><div class="tr" aria-hidden="true"></div><span>Cita previa</span></li></ul>
-  <div class="acc"><a class="b rojo" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=22.1260572,-100.9504247">Cómo llegar</a><a class="b linea" href="tel:+524442087896">Llamar al 444 208 7896</a></div>
- </div>
+<section class="hora" id="visita">
+ <div><h2>Horario</h2>
+ <ul class="sem"><li data-d="12345"><span>Lunes a viernes</span><b>12 a 2 y 5 a 8</b></li><li data-d="6"><span>Sábado</span><b>10 a 6</b></li><li data-d="0"><span>Domingo</span><b>Cita previa</b></li></ul></div>
+ <div class="letrero" id="letrero"><svg viewBox="0 0 400 112" preserveAspectRatio="none" aria-hidden="true"><path d="M46 112 200 8 354 112" fill="none" stroke="#ECE8DF" stroke-width="3.5" vector-effect="non-scaling-stroke"/></svg><svg viewBox="0 0 20 112" aria-hidden="true"><circle cx="10" cy="8" r="7" fill="#BC2631"/></svg>
+  <div class="tabla"><b>Horario</b><span>Lunes a sábado</span></div></div>
+</section>
+
+<section class="donde cal-m" id="donde">
  <iframe class="mapa" title="Mapa de K-nino en Av. Salk 1310-C" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=22.1260572,-100.9504247+(K-nino)&z=17&hl=es&output=embed"></iframe>
+ <div class="placa"><h2>Av. Salk <span>1310-C</span></h2>
+  <address>Colonia Progreso, 78370<br>San Luis Potosí, S.L.P.</address>
+  <div class="acc"><a class="b rojo" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=22.1260572,-100.9504247">Cómo llegar</a><a class="b linea" href="tel:+524442087896">Llamar al 444 208 7896</a></div></div>
 </section>
 </main>
-<footer><div class="w"><span>K-nino, clínica veterinaria. San Luis Potosí.</span><span>Página hecha por AXIOMA IA</span></div></footer>
+<footer><span>K-nino, clínica veterinaria. San Luis Potosí.</span><span>Página hecha por AXIOMA IA</span></footer>
 <div class="fijo"><a class="b rojo" data-wa="Hola, quiero pedir una cita para mi mascota." href="https://wa.me/524442087896"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir cita por WhatsApp</a></div>
 
 <script>
 const WA='https://wa.me/524442087896?text=';
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=WA+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
 const f=document.querySelector('form'),msj=document.getElementById('msj'),env=document.getElementById('enviar');
-function arma(){const v=n=>f.elements[n].value,nom=document.getElementById('nom').value.trim();
- const t=`Hola, necesito ${v('s')} para ${v('q')}${nom?' '+nom:''}, ${v('d')}. `+(v('d')==='a domicilio'?'Mi colonia es: ':'¿Qué horario tienen disponible?');
+function arma(){const v=n=>f.elements[n].value;
+ const t=`Hola, necesito ${v('s')} para ${v('q')}, ${v('d')}. `+(v('d')==='a domicilio'?'Mi colonia es: ':'¿Qué horario tienen disponible?');
  msj.textContent=t;document.getElementById('mini').className='mini '+v('q').slice(3);env.href=WA+encodeURIComponent(t)}
 f.addEventListener('input',arma);arma();
 // Horario en minutos, hora de San Luis Potosí
@@ -353,17 +412,13 @@ function estado(ahora){const p=Object.fromEntries(new Intl.DateTimeFormat('en-US
  const a=H[d].find(([i,j])=>m>=i&&m<j);if(a)return[d,true,`Abierto, cierra a las ${hr(a[1])}`];
  const s=H[d].find(([i])=>i>m);if(s)return[d,false,`Cerrado, abre hoy a las ${hr(s[0])}`];
  for(let k=1;k<8;k++){const e=(d+k)%7;if(H[e].length)return[d,false,`Cerrado, abre ${k===1?'mañana':'el '+D[e]} a las ${hr(H[e][0][0])}`]}}
-// Barras del horario: de 9 de la mañana a 9 de la noche
-const pos=m=>Math.max(0,Math.min(100,(m-540)/7.2));
-document.querySelectorAll('.sem li').forEach(li=>{li.querySelector('.tr').innerHTML=H[li.dataset.d].map(([i,j])=>`<i style="left:${pos(i)}%;width:${pos(j)-pos(i)}%"></i>`).join('')});
-function pinta(){const a=new Date(),[d,ab,t]=estado(a);document.querySelectorAll('[data-estado]').forEach(e=>{e.classList.toggle('abierto',ab);e.lastElementChild.textContent=t});
- const[h,m]=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Mexico_City',hour:'2-digit',minute:'2-digit'}).format(a).split(':').map(Number),x=(h*60+m-540)/7.2;
- document.querySelectorAll('.sem li').forEach(li=>{const es=+li.dataset.d===d;li.classList.toggle('hoy',es);li.querySelector('b')?.remove();if(es){if(x>=0&&x<=100)li.querySelector('.tr').insertAdjacentHTML('beforeend',`<b style="left:${x}%"></b>`);
-  document.getElementById('hoyh').textContent=li.lastElementChild.textContent;document.getElementById('hoyt').textContent='Hoy, '+D[d]}})}
-// La cruz de la pared cambia con el servicio
-const S=[...document.querySelectorAll('.serv li a')],F=document.querySelectorAll('.fig img');
-function marca(a){S.forEach((s,i)=>{const v=s===a;s.classList.toggle('ve',v);F[i].classList.toggle('ve',v)})}
-S.forEach(s=>['mouseenter','focus'].forEach(e=>s.addEventListener(e,()=>marca(s))));marca(S[0]);
+const L=document.getElementById('letrero');
+function pinta(){const [d,ab,t]=estado(new Date());document.querySelectorAll('[data-estado]').forEach(e=>{e.classList.toggle('abierto',ab);e.lastElementChild.textContent=e.dataset.estado?t.split(',')[0]:t});
+ const [pal,det]=t.split(', ');L.classList.toggle('ab',ab);L.querySelector('b').textContent=pal;L.querySelector('span').textContent=det[0].toUpperCase()+det.slice(1);
+ document.querySelectorAll('.sem li').forEach(li=>{const es=li.dataset.d.includes(d);li.classList.toggle('hoy',es);if(es)document.getElementById('hoyh').textContent=D[d][0].toUpperCase()+D[d].slice(1)+', '+li.lastElementChild.textContent.toLowerCase()})}
+new IntersectionObserver(([e])=>document.querySelector('.fijo').classList.toggle('baja',e.isIntersecting)).observe(document.getElementById('enviar'));
+// En pantallas táctiles no hay cursor: cada objeto se mueve una vez al aparecer
+if(matchMedia('(hover:none)').matches){const io=new IntersectionObserver(v=>v.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);setTimeout(()=>e.target.classList.add('va'),500);setTimeout(()=>e.target.classList.remove('va'),2900)}}),{threshold:.9});document.querySelectorAll('.antes .ob').forEach(o=>io.observe(o.parentElement))}
 pinta();setInterval(pinta,60000);
 </script>
 </body>
