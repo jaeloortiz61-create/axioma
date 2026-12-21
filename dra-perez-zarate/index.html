@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Dra. Norma Patricia Pérez Zárate · Pediatra en San Luis Potosí</title>
+<meta name="description" content="Consulta de pediatría en la colonia Lindavista, San Luis Potosí. Seguimiento del crecimiento y la salud de su hijo, con explicaciones claras de cada diagnóstico. Citas por WhatsApp.">
+<meta name="theme-color" content="#D3E0E2">
+<meta property="og:title" content="Dra. Norma Patricia Pérez Zárate · Pediatra">
+<meta property="og:description" content="Atención pediátrica para cada etapa de su hijo. Consultorio en Lindavista, San Luis Potosí.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://jaeloortiz61-create.github.io/axioma/dra-perez-zarate/img/og.jpg">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cielo:#D3E0E2; --arena:#E5CEA2; --arena-2:#F3E6CB; --agua:#90A8AF; --agua-2:#5F7F89;
+  --noche:#1E3A43; --luz:#FFFDF9; --coral:#B9472C;
+  --m:clamp(20px,5.2vw,84px); --sale:cubic-bezier(.2,.9,.25,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Kodchasan,"Trebuchet MS",sans-serif;font-weight:500;font-size:17px;line-height:1.55;color:var(--noche);background:var(--luz);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
+h1,h2{font-weight:600;letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,82px)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:13px 26px;border-radius:99px;background:var(--noche);color:var(--luz);font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--sale),background .2s}
+.btn:hover{transform:translateY(-3px);background:#12272E}.btn:active{transform:none}
+.btn svg{width:21px;height:21px;flex:none;fill:currentColor}
+.falta{border-bottom:2px dashed currentColor;opacity:.78}
+
+.aviso{background:var(--noche);color:var(--luz);font-size:13.5px;line-height:1.4;text-align:center;padding:8px var(--m)}
+
+/* portada */
+.alba{position:relative;background:var(--cielo);min-height:min(calc(100svh - 36px),860px);display:flex;flex-direction:column;z-index:1;overflow-x:clip}
+nav{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px var(--m)}
+.marca{display:flex;align-items:center;gap:13px;text-decoration:none;line-height:1.2;font-weight:600;font-size:17px}
+.marca svg{width:62px;height:auto;flex:none}
+.marca span{text-wrap:balance}.marca small{display:block;font-size:14px;font-weight:500}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center;font-size:16px}
+nav li a{display:inline-block;padding:10px 0;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 78%/0 2px no-repeat;transition:background-size .35s var(--sale)}
+nav li a:hover{background-size:100% 2px}
+.tel{display:none}
+.texto{position:relative;z-index:3;flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 var(--m) clamp(40px,8vh,90px);pointer-events:none}
+.texto>*{pointer-events:auto}
+.pre{display:flex;align-items:center;gap:14px;font-size:14.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--agua-2);margin-bottom:clamp(16px,2.4vh,26px)}
+.pre::before{content:"";width:38px;height:2px;background:currentColor}
+h1{font-size:clamp(40px,4.6vw,72px);line-height:1.02;letter-spacing:-.04em;margin-left:-.03em}
+h1 span{display:block}
+.intro{font-size:clamp(18px,1.4vw,21px);line-height:1.55;max-width:29em;margin:clamp(20px,3vh,30px) 0 clamp(24px,3.4vh,34px)}
+.acciones{display:flex;flex-wrap:wrap;gap:14px}
+.btn.linea{background:transparent;color:var(--noche);box-shadow:inset 0 0 0 2px var(--noche)}
+.btn.linea:hover{background:var(--noche);color:var(--luz)}
+.cred{list-style:none;display:flex;flex-wrap:wrap;gap:14px 0;width:max-content;max-width:100%;margin-top:clamp(30px,4.6vh,48px);padding-top:18px;border-top:1.5px solid rgba(30,58,67,.22);font-size:14.5px;line-height:1.35}
+.cred li{white-space:nowrap;padding-right:22px;margin-right:22px;border-right:1.5px solid rgba(30,58,67,.22)}
+.cred li:last-child{border:0;margin:0;padding:0}
+.cred b{display:block;font-size:19px;letter-spacing:-.015em}
+.abrazo{position:absolute;z-index:2;right:-3.5vw;bottom:-5.4vw;width:min(61vw,1180px);height:auto;overflow:visible;transform-origin:52% 96%;animation:mece 9s ease-in-out 2.2s infinite}
+.abrazo .sol{animation:amanece 1.9s var(--sale) both}
+.abrazo .mano{animation:sube 1.3s var(--sale) both}
+.abrazo .pecho{fill:var(--cielo);transform-box:fill-box;transform-origin:50% 60%;animation:late 9s ease-in-out 2.6s infinite}
+.pre,h1 span,.intro,.acciones,.cred{animation:entra .9s var(--sale) both}
+h1 span:nth-child(1){animation-delay:.06s}h1 span:nth-child(2){animation-delay:.14s}h1 span:nth-child(3){animation-delay:.22s}.intro{animation-delay:.32s}.acciones{animation-delay:.4s}.cred{animation-delay:.5s}
+@keyframes amanece{from{transform:translateY(120px)}}
+@keyframes sube{from{transform:translateY(46px)}}
+@keyframes entra{from{opacity:0;transform:translateY(28px)}}
+@keyframes mece{0%,100%{transform:rotate(0)}25%{transform:rotate(-1.5deg)}75%{transform:rotate(1.5deg)}}
+@keyframes late{0%,12%,24%,100%{transform:none}6%,18%{transform:scale(1.16)}}
+
+/* la lista */
+.lista{padding:clamp(110px,14vw,210px) var(--m) clamp(70px,9vw,130px)}
+.lista>header{max-width:960px;margin-bottom:clamp(36px,5vw,70px)}
+.lista>header p{font-size:clamp(18px,1.4vw,20px);max-width:34em;margin-top:20px}
+.dos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,100px);align-items:start}
+.edad{position:sticky;top:26px}
+.cuadro{position:relative;aspect-ratio:4/3;max-height:52vh;background:#D3E1E2;border-radius:32px;overflow:hidden}
+.cuadro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fig{opacity:0;transform:scale(1.04);transition:opacity .45s,transform .9s var(--sale)}
+.fig.on{opacity:1;transform:none}
+.talla{font-size:15px;color:var(--agua-2);font-weight:600;margin-top:4px}
+.edad output{display:block;font-size:clamp(34px,3.6vw,52px);font-weight:600;letter-spacing:-.035em;line-height:1.05;margin-top:18px}
+.edad .ve{min-height:4.8em;margin-top:8px;max-width:27em}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;cursor:grab;touch-action:pan-y}
+input[type=range]:active{cursor:grabbing}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:var(--cielo)}
+input[type=range]::-moz-range-track{height:8px;border-radius:9px;background:var(--cielo)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;margin-top:-15px;border-radius:50%;background:var(--arena);border:3px solid var(--noche);transition:transform .25s var(--sale)}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--arena);border:3px solid var(--noche)}
+input[type=range]:hover::-webkit-slider-thumb{transform:scale(1.12)}
+.dudas{list-style:none;border-top:2px solid var(--noche)}
+.dudas li{border-bottom:1.5px solid var(--agua)}
+.dudas button{display:flex;width:100%;align-items:center;gap:18px;min-height:64px;padding:12px 4px;text-align:left;background:none;border:0;cursor:pointer;font-size:clamp(19px,1.75vw,25px);font-weight:500;letter-spacing:-.015em;line-height:1.25;transition:padding .4s var(--sale),background .25s}
+.dudas svg{width:34px;height:34px;flex:none;overflow:visible}
+.dudas circle{fill:transparent;stroke:var(--agua-2);stroke-width:2;transition:fill .25s,transform .5s var(--sale);transform-origin:50% 50%}
+.dudas path{fill:none;stroke:var(--noche);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:34;stroke-dashoffset:34;transition:stroke-dashoffset .35s ease-out}
+.dudas [aria-pressed=true]{font-weight:600}
+.dudas [aria-pressed=true] circle{fill:var(--arena);stroke:var(--arena);transform:scale(1.14)}
+.dudas [aria-pressed=true] path{stroke-dashoffset:0}
+.otra{display:flex;gap:18px;align-items:center;border-bottom:1.5px solid var(--agua);padding:0 4px}
+.otra svg{width:34px;height:34px;flex:none}
+.otra input{flex:1;min-width:0;min-height:64px;border:0;background:none;font-size:clamp(18px,1.75vw,25px);letter-spacing:-.015em}
+.otra input::placeholder{color:#4E6770;opacity:1}
+.otra input:focus{outline:0}.otra:focus-within{border-color:var(--noche);box-shadow:0 1.5px 0 var(--noche)}
+.ojo{margin-top:22px;padding:18px 22px;border-radius:18px;background:var(--coral);color:#fff;font-weight:600}
+.ojo a{white-space:nowrap}
+.mando{margin-top:30px;display:flex;gap:18px 26px;align-items:center;flex-wrap:wrap}
+.mando p{flex:1 1 230px;font-size:16px}
+#cuenta{font-weight:600}
+
+/* palabras */
+.voces{background:var(--arena);padding:clamp(70px,9vw,130px) 0 0;overflow:hidden}
+.voces>*{margin-inline:var(--m)}
+.voces header{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:24px 60px;align-items:end}
+.voces header p{max-width:27em}
+.soles{--u:clamp(54px,6.55vw,104px);list-style:none;display:flex;justify-content:space-between;align-items:flex-end;margin-top:clamp(56px,7vw,100px);margin-bottom:calc(var(--u)*-.0)}
+.soles li{--d:calc(var(--u)*var(--r));width:var(--d);height:var(--d);border-radius:50%;background:var(--luz);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:calc(var(--d)*var(--f,.15));font-weight:600;letter-spacing:-.02em;line-height:1.1;transform-origin:50% 100%;transition:transform .6s var(--sale)}
+.soles li:nth-child(even){background:var(--noche);color:var(--luz)}
+.soles b{font-size:1.9em;letter-spacing:-.04em;line-height:1}
+.piso{margin:0;background:var(--agua);padding:clamp(40px,5vw,70px) var(--m) clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:30px 60px;align-items:end}
+blockquote{font-size:clamp(28px,3.5vw,52px);font-weight:600;letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+cite{display:block;font-style:normal;font-size:17px;font-weight:500;letter-spacing:0;margin-top:16px;line-height:1.5}
+.nota b{display:block;font-size:clamp(64px,7.4vw,112px);font-weight:600;letter-spacing:-.06em;line-height:.9;margin-bottom:10px}
+
+/* qué traer: todo parado en una repisa, como en K-nino */
+.traer{padding:clamp(80px,9vw,130px) 0 clamp(70px,8vw,110px);background:var(--luz)}
+.traer header{padding-inline:var(--m);max-width:980px;margin-bottom:clamp(30px,4vw,54px)}
+.traer header p{margin-top:18px;font-size:clamp(18px,1.4vw,20px);max-width:34em}
+.traer ul{--gap:clamp(24px,3vw,52px);list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gap);row-gap:56px;padding-inline:var(--m)}
+.traer .ob{height:216px;display:flex;align-items:end;justify-content:center;margin-inline:calc(var(--gap)/-2);border-bottom:14px solid var(--noche);clip-path:inset(-130px -80px 0)}
+.cosa{position:relative;flex:none;width:202px;height:202px}
+.cosa svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.traer h3{font-size:clamp(22px,1.9vw,28px);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:34px 0 10px}
+.traer li p{font-size:16.5px;max-width:20em}
+.cartilla{perspective:800px}
+.cartilla .p2{transform-origin:23.8% 50%;transition:transform .65s cubic-bezier(.4,0,.2,1)}
+.estudios .p1{transform-origin:50% 100%;transition:transform .55s var(--sale)}
+.medicina .p3{transform-origin:50% 32%;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.pañalera .p1{transition:transform .5s var(--sale)}.pañalera .p2{transform-origin:50% 36%}
+@media (prefers-reduced-motion:no-preference){
+ li:is(:hover,.va) .cartilla .p2{transform:rotateY(-68deg)}
+ li:is(:hover,.va) .estudios .p1{transform:translateY(-20%) rotate(-5deg)}
+ li:is(:hover,.va) .medicina .p3{transform:translate(24%,-18%) rotate(30deg)}
+ li:is(:hover,.va) .medicina .p1{animation:brinca .9s .12s cubic-bezier(.3,0,.4,1) infinite}
+ li:is(:hover,.va) .pañalera .p1{transform:translateY(-16%)}
+ li:is(:hover,.va) .pañalera .p2{animation:columpia 1.3s ease-in-out infinite}
+}
+@keyframes brinca{50%{transform:translateY(-14px)}}
+@keyframes columpia{0%,100%{transform:rotate(0)}30%{transform:rotate(-4deg)}70%{transform:rotate(3.5deg)}}
+
+/* visita */
+.visita{background:var(--noche);color:var(--luz);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr)}
+.datos{padding:clamp(70px,9vw,130px) clamp(30px,5vw,80px) clamp(60px,8vw,110px) var(--m)}
+.datos>p{font-size:clamp(18px,1.5vw,21px);margin-top:18px;max-width:27em}
+dl{margin:clamp(34px,4vw,54px) 0 36px;border-top:1.5px solid rgba(255,253,249,.35)}
+dl div{display:grid;grid-template-columns:8.2em 1fr;gap:6px 20px;padding:17px 0;border-bottom:1.5px solid rgba(255,253,249,.35)}
+dt{color:var(--arena);font-weight:600}
+dd a{overflow-wrap:anywhere}
+.claro{background:var(--arena);color:var(--noche)}.claro:hover{background:var(--luz)}
+.mapa{min-height:480px;position:relative;background:var(--agua-2)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.55) sepia(.12)}
+footer{padding:clamp(50px,6vw,84px) var(--m);display:flex;gap:26px 60px;align-items:center;flex-wrap:wrap;background:var(--luz)}
+footer svg{width:clamp(130px,14vw,200px);height:auto;flex:none}
+footer p{font-size:16px;max-width:31em}footer b{font-size:clamp(20px,2vw,27px);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+footer .chica{margin-left:auto;font-size:14.5px;max-width:24em}
+.fijo{display:none}
+
+@media (hover:hover){
+  .dudas button:hover{padding-left:16px;background:linear-gradient(90deg,var(--arena-2),transparent 85%)}
+  .dudas button:hover circle{transform:scale(1.14)}
+  .soles li:hover{animation:rebota .85s var(--sale)}
+}
+@keyframes rebota{0%{transform:scale(1)}22%{transform:scale(1.1,.86)}48%{transform:translateY(-16%) scale(.96,1.05)}74%{transform:scale(1.04,.95)}100%{transform:none}}
+@supports (animation-timeline:view()){
+  .soles li{animation:sale linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+  .soles li:nth-child(2n){animation-range:entry 12% cover 38%}
+}
+@keyframes sale{from{transform:translateY(105%)}}
+
+@media (max-width:1080px){nav ul li:not(.si){display:none}}
+@media (max-width:820px){
+  body{font-size:17px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .aviso{font-size:12.5px;padding:7px 14px}
+  nav{padding:14px var(--m)}nav ul{display:none}
+  .tel{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--noche);color:var(--luz);flex:none}.tel svg{width:22px;fill:currentColor}
+  .marca{font-size:15.5px;gap:11px}.marca svg{width:52px}.marca small{font-size:13.5px}
+  .alba{min-height:0}
+  .texto{display:block;padding:clamp(18px,4vw,34px) var(--m) 0}
+  h1{font-size:clamp(36px,10.4vw,64px)}
+  .pre{font-size:12.5px;letter-spacing:.11em}.pre::before{width:24px}
+  .intro{font-size:17.5px;margin:18px 0 22px}
+  .acciones .btn{flex:1 1 100%;justify-content:center}
+  .cred{font-size:13.5px}.cred b{font-size:17px}.cred li{padding-right:14px;margin-right:14px}
+  .abrazo{position:relative;right:auto;bottom:auto;width:108vw;margin:clamp(4px,3vw,30px) -9vw -9vw 1vw;align-self:flex-start}
+  .lista{padding-top:27vw}
+  .dos,.voces header,.piso,.visita{grid-template-columns:minmax(0,1fr)}
+  .traer ul{grid-template-columns:repeat(2,minmax(0,1fr));--gap:18px;row-gap:44px}.traer .ob{height:146px}.cosa{width:136px;height:136px}.traer h3{margin-top:24px}.traer li p{font-size:15.5px}
+  .edad{position:static}.cuadro{max-height:none}.edad .ve{min-height:4.7em}
+  .dudas button{min-height:62px}
+  .mando .btn{width:100%;justify-content:center}
+  .mando p{flex-basis:100%}
+  .soles{--u:min(17vw,104px);flex-wrap:wrap;justify-content:center;gap:0 2vw;align-items:flex-end}.soles .o2{order:1}.soles .o3{order:2}.soles .o4{order:3}.soles .o5{order:4}.soles .o6{order:5}
+  .soles li{font-size:max(12.5px,calc(var(--d)*var(--f,.15)))}
+  .datos{padding:70px var(--m) 50px}
+  dl div{grid-template-columns:1fr;gap:2px}
+  .mapa{min-height:380px}
+  footer .chica{margin-left:0}
+  .fijo{display:flex;position:fixed;z-index:20;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));justify-content:center;min-height:56px;box-shadow:0 6px 22px rgba(18,39,46,.28);transition:transform .4s var(--sale),visibility .4s}
+  .fijo.baja{transform:translateY(160%);visibility:hidden}
+  .fijo{white-space:nowrap}
+  @media (max-width:380px){.fijo .largo{display:none}}
+}
+@media (max-width:345px){h1{font-size:10vw}.marca{font-size:14px}.dudas button{gap:12px}}
+@media (max-height:520px) and (max-width:1000px) and (orientation:landscape){.abrazo{width:56vw;position:absolute;right:-4vw;bottom:-5vw;margin:0}.alba{min-height:330px}.texto{padding-bottom:40px}.intro{max-width:20em;font-size:16px}h1{font-size:6vw}.cred{display:none}.lista{padding-top:15vw}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="20 12 436 300"><path fill="#E5CEA2" fill-rule="evenodd" d="M43.5 165.5C47.6 164.5 49.9 163.4 54.2 163.9C73.2 165.8 112.6 199.3 125.8 200.5C136.2 201.4 152.8 193.0 162.2 189.2C166.7 199.0 168.3 210.9 173.2 221.0C201.6 229.9 237.6 232.5 263.5 215.2C246.8 203.3 208.0 205.0 195.7 187.5C185.3 172.6 207.3 166.5 217.5 164.6C223.5 163.5 263.5 165.5 272.2 166.0C296.2 167.3 322.0 166.7 346.2 167.5C365.1 168.1 386.1 169.2 404.8 168.8C404.1 156.8 390.2 141.0 381.8 132.8C334.5 87.4 269.3 82.4 208.8 100.0C206.0 95.2 206.5 92.0 205.1 86.5C201.7 72.8 194.5 59.1 185.1 48.5C131.5 -12.0 31.1 20.5 24.7 103.0C22.9 126.6 29.7 146.4 43.5 165.5ZM263.0 153.0C262.0 153.7 262.5 154.3 260.2 155.0C255.2 156.7 212.9 156.3 207.2 154.3C203.4 152.9 204.2 152.7 201.8 150.2C204.5 142.0 210.9 139.9 217.8 135.0C215.5 126.1 212.3 118.6 217.5 110.5C232.5 107.9 260.4 139.1 263.0 153.0Z"/><path fill="#90A8AF" d="M200.5 177.8C205.2 199.7 259.6 195.1 272.5 214.0C270.2 223.6 255.1 227.5 246.3 230.3C198.8 245.4 142.0 220.3 101.2 196.4C91.8 190.9 62.1 170.9 52.5 170.8C50.5 170.8 50.4 171.4 49.0 171.8C44.2 189.4 76.3 217.6 89.7 226.1C98.3 231.5 109.0 235.4 116.2 240.2C104.0 237.8 83.9 229.6 73.0 223.2C65.1 218.6 57.0 209.4 49.5 208.0C49.9 219.5 72.2 239.8 81.0 247.3C117.5 278.3 163.4 298.6 210.8 305.2C285.2 315.5 402.6 287.4 439.4 215.8C444.9 205.0 450.8 188.3 451.0 176.2C442.2 173.2 424.9 176.0 414.8 175.3C371.3 172.2 327.3 172.7 283.8 170.5C269.7 169.8 255.5 169.1 241.5 168.2C235.7 167.9 221.9 166.7 216.8 167.4C209.8 168.3 204.0 171.8 200.5 177.8Z"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.1-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.700-1.300a.5.5 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.1.200 1.900 2.900 4.600 4 1.700.700 2.300.800 3.200.600.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.2-.2-.5-.3Z"/></symbol>
+<symbol id="fono" viewBox="0 0 24 24"><path d="M6.600 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.2 11.400 11.400 0 0 0 3.600.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.200.2 2.400.6 3.600a1 1 0 0 1-.2 1Z"/></symbol>
+</defs></svg>
+
+<p class="aviso">Borrador para la Dra. Pérez Zárate, preparado por AXIOMA IA. Lo subrayado con guiones falta confirmarlo.</p>
+
+<header class="alba" id="inicio">
+  <nav aria-label="Principal">
+    <a class="marca" href="#inicio"><svg viewBox="0 0 436 300" aria-hidden="true"><use href="#logo"/></svg><span>Dra. Norma Patricia Pérez Zárate<small>Médico Pediatra</small></span></a>
+    <ul><li><a href="#dudas">Sus dudas</a></li><li><a href="#voces">Reseñas</a></li><li><a href="#visita">Dónde está</a></li><li class="si"><a href="tel:+524444114191">444 411 4191</a></li></ul>
+    <a class="tel" href="tel:+524444114191" aria-label="Llamar al consultorio"><svg viewBox="0 0 24 24"><use href="#fono"/></svg></a>
+  </nav>
+  <div class="texto">
+    <p class="pre">Consulta de pediatría · San Luis Potosí</p>
+    <h1><span>Atención pediátrica</span><span>para cada etapa</span><span>de su hijo.</span></h1>
+    <p class="intro">La Dra. Norma Patricia Pérez Zárate da seguimiento al crecimiento y la salud de su hijo, y explica con detalle cada diagnóstico y tratamiento.</p>
+    <div class="acciones"><a class="btn" href="https://wa.me/524444114191?text=Hola%2C%20buen%20d%C3%ADa.%20Quisiera%20agendar%20una%20cita%20con%20la%20Dra.%20P%C3%A9rez%20Z%C3%A1rate." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar cita</a><a class="btn linea" href="#dudas">Preparar mi consulta</a></div>
+    <ul class="cred">
+      <li><b>5.0</b>en Google, 31 reseñas</li>
+      <li><b>Lindavista</b>Rosalío Bustamante 154</li>
+      <li><b>Cédula</b><span class="falta">por confirmar</span></li>
+    </ul>
+  </div>
+  <svg class="abrazo" viewBox="20 12 436 300" role="img" aria-label="Logo de la doctora: una figura que abraza, como un sol sobre el agua">
+    <defs><clipPath id="sobre"><path d="M-200 -300H700V176H451C450.800 188.300 444.900 205 439.400 215.800C402.600 287.400 285.200 315.500 210.800 305.200C163.400 298.600 117.500 278.300 81 247.300C72.200 239.800 49.900 219.500 49.500 208H-200Z"/></clipPath></defs>
+    <g clip-path="url(#sobre)"><g class="sol"><path fill="#E5CEA2" d="M43.5 165.5C47.6 164.5 49.9 163.4 54.2 163.9C73.2 165.8 112.6 199.3 125.8 200.5C136.2 201.4 152.8 193.0 162.2 189.2C166.7 199.0 168.3 210.9 173.2 221.0C201.6 229.9 237.6 232.5 263.5 215.2C246.8 203.3 208.0 205.0 195.7 187.5C185.3 172.6 207.3 166.5 217.5 164.6C223.5 163.5 263.5 165.5 272.2 166.0C296.2 167.3 322.0 166.7 346.2 167.5C365.1 168.1 386.1 169.2 404.8 168.8C404.1 156.8 390.2 141.0 381.8 132.8C334.5 87.4 269.3 82.4 208.8 100.0C206.0 95.2 206.5 92.0 205.1 86.5C201.7 72.8 194.5 59.1 185.1 48.5C131.5 -12.0 31.1 20.5 24.7 103.0C22.9 126.6 29.7 146.4 43.5 165.5Z"/><path class="pecho" d="M263.0 153.0C262.0 153.7 262.5 154.3 260.2 155.0C255.2 156.7 212.9 156.3 207.2 154.3C203.4 152.9 204.2 152.7 201.8 150.2C204.5 142.0 210.9 139.9 217.8 135.0C215.5 126.1 212.3 118.6 217.5 110.5C232.5 107.9 260.4 139.1 263.0 153.0Z"/></g></g>
+    <path class="mano" fill="#90A8AF" d="M200.5 177.8C205.2 199.7 259.6 195.1 272.5 214.0C270.2 223.6 255.1 227.5 246.3 230.3C198.8 245.4 142.0 220.3 101.2 196.4C91.8 190.9 62.1 170.9 52.5 170.8C50.5 170.8 50.4 171.4 49.0 171.8C44.2 189.4 76.3 217.6 89.7 226.1C98.3 231.5 109.0 235.4 116.2 240.2C104.0 237.8 83.9 229.6 73.0 223.2C65.1 218.6 57.0 209.4 49.5 208.0C49.9 219.5 72.2 239.8 81.0 247.3C117.5 278.3 163.4 298.6 210.8 305.2C285.2 315.5 402.6 287.4 439.4 215.8C444.9 205.0 450.8 188.3 451.0 176.2C442.2 173.2 424.9 176.0 414.8 175.3C371.3 172.2 327.3 172.7 283.8 170.5C269.7 169.8 255.5 169.1 241.5 168.2C235.7 167.9 221.9 166.7 216.8 167.4C209.8 168.3 204.0 171.8 200.5 177.8Z"/>
+  </svg>
+</header>
+
+<main>
+<section class="lista" id="dudas">
+  <header>
+    <h2>Prepare su consulta</h2>
+    <p>Seleccione la edad de su hijo, marque lo que desea consultar y envíe la lista a la doctora por WhatsApp antes de su cita.</p>
+  </header>
+  <div class="dos">
+    <div class="edad" id="edad">
+      <div class="cuadro" id="crece"><img class="fig on" src="img/edad-0.webp" alt="Recién nacido dormido en su moisés" width="960" height="720"><img class="fig" src="img/edad-1.webp" alt="Bebé de 3 meses jugando boca arriba con un móvil" width="960" height="720" loading="lazy"><img class="fig" src="img/edad-2.webp" alt="Bebé de 6 meses sentado con su plato y cuchara" width="960" height="720" loading="lazy"><img class="fig" src="img/edad-3.webp" alt="Niño de 1 año dando sus primeros pasos" width="960" height="720" loading="lazy"><img class="fig" src="img/edad-4.webp" alt="Niño de 2 años abrazando una pelota" width="960" height="720" loading="lazy"><img class="fig" src="img/edad-5.webp" alt="Niño de 4 años con mochila y un dibujo" width="960" height="720" loading="lazy"><img class="fig" src="img/edad-6.webp" alt="Niño de 6 años con mochila y un libro" width="960" height="720" loading="lazy"><img class="fig" src="img/edad-7.webp" alt="Niño de 11 años con un balón" width="960" height="720" loading="lazy"></div>
+      <label for="rango" class="sr">Edad de su hijo</label>
+      <output id="anios" for="rango">Recién nacido</output>
+      <p class="talla" id="talla"></p>
+      <input type="range" id="rango" min="0" max="7" step="1" value="0">
+      <p class="ve"><b>Qué se ve a esta edad:</b> <span id="ve"></span></p>
+    </div>
+    <div>
+      <ul class="dudas" id="opciones"></ul>
+      <label class="otra"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 8v18M8 17h18" stroke="#1E3A43" stroke-width="3" stroke-linecap="round"/></svg><span class="sr">Otra duda</span><input id="otra" type="text" maxlength="140" placeholder="Escriba otra duda" autocomplete="off" enterkeyhint="done"></label>
+      <p class="ojo" id="ojo" role="status" hidden>Fiebre en un bebé de 3 meses o menos se revisa hoy mismo. <a href="tel:+524444114191">Llame al consultorio</a> y, si no le contestan, vaya a urgencias.</p>
+      <div class="mando">
+        <a class="btn" id="enviar" href="https://wa.me/524444114191" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span id="dice">Agendar cita por WhatsApp</span></a>
+        <p><span id="cuenta" aria-live="polite"></span> Se abre su WhatsApp con el mensaje escrito; usted lo revisa antes de mandarlo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="voces" id="voces">
+  <header>
+    <h2>Lo que destacan las familias</h2>
+    <p>Las palabras que más se repiten en sus reseñas de Google. El tamaño de cada círculo indica cuántas familias la mencionan.</p>
+  </header>
+  <ul class="soles">
+    <li style="--r:1.732;--f:.135"><b>3</b>confianza</li>
+    <li class="o5" style="--r:2;--f:.135"><b>4</b>ser humano</li>
+    <li class="o6" style="--r:3"><b>9</b>bebé</li>
+    <li class="o4" style="--r:2.449"><b>6</b>empática</li>
+    <li class="o3" style="--r:2"><b>4</b>hijo</li>
+    <li class="o2" style="--r:1.732;--f:.12"><b>3</b>tratamientos</li>
+  </ul>
+  <div class="piso">
+    <blockquote>«Desde el min uno me brindó confianza»<cite>Fernanda Navarro, mamá primeriza, en Google</cite></blockquote>
+    <p class="nota"><b>5.0</b>de calificación, con 31 reseñas. <a href="https://www.google.com/maps/search/?api=1&amp;query=Dra.Norma+Patricia+Perez+Zarate+Rosalio+Bustamante+154+San+Luis+Potosi" target="_blank" rel="noopener">Leerlas en Google</a></p>
+  </div>
+</section>
+
+<section class="traer" id="traer">
+  <header>
+    <h2>Qué traer a la consulta</h2>
+    <p>Con esto la doctora tiene la información completa desde el primer momento.</p>
+  </header>
+  <ul>
+    <li><div class="ob"><div class="cosa cartilla"><svg class="p1" viewBox="0 0 260 260" aria-hidden="true"><rect x="62" y="40" width="140" height="220" rx="8" fill="#5F7F89"/><rect x="72" y="48" width="124" height="208" rx="4" fill="#FFFDF9"/><path d="M104 78h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M104 104h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M104 130h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M104 156h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M104 182h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M104 208h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M104 234h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M84 76l5 5 9-10" fill="none" stroke="#B9472C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 102l5 5 9-10" fill="none" stroke="#B9472C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 128l5 5 9-10" fill="none" stroke="#B9472C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 154l5 5 9-10" fill="none" stroke="#B9472C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="p2" viewBox="0 0 260 260" aria-hidden="true"><rect x="62" y="40" width="140" height="220" rx="8" fill="#1E3A43"/><rect x="62" y="40" width="13" height="220" rx="4" fill="#12272E"/><circle cx="138" cy="116" r="38" fill="#E5CEA2"/><use href="#logo" x="108" y="94" width="60" height="42"/><text x="138" y="196" text-anchor="middle" font-size="17" font-weight="600" fill="#E5CEA2">Cartilla</text><text x="138" y="217" text-anchor="middle" font-size="12.5" fill="#F3E6CB">de vacunación</text></svg></div></div><h3>Cartilla de vacunación</h3><p>Para revisar qué vacunas lleva y cuáles le tocan.</p></li>
+    <li><div class="ob"><div class="cosa estudios"><svg class="p0" viewBox="0 0 260 260" aria-hidden="true"><rect x="44" y="96" width="172" height="164" rx="8" fill="#CDB487"/></svg><svg class="p1" viewBox="0 0 260 260" aria-hidden="true"><g transform="rotate(-7 116 210)"><rect x="66" y="44" width="104" height="160" rx="4" fill="#FFFDF9" stroke="#D3E0E2" stroke-width="2"/><path d="M80 68h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M80 86h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M80 104h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M80 122h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M80 140h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M80 158h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M80 176h70" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/></g><g transform="rotate(6 150 210)"><rect x="104" y="36" width="104" height="160" rx="4" fill="#FFFDF9" stroke="#D3E0E2" stroke-width="2"/><rect x="116" y="52" width="80" height="62" rx="3" fill="#1E3A43"/><path d="M122 100l14-16 12 9 16-22 26 18" fill="none" stroke="#E5CEA2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 132h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M118 150h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/><path d="M118 168h76" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/></g></svg><svg class="p2" viewBox="0 0 260 260" aria-hidden="true"><path d="M40 128H104l12-14H220V260H40Z" fill="#E5CEA2"/><path d="M40 128H220" stroke="#CDB487" stroke-width="3"/><rect x="94" y="170" width="72" height="34" rx="5" fill="#FFFDF9"/><path d="M106 182h48M106 192h32" stroke="#5F7F89" stroke-width="3.5" stroke-linecap="round"/></svg></div></div><h3>Recetas y estudios</h3><p>Análisis, radiografías o recetas de otros médicos, aunque sean de hace tiempo.</p></li>
+    <li><div class="ob"><div class="cosa medicina"><svg class="p1" viewBox="0 0 260 260" aria-hidden="true"><rect x="188" y="170" width="20" height="88" rx="5" fill="#FFFDF9" stroke="#1E3A43" stroke-width="3"/><path d="M188 196h20M188 216h20M188 236h20" stroke="#90A8AF" stroke-width="2.5"/><rect x="193" y="136" width="10" height="38" rx="2" fill="#1E3A43"/><rect x="185" y="130" width="26" height="9" rx="4" fill="#1E3A43"/></svg><svg class="p2" viewBox="0 0 260 260" aria-hidden="true"><rect x="104" y="92" width="52" height="24" rx="4" fill="#5F7F89"/><rect x="84" y="110" width="92" height="150" rx="18" fill="#5F7F89"/><rect x="94" y="148" width="72" height="80" rx="5" fill="#FFFDF9"/><path d="M122 164h16v10h10v16h-10v10h-16v-10h-10v-16h10z" fill="#B9472C"/><path d="M106 212h48" stroke="#D3E0E2" stroke-width="4" stroke-linecap="round"/></svg><svg class="p3" viewBox="0 0 260 260" aria-hidden="true"><rect x="98" y="68" width="64" height="30" rx="6" fill="#1E3A43"/><path d="M108 74v18" stroke="#12272E" stroke-width="3"/><path d="M117 74v18" stroke="#12272E" stroke-width="3"/><path d="M126 74v18" stroke="#12272E" stroke-width="3"/><path d="M135 74v18" stroke="#12272E" stroke-width="3"/><path d="M144 74v18" stroke="#12272E" stroke-width="3"/><path d="M153 74v18" stroke="#12272E" stroke-width="3"/></svg></div></div><h3>Sus medicinas</h3><p>El nombre y la dosis de lo que está tomando, o una foto de la caja.</p></li>
+    <li><div class="ob"><div class="cosa pañalera"><svg class="p1" viewBox="0 0 260 260" aria-hidden="true"><rect x="146" y="74" width="34" height="72" rx="12" fill="#FFFDF9" stroke="#D3E0E2" stroke-width="2"/><path d="M152 76c0-14 6-22 11-22s11 8 11 22Z" fill="#E5CEA2"/><rect x="142" y="72" width="42" height="12" rx="4" fill="#B9472C"/><path d="M152 100h22M152 114h16" stroke="#90A8AF" stroke-width="3" stroke-linecap="round"/><circle cx="96" cy="92" r="20" fill="#B9472C"/><circle cx="96" cy="92" r="9" fill="#F3E6CB"/><rect x="90" y="108" width="12" height="40" rx="6" fill="#E5CEA2"/></svg><svg class="p2" viewBox="0 0 260 260" aria-hidden="true"><path d="M98 126V100a32 32 0 0 1 64 0v26" fill="none" stroke="#1E3A43" stroke-width="11" stroke-linecap="round"/><rect x="50" y="120" width="160" height="140" rx="28" fill="#90A8AF"/><rect x="78" y="172" width="104" height="58" rx="14" fill="#5F7F89"/><path d="M78 190h104" stroke="#1E3A43" stroke-width="3" opacity=".35"/><circle cx="130" cy="200" r="6" fill="#E5CEA2"/></svg></div></div><h3>Pañalera y un cambio</h3><p>Para los más pequeños: pañal, ropa de cambio y su biberón o juguete.</p></li>
+  </ul>
+</section>
+
+<section class="visita" id="visita">
+  <div class="datos">
+    <h2>Rosalío Bustamante 154</h2>
+    <p>Colonia Lindavista, entre Agustín Vera y Amado Nervo. C.P. 78220, San Luis Potosí.</p>
+    <dl>
+      <div><dt>Horario</dt><dd><span class="falta">Por confirmar con la doctora</span></dd></div>
+      <div><dt>Citas</dt><dd><a href="tel:+524444114191">444 411 4191</a>, por llamada o WhatsApp</dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:pediatriaslp@gmail.com">pediatriaslp@gmail.com</a></dd></div>
+      <div><dt>Emergencia</dt><dd>Si le cuesta respirar, convulsiona o no responde, llame al <a href="tel:911">911</a> o vaya al hospital más cercano.</dd></div>
+    </dl>
+    <a class="btn claro" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.1517999,-101.0061844" target="_blank" rel="noopener">Cómo llegar</a>
+  </div>
+  <div class="mapa"><iframe title="Mapa del consultorio en Rosalío Bustamante 154" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=22.1517999,-101.0061844&amp;z=16&amp;hl=es&amp;output=embed"></iframe></div>
+</section>
+</main>
+
+<footer>
+  <svg viewBox="0 0 436 300" aria-hidden="true"><use href="#logo"/></svg>
+  <p><b>Dra. Norma Patricia Pérez Zárate</b><br>Médico Pediatra. Cédula profesional: <span class="falta">por confirmar</span></p>
+  <p class="chica">Esta página orienta y no sustituye una consulta. Página hecha por AXIOMA IA, San Luis Potosí.</p>
+</footer>
+<a class="btn fijo" id="fijo" href="https://wa.me/524444114191?text=Hola%2C%20buen%20d%C3%ADa.%20Quisiera%20agendar%20una%20cita%20con%20la%20Dra.%20P%C3%A9rez%20Z%C3%A1rate." target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Agendar cita<span class="largo"> por WhatsApp</span></span></a>
+
+<script>
+const $=s=>document.querySelector(s);
+const E=[
+ ['Recién nacido','Peso, reflejos, ombligo, color de la piel y cómo va la lactancia.','50 cm'],
+ ['3 meses','Peso y talla, cómo sostiene la cabeza, sueño, cólicos y vacunas.','61 cm'],
+ ['6 meses','Los primeros alimentos: qué darle, cuánto y cómo empezar.','67 cm'],
+ ['1 año','Primeros pasos, primeras palabras, comida de la familia y vacunas.','75 cm'],
+ ['2 años','Lenguaje, berrinches, sueño y cómo está comiendo.','87 cm'],
+ ['4 años','Vista, oído, crecimiento y los contagios del kínder.','103 cm'],
+ ['6 años','Crecimiento, dientes, vacunas y cómo le va en la escuela.','116 cm'],
+ ['9 a 12 años','Peso y talla, alimentación, postura, actividad física y los primeros cambios de la pubertad.','133 a 150 cm']];
+const F='Tiene fiebre',T='Tiene tos o moco',V='¿Qué vacuna le toca?';
+const D=i=>i<2?['¿Está comiendo lo suficiente?','¿Está subiendo bien de peso?','¿Es normal que despierte tanto?',V,T,F]
+ :i<3?['¿Cómo empiezo con los alimentos?','¿Está subiendo bien de peso?','¿Es normal que despierte tanto?',V,T,F]
+ :i<5?['¿Ya debería caminar o hablar más?','Come muy poco','Se enferma seguido',V,T,F]
+ :i<7?['¿Va bien de peso y talla?','Come muy poco','Se enferma seguido',V,T,F]
+ :['¿Va bien de peso y talla?','Le duele la panza seguido','Se enferma seguido',V,T,F];
+const marcas=new Set(),r=$('#rango'),ul=$('#opciones'),otra=$('#otra');
+function lista(){
+  const op=D(+r.value);[...marcas].forEach(m=>op.includes(m)||marcas.delete(m));
+  ul.innerHTML=op.map(t=>`<li><button type="button" aria-pressed="${marcas.has(t)}"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15"/><path d="M9.500 18l5.500 5.500L26 11"/></svg><span>${t}</span></button></li>`).join('');
+}
+function mensaje(){
+  const i=+r.value,d=[...marcas],o=otra.value.trim();if(o)d.push(o);
+  const n=d.length;
+  $('#cuenta').textContent=n?(n===1?'Lleva 1 duda anotada.':`Lleva ${n} dudas anotadas.`):'';
+  $('#dice').textContent=n?'Mandar mi lista':'Agendar cita por WhatsApp';
+  $('#enviar').href='https://wa.me/524444114191?text='+encodeURIComponent(`Hola, buen día. Quisiera agendar una cita con la Dra. Pérez Zárate.\nEdad: ${E[i][0].toLowerCase()}`+(n?`\n\nMis dudas:\n${d.map(x=>'- '+x).join('\n')}`:'')+'\n\n¿Qué día me puede atender?');
+  $('#ojo').hidden=!(i<2&&marcas.has(F));
+}
+function edad(){
+  const i=+r.value,[a,v,t]=E[i];$('#anios').textContent=a;r.setAttribute('aria-valuetext',a);$('#ve').textContent=v;
+  $('#talla').textContent=`Talla promedio a esta edad: ${t} (referencia OMS)`;
+  document.querySelectorAll('.fig').forEach((g,k)=>g.classList.toggle('on',k===i));
+  lista();mensaje();
+}
+r.addEventListener('input',edad);
+ul.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.innerText.trim(),si=!marcas.has(t);si?marcas.add(t):marcas.delete(t);b.setAttribute('aria-pressed',si);mensaje()});
+otra.addEventListener('input',mensaje);
+edad();
+if(matchMedia('(hover:none)').matches){const io=new IntersectionObserver(v=>v.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);setTimeout(()=>e.target.classList.add('va'),400);setTimeout(()=>e.target.classList.remove('va'),2800)}}),{threshold:.9});document.querySelectorAll('.traer li').forEach(o=>io.observe(o))}
+{const vis=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));$('#fijo').classList.toggle('baja',vis.size>0)});io.observe($('#enviar'));io.observe($('.acciones'));}
+</script>
+</body>
+</html>
